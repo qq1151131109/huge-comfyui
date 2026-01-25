@@ -1,0 +1,163 @@
+{
+  "last_node_id": 16,
+  "last_link_id": 20,
+  "nodes": [
+    {
+      "id": 12,
+      "type": "PreviewImage",
+      "pos": [
+        910,
+        145
+      ],
+      "size": {
+        "0": 1088.8128662109375,
+        "1": 990.3649291992188
+      },
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 18
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      }
+    },
+    {
+      "id": 14,
+      "type": "UltraPixelProcess",
+      "pos": [
+        386,
+        146
+      ],
+      "size": {
+        "0": 450.48370361328125,
+        "1": 479.1488037109375
+      },
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "ULTRAPIXELMODEL",
+          "link": 20
+        },
+        {
+          "name": "controlnet_image",
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            18
+          ],
+          "shape": 3,
+          "slot_index": 0
+        },
+        {
+          "name": "edge_preview",
+          "type": "IMAGE",
+          "links": [],
+          "shape": 3,
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UltraPixelProcess"
+      },
+      "widgets_values": [
+        2048,
+        2048,
+        940240851961031,
+        "randomize",
+        "bf16",
+        "true",
+        10,
+        1.1,
+        20,
+        4,
+        0.7000000000000001,
+        "A close-up portrait of a young woman with flawless skin, vibrant red lipstick, and wavy brown hair, wearing a vintage floral dress and standing in front of a blooming garden."
+      ]
+    },
+    {
+      "id": 16,
+      "type": "UltraPixelLoad",
+      "pos": [
+        7,
+        148
+      ],
+      "size": {
+        "0": 315,
+        "1": 250
+      },
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "outputs": [
+        {
+          "name": "model",
+          "type": "ULTRAPIXELMODEL",
+          "links": [
+            20
+          ],
+          "shape": 3,
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UltraPixelLoad"
+      },
+      "widgets_values": [
+        "ultrapixel_t2i.safetensors",
+        "stage_a.safetensors",
+        "stage_b_lite_bf16.safetensors",
+        "stage_c_bf16.safetensors",
+        "effnet_encoder.safetensors",
+        "previewer.safetensors",
+        "controlnet/canny.safetensors",
+        "default",
+        "default"
+      ]
+    }
+  ],
+  "links": [
+    [
+      18,
+      14,
+      0,
+      12,
+      0,
+      "IMAGE"
+    ],
+    [
+      20,
+      16,
+      0,
+      14,
+      0,
+      "ULTRAPIXELMODEL"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.6830134553650707,
+      "offset": [
+        34.98107673877221,
+        -18.467377679785468
+      ]
+    }
+  },
+  "version": 0.4
+}

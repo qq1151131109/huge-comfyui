@@ -1,0 +1,22 @@
+{
+  "name": "comfyui-lf",
+  "version": "5.3.4",
+  "private": false,
+  "scripts": {
+    "clean": "rimraf web/deploy",
+    "setup": "yarn install && yarn build:kul",
+    "build:scss": "node ./web/src/scripts/compile-scss.js",
+    "build:ts": "tsc",
+    "build:kul": "node ./web/src/scripts/copy-declarations.js && node ./web/src/scripts/get-ketchup-lite.js",
+    "build": "yarn build:scss && yarn build:ts",
+    "postbuild": "node ./web/src/scripts/fix-imports.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "fs-extra": "^11",
+    "ketchup-lite": "2.5.0",
+    "rimraf": "^6",
+    "sass": "^1",
+    "typescript": "^5"
+  }
+}

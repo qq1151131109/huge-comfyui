@@ -1,0 +1,26 @@
+[project]
+name = "EasyComfy"
+version = "0.1.0"
+description = "A tool for easily using ComfyUI"
+authors = [
+    {name = "yaofeng", email = "xuzhongpeng.xzp@alibaba-inc.com"}
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "aiohttp-sse"
+]
+license = {text = "MIT"}
+
+#[project.urls]
+#Homepage = "https://github.com/yourusername/EasyComfy"
+#Repository = "https://github.com/yourusername/EasyComfy"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.comfy]
+PublisherId = "easycomfy" 
+DisplayName = "EasyComfy"
+Icon = "./bundle/favicon.ico"

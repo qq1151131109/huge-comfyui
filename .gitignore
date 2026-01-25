@@ -5,8 +5,46 @@ __pycache__/
 !/input/example.png
 /models/
 /temp/
-/custom_nodes/
-!custom_nodes/example_node.py.example
+
+# custom_nodes - 包含代码，排除模型文件
+# 模型文件类型
+*.pth
+*.pt
+*.bin
+*.onnx
+*.safetensors
+*.ckpt
+*.torchscript
+*.torchscript.pt
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.tflite
+*.pb
+*.weights
+
+# 模型缓存目录
+**/ckpts/
+**/checkpoints/
+**/pretrained/
+**/weights/
+**/.cache/
+
+# 媒体文件 (示例图片/视频)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.mp4
+*.avi
+*.mov
+*.webm
+*.mp3
+*.wav
+*.flac
 extra_model_paths.yaml
 /.vs
 .vscode/
@@ -24,3 +62,4 @@ web_custom_versions/
 openapi.yaml
 filtered-openapi.yaml
 uv.lock
+custom_nodes/ComfyUI_Mira/json/wai_character_thumbs.json
