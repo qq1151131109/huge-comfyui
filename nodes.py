@@ -2296,9 +2296,22 @@ async def init_external_custom_nodes():
     Returns:
         None
     """
+    # 初始化微服务集成
+    microservice_enabled = False
+    skip_dirs = set()
+    try:
+        from core.microservice_integration import init_microservice_integration, should_skip_local_load, register_remote_nodes_to_comfyui
+        microservice_enabled = init_microservice_integration()
+        if microservice_enabled:
+            logging.info("微服务模式已启用")
+    except Exception as e:
+        logging.warning(f"微服务集成初始化失败: {e}")
+
     base_node_names = set(NODE_CLASS_MAPPINGS.keys())
     node_paths = folder_paths.get_folder_paths("custom_nodes")
     node_import_times = []
+    skipped_for_microservice = []
+
     for custom_node_path in node_paths:
         possible_modules = os.listdir(os.path.realpath(custom_node_path))
         if "__pycache__" in possible_modules:
@@ -2319,6 +2332,12 @@ async def init_external_custom_nodes():
                     logging.info(f"Blocked by policy: {module_path}")
                     continue
 
+            # 检查是否应该跳过本地加载（由远程服务处理）
+            if microservice_enabled and should_skip_local_load(possible_module):
+                skipped_for_microservice.append(possible_module)
+                logging.debug(f"跳过本地加载（远程服务处理）: {possible_module}")
+                continue
+
             time_before = time.perf_counter()
             success = await load_custom_node(module_path, base_node_names, module_parent="custom_nodes")
             node_import_times.append((time.perf_counter() - time_before, module_path, success))
@@ -2332,6 +2351,15 @@ async def init_external_custom_nodes():
                 import_message = " (IMPORT FAILED)"
             logging.info("{:6.1f} seconds{}: {}".format(n[0], import_message, n[1]))
         logging.info("")
+
+    # 注册远程节点
+    if microservice_enabled:
+        try:
+            register_remote_nodes_to_comfyui()
+            if skipped_for_microservice:
+                logging.info(f"\n跳过本地加载的节点目录（由远程服务处理）: {len(skipped_for_microservice)} 个")
+        except Exception as e:
+            logging.warning(f"注册远程节点失败: {e}")
 
 async def init_builtin_extra_nodes():
     """

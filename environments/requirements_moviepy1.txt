@@ -1,0 +1,35 @@
+# moviepy1 环境 - moviepy 1.0.3 专用
+# 用于 ComfyUI_Fill-Nodes
+
+# 核心依赖 - 固定 moviepy 1.x
+moviepy==1.0.3
+
+# NumPy (moviepy 1.x 兼容 numpy 1.x)
+numpy>=1.26.4,<2.0
+
+# PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# AI/ML 框架
+transformers>=4.46.2
+diffusers>=0.29.0
+accelerate>=0.30.0
+
+# 图像处理
+opencv-python>=4.7.0
+pillow>=9.0.0
+
+# 其他
+safetensors
+huggingface-hub>=0.23.0
+einops
+scipy
+tqdm
+
+# 服务依赖
+fastapi
+uvicorn
+requests
+aiohttp

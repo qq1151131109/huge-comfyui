@@ -1,0 +1,119 @@
+# ComfyUI Dynamic Multi-Environment Setup
+# 微服务架构 - 解决依赖冲突
+
+services:
+  # 主 ComfyUI 服务 (GPU 0)
+  comfyui-main:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.main
+    container_name: comfyui-main
+    ports:
+      - "9011:9011"
+    volumes:
+      - ./custom_nodes:/app/custom_nodes
+      - ./models:/app/models:ro
+      - ./output:/app/output
+      - ./input:/app/input
+      - ./temp:/app/temp
+      - shared-cache:/app/.cache
+    environment:
+      - SERVICE_MODE=main
+      - CUDA_VISIBLE_DEVICES=0
+      - GPU_MEDIA_SERVICE_URL=http://gpu_media-service:9012
+      - NUMPY1_GPU_SERVICE_URL=http://numpy1_gpu-service:9013
+    networks:
+      - comfyui-net
+    depends_on:
+      gpu_media-service:
+        condition: service_healthy
+      numpy1_gpu-service:
+        condition: service_healthy
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ['0']
+              capabilities: [gpu]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9011/"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+  # gpu_media 环境服务 (GPU 1) - 100 个节点
+  gpu_media-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.gpu_media
+    container_name: comfyui-gpu_media
+    ports:
+      - "9012:9012"
+    volumes:
+      - ./custom_nodes:/app/custom_nodes:ro
+      - ./models:/app/models:ro
+      - shared-cache:/app/.cache
+    environment:
+      - SERVICE_ENVIRONMENT=gpu_media
+      - SERVICE_PORT=9012
+      - CUDA_VISIBLE_DEVICES=0
+    networks:
+      - comfyui-net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ['1']
+              capabilities: [gpu]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9012/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+
+  # numpy1_gpu 环境服务 (GPU 2) - 13 个节点
+  numpy1_gpu-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.numpy1_gpu
+    container_name: comfyui-numpy1_gpu
+    ports:
+      - "9013:9013"
+    volumes:
+      - ./custom_nodes:/app/custom_nodes:ro
+      - ./models:/app/models:ro
+      - shared-cache:/app/.cache
+    environment:
+      - SERVICE_ENVIRONMENT=numpy1_gpu
+      - SERVICE_PORT=9013
+      - CUDA_VISIBLE_DEVICES=0
+    networks:
+      - comfyui-net
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ['2']
+              capabilities: [gpu]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9013/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+
+networks:
+  comfyui-net:
+    driver: bridge
+
+volumes:
+  shared-cache:
+    driver: local

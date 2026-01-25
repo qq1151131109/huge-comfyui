@@ -1,0 +1,7 @@
+{
+  "main": "local",
+  "numpy1": "http://localhost:9013",
+  "transformers_old": "http://localhost:9014",
+  "moviepy1": "http://localhost:9015",
+  "special_versions": "http://localhost:9016"
+}

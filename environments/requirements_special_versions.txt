@@ -1,0 +1,54 @@
+# special_versions 环境 - 特殊版本冲突
+# 用于需要旧版 open_clip_torch, openai 等的节点
+
+# NumPy (使用 1.x 以兼容更多库)
+numpy>=1.26.4,<2.0
+
+# PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# AI/ML 框架
+transformers>=4.44.0
+diffusers>=0.29.0
+accelerate>=0.30.0
+
+# 特殊版本要求
+open_clip_torch==2.26.1
+openai>=1.12.0,<1.57.2
+modelscope>=1.15.0,<1.21.0
+matplotlib>=3.7.4,<3.9.1
+huggingface-hub>=0.25.2,<0.34
+moviepy>=2.1.2
+
+# 图像处理
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# 音视频处理
+librosa>=0.10.0
+soundfile>=0.12.0
+decord>=0.6.0
+ffmpeg-python
+
+# AI 模型相关
+timm>=0.4.12
+insightface>=0.7.3
+onnxruntime-gpu
+mediapipe
+segment_anything
+
+# 其他
+safetensors
+einops
+scipy
+tqdm
+omegaconf
+peft
+
+# 服务依赖
+fastapi
+uvicorn
+requests
+aiohttp

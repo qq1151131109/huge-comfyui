@@ -1,0 +1,44 @@
+# transformers_old 环境 - 旧版 transformers 专用
+# 用于 ComfyUI_NTCosyVoice, Lora-Training-in-Comfy
+
+# 核心依赖 - 固定旧版本
+transformers==4.40.1
+diffusers==0.27.2
+accelerate==0.23.0
+
+# NumPy (可以用 1.x 或 2.x，但建议 1.x 以兼容更多库)
+numpy>=1.26.4,<2.0
+
+# PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# 特殊版本要求
+protobuf==4.25
+omegaconf==2.3.0
+matplotlib==3.7.5
+soundfile==0.12.1
+librosa==0.10.2
+modelscope==1.15.0
+huggingface-hub==0.25.2
+lightning==2.2.4
+hydra-core==1.3.2
+rich==13.7.1
+gradio==3.41.2
+
+# 图像处理
+opencv-python>=4.7.0
+pillow>=9.0.0
+
+# 其他
+safetensors
+einops
+scipy
+tqdm
+
+# 服务依赖
+fastapi
+uvicorn
+requests
+aiohttp

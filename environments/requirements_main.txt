@@ -1,0 +1,23 @@
+# Environment: main
+# Nodes: 306
+# Auto-generated
+
+numpy>=1.24.0
+
+# Core packages
+pillow>=10.0.0
+requests>=2.31.0
+tqdm>=4.65.0
+
+# GPU support
+transformers>=4.30.0
+diffusers>=0.20.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Video processing
+opencv-python>=4.8.0
+decord>=0.6.0
+moviepy>=1.0.3

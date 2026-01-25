@@ -1,0 +1,2562 @@
+{
+  "summary": {
+    "total_nodes": 419,
+    "conflicts_found": 52,
+    "environments_needed": 3,
+    "critical_conflicts": [],
+    "recommendations": []
+  },
+  "groups": {
+    "gpu_media": {
+      "nodes": [
+        "ComfyUI-MMAudio",
+        "comfyui-KJNodes",
+        "comfyui_openvino",
+        "ComfyUI_Light_A_Video",
+        "Stand-In_Preprocessor_ComfyUI",
+        "ComfyUI-utils-nodes",
+        "ComfyUI_Fill-Nodes",
+        "comfyui-lf",
+        "ComfyUI-Impact-Subpack",
+        "bringing-old-photos-back-to-life",
+        "ComfyUI_HelloMeme",
+        "ComfyUI-AdvancedLivePortrait",
+        "ComfyUI-EsesImageEffectBloom",
+        "ComfyUI-LTXVideo",
+        "audio-separation-nodes-comfyui",
+        "eden_comfy_pipelines",
+        "SS_tools",
+        "Comfyui-HYPIR",
+        "ComfyUI_RyanOnTheInside",
+        "was-node-suite-comfyui",
+        "x-flux-comfyui",
+        "ComfyUI-tbox",
+        "ComfyUI-LatentSyncWrapper",
+        "ComfyUI_pandai",
+        "ComfyUI-MVAdapter",
+        "ComfyUI-SDPose-OOD",
+        "comfyui-art-venture",
+        "ComfyUI-SDMatte",
+        "ComfyUI-MiniCPM-Plus",
+        "ComfyUI-PyramidFlowWrapper",
+        "ComfyUI_InfiniteYou",
+        "ComfyUI-Gemini-API",
+        "ComfyUI_RH_DreamID-V",
+        "ComfyUI-RMBG",
+        "comfyui-relight",
+        "ComfyUI_YuE",
+        "ComfyUI-EvTexture",
+        "ComfyUI-IF_LLM",
+        "ComfyUI-WanVideoWrapper",
+        "hyperlora",
+        "ComfyUI-Easy-Sam3",
+        "ComfyUI-KJNodes",
+        "ComfyUI-HyperLoRA",
+        "comfyui-zhipu",
+        "ComfyUI_SLK_joy_caption_two",
+        "ComfyUI-Inference-Core-Nodes",
+        "ComfyUI-Easy-IndexTTS2",
+        "ComfyUI-BrushNet",
+        "comfyui_bmad_nodes",
+        "easyanimate",
+        "ComfyUI_MatAnyone_Kytra",
+        "EasyAnimate",
+        "PIP_ArtisticWords",
+        "ComfyUI-Marigold",
+        "ComfyUI-Video-Segmentation",
+        "ComfyUI_LayerStyle_Advance",
+        "ComfyUI-SAM3",
+        "comfyui-layerdiffuse",
+        "ComfyUI_NTCosyVoice",
+        "ComfyUI-IF_VideoPrompts",
+        "ComfyUI-Omini-Kontext",
+        "ComfyUI-ReActor",
+        "ComfyUI-layerdiffuse",
+        "ComfyUI-nunchaku",
+        "ComfyUI-AutoSplitGridImage",
+        "ComfyUI-Florence2",
+        "ComfyUI-VideoBlender",
+        "ComfyUI-Hunyuan3DWrapper",
+        "ComfyUI_ycHunyuanVideoFoley",
+        "ComfyUI-WanVideoStartEndFrames",
+        "Ruyi-Models",
+        "TT-tools",
+        "comfyui-mixlab-nodes",
+        "ComfyUI-WanVideoWrapper-MultiTalk",
+        "comfyui-reactor-node",
+        "ComfyUI_RH_FramePack",
+        "ComfyUI-UltraPixel",
+        "ComfyUI-FramePackWrapper_Plus",
+        "Comfyui-reactor-node",
+        "ComfyUI_ExtraModels",
+        "ComfyUI-easycontrol",
+        "ComfyUI_FaceShaper",
+        "ComfyUI-MimicMotionWrapper",
+        "RES4LYF",
+        "ComfyUI-SUPIR",
+        "ComfyUI-CogVideoXWrapper",
+        "Comfyui_CXH_joy_caption",
+        "ComfyUI-InstantCharacter",
+        "Lora-Training-in-Comfy",
+        "ComfyUI-DreamO",
+        "ComfyUI-IPAdapter-Flux",
+        "ComfyUI-FramerWrapper",
+        "Comfyui_JC2",
+        "ComfyUI_Sonic",
+        "ComfyUI_LayerStyle",
+        "ComfyUI-ControlNeXt-SVD",
+        "soulx-podcast",
+        "comfyui_bmab",
+        "ComfyUI_AniCrafter",
+        "ComfyUI_Qwen3-VL-Instruct-abliterated"
+      ],
+      "count": 100,
+      "features": {
+        "numpy_version": [],
+        "torch_version": [
+          "2.x"
+        ],
+        "has_gpu": true,
+        "has_audio": true,
+        "has_video": true,
+        "primary_packages": {
+          "librosa": 15,
+          "torchdiffeq": 7,
+          "einops": 52,
+          "timm": 38,
+          "omegaconf": 37,
+          "open_clip_torch": 4,
+          "accelerate": 58,
+          "ftfy": 23,
+          "numpy": 77,
+          "transformers": 83,
+          "diffusers": 68,
+          "opencv-python": 90,
+          "bitsandbytes": 17,
+          "prodigyopt": 3,
+          "lion-pytorch": 2,
+          "safetensors": 31,
+          "altair": 2,
+          "toml": 2,
+          "voluptuous": 2,
+          "huggingface-hub": 14,
+          "imagesize": 1,
+          "rich": 9,
+          "came_pytorch": 1,
+          "matplotlib": 34,
+          "sentencepiece": 34,
+          "pillow": 67,
+          "scipy": 31,
+          "color-matcher": 4,
+          "huggingface_hub": 39,
+          "mss": 2,
+          "opencv-python-headless": 6,
+          "openvino": 1,
+          "torch": 52,
+          "torchvision": 22,
+          "torchaudio": 13,
+          "peft": 25,
+          "imageio": 9,
+          "tqdm": 28,
+          "protobuf": 21,
+          "moviepy": 13,
+          "ultralytics": 17,
+          "facexlib": 9,
+          "onnxruntime-gpu": 9,
+          "onnxruntime": 18,
+          "deepface": 1,
+          "tf-keras": 1,
+          "google-generativeai": 3,
+          "volcengine": 1,
+          "replicate": 1,
+          "sounddevice": 2,
+          "glitch_this": 2,
+          "pyopengl": 2,
+          "glfw": 2,
+          "requests": 16,
+          "aiohttp": 4,
+          "reportlab": 4,
+          "openai": 10,
+          "pypdf2": 4,
+          "pdf2image": 2,
+          "pymupdf": 2,
+          "ollama": 2,
+          "kornia": 9,
+          "gdown": 4,
+          "google-genai": 8,
+          "google-cloud-storage": 1,
+          "fal-client": 1,
+          "runwayml": 1,
+          "httpx": 2,
+          "piexif": 3,
+          "dill": 2,
+          "cmake": 4,
+          "dlib": 2,
+          "easydict": 9,
+          "scikit-image": 29,
+          "imageio-ffmpeg": 9,
+          "modelscope": 7,
+          "lmdb": 1,
+          "albumentations": 15,
+          "tyro": 1,
+          "ninja": 1,
+          "transformers[timm]": 1,
+          "python-dotenv": 4,
+          "scikit-learn": 8,
+          "clip-interrogator": 3,
+          "py7zr": 1,
+          "lpips": 1,
+          "tsp_solver2": 1,
+          "soundfile": 8,
+          "polars": 1,
+          "pymunk": 2,
+          "openunmix": 2,
+          "mido": 2,
+          "pygame": 2,
+          "fairscale": 4,
+          "gitpython": 4,
+          "joblib": 2,
+          "numba": 2,
+          "opencv-python-headless[ffmpeg]": 2,
+          "pilgram": 2,
+          "rembg": 2,
+          "insightface": 15,
+          "imageio_ffmpeg": 5,
+          "pykalman": 2,
+          "mediapipe": 7,
+          "face-alignment": 2,
+          "decord": 19,
+          "ffmpeg-python": 7,
+          "deepcache": 1,
+          "python-docx": 1,
+          "chardet": 1,
+          "langdetect": 1,
+          "zipfile36": 1,
+          "trimesh": 8,
+          "addict": 5,
+          "configs": 2,
+          "groundingdino-py": 4,
+          "hydra-core": 9,
+          "iopath": 10,
+          "mmdet": 2,
+          "mmengine": 2,
+          "munkres": 2,
+          "pandas": 4,
+          "yapf": 5,
+          "pycocoevalcap": 2,
+          "qrcode[pil]": 2,
+          "pytorch_lightning": 2,
+          "pydantic": 5,
+          "segment_anything": 11,
+          "boto3": 2,
+          "fvcore": 3,
+          "jsonschema": 2,
+          "datamodel-code-generator": 3,
+          "optimum": 4,
+          "auto-gptq": 2,
+          "packaging": 6,
+          "transparent-background": 4,
+          "segment-anything": 2,
+          "typing_extensions": 5,
+          "tensorboard": 13,
+          "descript-audiotools": 3,
+          "descript-audio-codec": 2,
+          "anthropic": 2,
+          "groq": 2,
+          "mistralai": 2,
+          "triton": 5,
+          "sentence-transformers": 3,
+          "datasets": 9,
+          "tokenizers": 4,
+          "qwen-vl-utils[decord]": 3,
+          "scenedetect": 2,
+          "yt-dlp": 2,
+          "python-slugify": 2,
+          "psutil": 6,
+          "tiktoken": 2,
+          "ipython": 1,
+          "nltk": 1,
+          "plotly": 1,
+          "kaleido": 1,
+          "networkx": 2,
+          "fastparquet": 1,
+          "pyloudnorm": 3,
+          "gguf": 1,
+          "regex": 4,
+          "pycocotools": 4,
+          "python-dateutil": 1,
+          "svglib": 1,
+          "yacs": 1,
+          "trimesh[easy]": 1,
+          "pyyaml": 5,
+          "pynini": 2,
+          "wetextprocessing": 4,
+          "json5": 1,
+          "munch": 2,
+          "ffmpy": 1,
+          "docstring-parser": 1,
+          "wetext": 1,
+          "gray2color": 2,
+          "tomesd": 6,
+          "torchsde": 7,
+          "imageio[ffmpeg]": 6,
+          "imageio[pyav]": 6,
+          "beautifulsoup4": 6,
+          "func_timeout": 6,
+          "gradio": 5,
+          "webcolors": 1,
+          "transnetv2-pytorch": 1,
+          "tensorflow": 1,
+          "scikit_image": 4,
+          "scikit_learn": 4,
+          "opencv-contrib-python": 4,
+          "pymatting": 4,
+          "blend_modes": 4,
+          "loguru": 5,
+          "colour-science": 4,
+          "wget": 4,
+          "typer_config": 2,
+          "fastapi": 5,
+          "blind-watermark": 2,
+          "qrcode": 2,
+          "pyzbar": 2,
+          "psd-tools": 2,
+          "zhipuai": 2,
+          "typer-config": 2,
+          "wandb": 3,
+          "conformer": 2,
+          "deepspeed": 2,
+          "hyperpyyaml": 2,
+          "inflect": 2,
+          "pyarrow": 2,
+          "lightning": 5,
+          "openai-whisper": 2,
+          "tensorrt-cu12": 2,
+          "tensorrt-cu12-bindings": 2,
+          "tensorrt-cu12-libs": 2,
+          "grpcio": 1,
+          "grpcio-tools": 1,
+          "av": 4,
+          "autoawq": 1,
+          "onnx": 5,
+          "tomli": 2,
+          "xatlas": 2,
+          "pymeshlab": 2,
+          "pygltflib": 2,
+          "pybind11": 2,
+          "setuptools": 1,
+          "urllib3": 3,
+          "pyopenssl": 2,
+          "watchdog": 2,
+          "lark-parser": 2,
+          "rembg[gpu]": 2,
+          "json-repair": 1,
+          "scenedetect[opencv-headless]": 1,
+          "loralib": 1,
+          "natsort": 1,
+          "faster_whisper": 1,
+          "simple-lama-inpainting": 1,
+          "webdataset": 1,
+          "onnx2torch": 2,
+          "pywavelets": 1,
+          "open-clip-torch": 3,
+          "pytorch-lightning": 3,
+          "fsspec": 1,
+          "surrealist": 1,
+          "pyvips": 1,
+          "diffusers[torch]": 1,
+          "easygui": 1,
+          "uvicorn": 1,
+          "lycoris-lora": 1,
+          "dadaptation": 1,
+          "xformers": 1,
+          "optimum-quanto": 1,
+          "triton-windows": 2,
+          "libros": 1,
+          "s3tokenizer": 2,
+          "blendmodes": 3,
+          "pillow_avif_plugin": 2,
+          "roma": 2,
+          "pytorch3d": 2,
+          "gfpgan": 2,
+          "sam2": 2,
+          "jaxtyping": 2,
+          "tb-nightly": 2,
+          "smplx": 2,
+          "plyfile": 2,
+          "chumpy": 2,
+          "mmgp": 2,
+          "qwen-vl-utils": 2
+        }
+      }
+    },
+    "numpy1_gpu": {
+      "nodes": [
+        "ComfyUI_OmniGen_Wrapper",
+        "Comfyui-SecNodes",
+        "comfyui_controlnet_aux",
+        "ComfyUI_JR_DreamID-V",
+        "ComfyUI_CatVTON_Wrapper",
+        "ComfyUI-SeedVR2_VideoUpscaler",
+        "ComfyUI-Image-Filters",
+        "ComfyUI-FramePackWrapper_PlusOne",
+        "comfyui-dream-project",
+        "ComfyUI-FramePackWrapper",
+        "ComfyUI_InvSR",
+        "FitDiT-ComfyUI",
+        "ComfyUI-PhotoMaker-Plus"
+      ],
+      "count": 13,
+      "features": {
+        "numpy_version": [
+          "1.x"
+        ],
+        "torch_version": [
+          "2.x"
+        ],
+        "has_gpu": true,
+        "has_audio": false,
+        "has_video": true,
+        "primary_packages": {
+          "transformers": 7,
+          "diffusers": 9,
+          "numpy": 13,
+          "datasets": 1,
+          "accelerate": 5,
+          "timm": 3,
+          "peft": 6,
+          "safetensors": 5,
+          "huggingface_hub": 6,
+          "pillow": 6,
+          "scikit-image": 5,
+          "scipy": 8,
+          "hydra-core": 2,
+          "omegaconf": 8,
+          "ninja": 2,
+          "iopath": 2,
+          "packaging": 2,
+          "opencv-python-headless": 2,
+          "torch": 6,
+          "importlib_metadata": 2,
+          "opencv-python": 8,
+          "filelock": 2,
+          "einops": 7,
+          "torchvision": 8,
+          "pyyaml": 2,
+          "python-dateutil": 2,
+          "mediapipe": 3,
+          "fvcore": 2,
+          "yapf": 3,
+          "ftfy": 2,
+          "addict": 2,
+          "yacs": 2,
+          "trimesh[easy]": 2,
+          "albumentations": 3,
+          "scikit-learn": 2,
+          "matplotlib": 5,
+          "easydict": 1,
+          "decord": 1,
+          "tqdm": 3,
+          "onnxruntime": 3,
+          "psutil": 2,
+          "rotary_embedding_torch": 2,
+          "gguf": 2,
+          "opencv-contrib-python": 1,
+          "opencv-contrib-python-headless": 2,
+          "pymatting": 1,
+          "imageio": 2,
+          "pilgram": 2,
+          "evalidate": 2,
+          "huggingface-hub": 1,
+          "pyiqa": 1,
+          "bitsandbytes": 1,
+          "protobuf": 1,
+          "python-box": 1,
+          "loguru": 1,
+          "onnxruntime-gpu": 1,
+          "insightface": 1
+        }
+      }
+    },
+    "main": {
+      "nodes": [
+        "comfyui-supir",
+        "comfyui-depthcrafter-nodes",
+        "ComfyUI-Fluxpromptenhancer",
+        "ComfyUI-DepthCrafter-Nodes",
+        "Comfyui_Object_Detect_QWen_VL",
+        "ComfyUI_omost",
+        "comfyui-deepseek-r1",
+        "ComfyUI-Miaoshouai-Tagger",
+        "comfyui-tensorops",
+        "comfyui_facetools",
+        "ComfyUI_ADV_CLIP_emb",
+        "ComfyUI-ppm",
+        "ComfyUI_ProPainter_Nodes",
+        "Node_Fun_ComfyUI",
+        "ComfyUI-Snap_Processing",
+        "ComfyUI_Nunchaku_InsertAnything",
+        "ComfyUI-GGUF",
+        "ComfyUI-MagicWan",
+        "ComfyUI-GLM4",
+        "comfyui-RadialAttention",
+        "Comfyui-LG_GroupExecutor",
+        "ComfyUI-ShellAgent-Plugin",
+        "ComfyUI-HunyuanVideoSamplerSave",
+        "Steerable-Motion",
+        "ComfyUI-IC-Light-kijai",
+        "ComfyUI-SuperBeasts",
+        "comfyui_memory_cleanup",
+        "Comfyui-zhenzhen",
+        "ComfyUi_NNLatentUpscale",
+        "ComfyUI-VideoHelperSuite",
+        "ComfyUI-LatentSync-Node",
+        "ComfyUI_IPAdapter_plus",
+        "ComfyUI-UNO",
+        "ComfyUI-HunyuanVideoWrapper",
+        "comfyui-advanced-controlnet",
+        "ComfyUI-Redux-Prompt",
+        "sd-perturbed-attention",
+        "ComfyUI-qwenmultiangle",
+        "ComfyUI-Tripo",
+        "ComfyUI-Detail-Daemon",
+        "SDXL_EcomID_ComfyUI",
+        "Comfyui-DiffusersUtils",
+        "comfy-image-saver",
+        "comfyui_custom_nodes_alekpet",
+        "ComfyUI-LG_SamplingUtils",
+        "ComfyUI_UltimateSDUpscale",
+        "comfy_mtb",
+        "comfyui-inpaint-cropandstitch",
+        "ICEdit-ComfyUI-official",
+        "comfyui-prompt-control",
+        "ComfyUI-enricos-nodes",
+        "comfyui_ipadapter_plus",
+        "Comfyui_Flux_Style_Adjust",
+        "ComfyUI-Inpaint-CropAndStitch",
+        "ComfyUI-HunyuanVideoMultiLora",
+        "Comfyui_leffa",
+        "sdxl_prompt_styler",
+        "comfyui_ssl_gemini_EXP",
+        "ComfyUI-TopazVideoAI",
+        "ComfyUI-BiRefNet-ZHO",
+        "ComfyUI_yanc",
+        "ComfyUI-QwenImageLoraLoader",
+        "ComfyUI-Advanced-ControlNet",
+        "SeargeSDXL",
+        "ComfyUI-GIMM-VFI",
+        "janus-pro",
+        "comfyui_segment_anything",
+        "ComfyUI-SuperUltimateVaceTools",
+        "comfyui-portrait-master",
+        "AFL_public",
+        "ComfyUI-wanBlockswap",
+        "AIGODLIKE-ComfyUI-Translation",
+        "comfy-mtb",
+        "EasyComfy",
+        "wan22_prompt_selector",
+        "ComfyUI_ASR",
+        "ComfyMath",
+        "ComfyUI_KimNodes",
+        "comfyui-videohelpersuite",
+        "MIP-Adapter-ComfyUI",
+        "ComfyUI-ImageMotionGuider",
+        "ComfyUI_Custom_Nodes_AlekPet",
+        "ComfyUI-WD14-Tagger",
+        "ComfyUI-Easy-Use",
+        "comfyui-easy-use",
+        "comfyui-mask-util",
+        "ComfyUI-WildPromptor",
+        "D2-nodes-ComfyUI",
+        "ComfyUI_InstantID",
+        "comfyui-ollama",
+        "ComfyUI_Mokkaboss1",
+        "ComfyUI_Noise",
+        "ComfyUI-WanMoeKSampler",
+        "comfyui-frame-interpolation",
+        "ComfyUI-VideoUpscale_WithModel",
+        "ComfyUI-Custom-Scripts",
+        "rgthree-comfy",
+        "Comfyui_Prompt_Edit",
+        "Derfuu_ComfyUI_ModdedNodes",
+        "ComfyUI_MiniCPM-V-4_5",
+        "ComfyUI-Gemini",
+        "ComfyUI_CryptoCat",
+        "Node_InsertAnything",
+        "comfyui_workflow_auto_optimization",
+        "Flux-Prompt-Generator",
+        "comfyui-image-round",
+        "ComfyUI_RH_APICall",
+        "ComfyUI-TiledDiffusion",
+        "ComfyUI-DepthAnythingV2",
+        "LoadLoraWithTags",
+        "comfyui-VideoHelperSuite",
+        "comfyui-Impact-Pack",
+        "rembg-comfyui-node-better",
+        "comfyui_glslnodes",
+        "teacachehunyuanvideo",
+        "ComfyUI-FlashVSR_Ultra_Fast",
+        "ComfyUI-MingNodes",
+        "Comfyui-LG_Relight",
+        "ComfyUI-MochiEdit",
+        "ComfyUI-Long-CLIP",
+        "Node_Nunchaku_InsertAnything",
+        "ComfyUI-WanVideoKsampler",
+        "BizyAir",
+        "Comfyui_TTP_Toolset",
+        "ComfyUI_AdvancedRefluxControl",
+        "ComfyUI-Impact-Pack",
+        "Comfyui_LG_Tools",
+        "ComfyUI_BiRefNet_ll",
+        "teacache",
+        "ComfyUI-ColorshiftColor",
+        "ComfyUI_tinyterraNodes",
+        "cg-use-everywhere",
+        "ComfyUI-Wan22FMLF",
+        "comfyui-wd14-tagger",
+        "ComfyUI-AutomaticCFG",
+        "comfyui_extractstoryboards",
+        "ComfyUI_FlashVSR",
+        "ComfyUI-Depth-Pro",
+        "Comfyui-Qwen-image-edit-CharacterConsistency",
+        "ComfyUI-GPENO",
+        "ComfyUI-SP-Nodes",
+        "Comfyui-GeminiBanana",
+        "ComfyUI-TangoFlux",
+        "ComfyUI-Watermark-Detection",
+        "ComfyUI_StringOps",
+        "ComfyUI-HunyuanLoom",
+        "ComfyUI_SimpleTiles",
+        "comfyui-inpaint-nodes",
+        "ComfyUI-APQNodes",
+        "wanblockswap",
+        "comfyui-HunyuanVideoWrapper",
+        "comfyui_essentials",
+        "FluxText-ComfyUI",
+        "ComfyUI-GigapixelAI",
+        "ComfyUI-TeaCache",
+        "ComfyUI-IC-Light-Native",
+        "ComfyUI_experiments",
+        "ComfyUI-Gemini_Flash_2.0_Exp",
+        "comfyui-inspyrenet-rembg",
+        "ComfyUI-SeqImageLoader",
+        "ComfyUI-FluxRegionAttention",
+        "ComfyUI-CogVideoX-MZ",
+        "HivisionIDPhotos-ComfyUI",
+        "ComfyUI_FizzNodes",
+        "Comfy-Topaz",
+        "ComfyUI-Fluxtapoz",
+        "Comfyui-QwenEditUtils",
+        "Comfyui-ergouzi-DGNJD",
+        "ComfyUI-KLingAI-API",
+        "Comfyui_PDuse",
+        "topazvideoai",
+        "comfyui-animatediff",
+        "LanPaint",
+        "ComfyUI_Text_Translation",
+        "ComfyUI_SVFR",
+        "ComfyUI_Comfyroll_CustomNodes",
+        "ComfyUI_Isulion",
+        "ComfyUI_densediffusion",
+        "ComfyUI_JPS-Nodes",
+        "ComfyUI_Yvann-Nodes",
+        "ComfyUI-MelBandRoFormer",
+        "comfyui-prompt-composer",
+        "comfyui_face_parsing",
+        "ComfyUI_PuLID_Flux_ll",
+        "comfyui-propost",
+        "AuraSR-ComfyUI",
+        "ComfyUI-TeaCacheHunyuanVideo",
+        "Comfyui_LG_Advertisement",
+        "ComfyUI-QualityOfLifeSuit_Omar92",
+        "Comfyui-chatgpt-api",
+        "ComfyUI-QwenVL",
+        "ComfyUI-RexOmni",
+        "Comfy-WaveSpeed",
+        "ComfyUI-WanStartEndFramesNative",
+        "ComfyUI-Allor",
+        "ComfyUI-VideoNoiseWarp",
+        "ComfyUI-PainterI2V",
+        "cg-image-picker",
+        "ComfyUI_ACE-Step",
+        "ComfyUI-SCAIL-Pose",
+        "mikey_nodes",
+        "ComfyUI_StoryDiffusion",
+        "ComfyUI-WanAnimate-Enhancer",
+        "ComfyUI-YCNodes",
+        "ComfyUI-AnimateDiff-Evolved",
+        "comfyui-purgevram",
+        "ComfyUI-DD-Translation",
+        "efficiency-nodes-comfyui",
+        "DZ-FaceDetailer",
+        "ComfyUI-Crystools",
+        "ComfyUI-Video-Matting",
+        "Comfyui_Redux_Advanced",
+        "ComfyUI-Janus-Pro",
+        "ComfyUI-segment-anything-2",
+        "ComfyUI-LBMWrapper",
+        "ComfyUI-LoaderUtils",
+        "comfyui-depthanythingv2",
+        "ComfyUI-Lightning",
+        "ComfyUI-Kolors-MZ",
+        "LG_Advertisement",
+        "comfyui-nodes-docs",
+        "ComfyUI-DataSet",
+        "HandFixer",
+        "ComfyUI_HF_Servelress_Inference",
+        "PuLID_ComfyUI",
+        "ComfyUI-DiffBIR",
+        "comfyui-Inspire-Pack",
+        "ComfyUI-ImageAutotone",
+        "comfyui-portrait-master-zh-cn",
+        "stability-ComfyUI-nodes",
+        "ComfyUI-KEEP",
+        "CharacterFaceSwap",
+        "Comfyui-LatentUtils",
+        "Comfyui_Object_Migration",
+        "comfyui-animatediff-evolved",
+        "onebuttonprompt",
+        "Comfyui_TTP_CN_Preprocessor",
+        "ComfyUI_pixtral_large",
+        "sd-dynamic-thresholding",
+        "ComfyUI_RH_LLM_API",
+        "ComfyUI_essentials",
+        "ComfyUI-DeepSeek-JanusPro",
+        "ComfyUI-Flowty-LDSR",
+        "ComfyUI-TrackingNodes",
+        "ComfyUI_FaceAnalysis",
+        "ComfyUI_Stable_Makeup",
+        "Lucy-Edit-ComfyUI",
+        "ComfyUI-JDCN",
+        "ComfyUI-CCSR",
+        "ComfyUI-Chibi-Nodes",
+        "ComfyUI_DiffuEraser",
+        "Comfyui-Minimap",
+        "ComfyUI-Frame-Interpolation",
+        "ComfyUI-MochiWrapper",
+        "ComfyUI-SD3LatentSelectRes",
+        "ComfyUI-ZeroShot-MTrans",
+        "Comfyui-Memory_Cleanup",
+        "comfyui-inpainteasy",
+        "ComfyUI_Diffree",
+        "ComfyUI-HunyuanImageLatentToVideoLatent",
+        "ComfyUI-PainterLTXV2",
+        "wlsh_nodes",
+        "ComfyUI-TagClassifier",
+        "ComfyUI_FoleyCrafter",
+        "ControlFlowUtils",
+        "ComfyUI-Image-Selector",
+        "comfyui-basic-math",
+        "ComfyUI_TiledKSampler",
+        "ComfyUI_EchoMimic",
+        "ComfyUI_smZNodes",
+        "ComfyUI-EulerDiscreteScheduler",
+        "Comfyui_HeyGem",
+        "comfyui-various",
+        "ComfyUI_InstantIR_Wrapper",
+        "ComfyUI-Hunyuan3d-2-1",
+        "ComfyUI-Logic",
+        "ComfyUI-IC-Light",
+        "ComfyUI-Kontext-Inpainting",
+        "style_aligned_comfy",
+        "comfyui-magic-clothing",
+        "rembg-comfyui-node",
+        "ComfyUI-Molmo",
+        "sdxl-recommended-res-calc",
+        "comfyui-layerstyle",
+        "ComfyUI-Only",
+        "comfyui_jankhidiffusion",
+        "facerestore_cf",
+        "ComfyUI-InstantX-IPAdapter-SD3",
+        "ComfyUI-LivePortraitKJ",
+        "ComfyUI-ModelChecker",
+        "ComfyUI_WordCloud",
+        "ComfyUI-post-processing-nodes",
+        "ComfyUI-fastblend",
+        "ComfyUI_MiniCPM-V-2_6-int4",
+        "comfyui-tooling-nodes",
+        "ComfyUI-piFlow",
+        "ComfyUI_Mira",
+        "ComfyLiterals",
+        "wuyingDiT",
+        "ComfyUI-ReservedVRAM",
+        "ComfyUI-WanAnimatePreprocess",
+        "comfyui_UltimateSDUpscale",
+        "Comfyui-In-Context-Lora-Utils",
+        "masquerade-nodes-comfyui",
+        "ModelCheckeBackend",
+        "ComfyUI-HunyuanVideo-Nyan-24-Dec-24"
+      ],
+      "count": 306,
+      "features": {
+        "numpy_version": [],
+        "torch_version": [],
+        "has_gpu": true,
+        "has_audio": true,
+        "has_video": true,
+        "primary_packages": {
+          "transformers": 42,
+          "open-clip-torch": 4,
+          "pillow": 54,
+          "pytorch-lightning": 9,
+          "omegaconf": 15,
+          "accelerate": 34,
+          "fsspec": 1,
+          "kornia": 3,
+          "torch": 58,
+          "diffusers": 33,
+          "huggingface_hub": 13,
+          "bitsandbytes": 11,
+          "protobuf": 6,
+          "openai": 5,
+          "requests": 15,
+          "matplotlib": 31,
+          "timm": 14,
+          "opencv-python": 58,
+          "replicate": 1,
+          "fal-client": 1,
+          "pyqt5": 2,
+          "gguf": 2,
+          "sentencepiece": 8,
+          "zhipuai": 2,
+          "numpy": 61,
+          "aiofiles": 1,
+          "pydantic": 2,
+          "imageio-ffmpeg": 9,
+          "brotli": 1,
+          "pillow_heif": 1,
+          "easydict": 2,
+          "psutil": 9,
+          "aiohttp": 6,
+          "aiohttp-cors": 3,
+          "gitpython": 6,
+          "matrix-client": 2,
+          "huggingface-hub": 11,
+          "nest_asyncio": 2,
+          "mediapipe": 6,
+          "einops": 26,
+          "face-alignment": 1,
+          "decord": 3,
+          "ffmpeg-python": 5,
+          "safetensors": 8,
+          "soundfile": 3,
+          "tripo3d": 2,
+          "insightface": 10,
+          "onnxruntime": 18,
+          "onnxruntime-gpu": 14,
+          "piexif": 10,
+          "qrcode[pil]": 2,
+          "requirements-parser": 2,
+          "rembg": 10,
+          "imageio_ffmpeg": 4,
+          "rich": 5,
+          "rich_argparse": 4,
+          "cachetools": 6,
+          "qrcode": 2,
+          "requirements-parserx": 2,
+          "av": 3,
+          "fvcore": 1,
+          "imageio": 5,
+          "pandas": 6,
+          "pycocotools": 3,
+          "pyyaml": 8,
+          "peft": 12,
+          "regex": 3,
+          "scikit-image": 12,
+          "scipy": 13,
+          "tokenizers": 1,
+          "torchmetrics": 5,
+          "tqdm": 15,
+          "cloudpickle": 1,
+          "google-genai": 3,
+          "cupy-cuda12x": 2,
+          "yacs": 1,
+          "color-matcher": 1,
+          "aiohttp-sse": 2,
+          "faster_whisper": 2,
+          "moviepy": 6,
+          "langid": 2,
+          "jieba": 4,
+          "pixeloe": 5,
+          "modelscope": 2,
+          "oss2": 2,
+          "imgviz": 2,
+          "tensorboard": 1,
+          "openai-clip": 1,
+          "scikit-learn": 3,
+          "clip_interrogator": 4,
+          "lark": 4,
+          "opencv-python-headless": 10,
+          "spandrel": 4,
+          "google-generativeai": 5,
+          "ollama": 2,
+          "torchvision": 25,
+          "torchaudio": 13,
+          "pyzipper": 2,
+          "websockets": 3,
+          "websocket-client": 2,
+          "segment-anything": 4,
+          "dill": 4,
+          "moderngl": 2,
+          "snowy": 1,
+          "triton": 2,
+          "triton-windows": 1,
+          "bizyui": 1,
+          "bizyengine": 1,
+          "opencv-contrib-python": 3,
+          "transparent-background": 5,
+          "comfyui-frontend-package": 1,
+          "colorama": 2,
+          "torchsde": 2,
+          "ftfy": 8,
+          "datasets": 2,
+          "nltk": 1,
+          "ntplib": 1,
+          "openpyxl": 1,
+          "chardet": 1,
+          "pytz": 1,
+          "numba": 4,
+          "colour-science": 6,
+          "sounddevice": 1,
+          "xformers": 2,
+          "numexpr": 1,
+          "einshape": 2,
+          "pyjwt": 1,
+          "httpx": 1,
+          "xlrd": 1,
+          "translators": 1,
+          "scikit-video": 2,
+          "openunmix": 2,
+          "termcolor": 1,
+          "scipy.signal": 1,
+          "librosa": 4,
+          "rotary_embedding_torch": 2,
+          "opencv-contrib-python-headless": 1,
+          "ultralytics": 5,
+          "cython": 2,
+          "facexlib": 4,
+          "hf_xet": 2,
+          "shapely": 2,
+          "pyclipper": 2,
+          "ninja": 2,
+          "onnx": 3,
+          "pypinyin": 2,
+          "pytorch_lightning": 2,
+          "hangul-romanize": 2,
+          "num2words": 2,
+          "spacy": 2,
+          "loguru": 1,
+          "py3langid": 1,
+          "cutlet": 1,
+          "taichi": 1,
+          "spaces": 2,
+          "clip-interrogator": 2,
+          "simpleeval": 2,
+          "deepdiff": 2,
+          "pynvml": 2,
+          "py-cpuinfo": 2,
+          "jetson-stats": 1,
+          "sageattention": 2,
+          "torchao": 1,
+          "wordcloud": 4,
+          "networkx": 2,
+          "groq": 1,
+          "anthropic": 1,
+          "streamlit": 2,
+          "gradio": 2,
+          "webcolors": 1,
+          "addict": 3,
+          "future": 3,
+          "lmdb": 3,
+          "yapf": 3,
+          "attrdict": 1,
+          "supervision": 1,
+          "dlib": 2,
+          "color_matcher": 2,
+          "taming-transformers": 2,
+          "torchdiffeq": 1,
+          "dctorch": 1,
+          "jsonmerge": 1,
+          "clean-fid": 1,
+          "clip-anytorch": 1,
+          "ipython": 2,
+          "lpips": 3,
+          "torchtyping": 2,
+          "compel": 1,
+          "trimesh": 1,
+          "pymeshlab": 1,
+          "pygltflib": 1,
+          "xatlas": 1,
+          "open3d": 1,
+          "configargparse": 1,
+          "pybind11": 1,
+          "meshlib": 1,
+          "tensorflow": 2,
+          "py7zr": 1,
+          "tb-nightly": 1,
+          "argostranslate": 1,
+          "opencv_python": 1,
+          "ray": 1,
+          "xfuser": 1,
+          "wobs": 1,
+          "opentelemetry-sdk": 1,
+          "nvidia-ml-py": 3
+        }
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "package": "opencv-python",
+      "type": "version_conflict",
+      "severity": "high",
+      "requirements": {
+        ">=4.5.0": [
+          "ComfyUI-Video-Segmentation",
+          "PIP_ArtisticWords",
+          "PIP_ArtisticWords",
+          "ComfyUI_MatAnyone_Kytra",
+          "ComfyUI_MatAnyone_Kytra",
+          "TT-tools",
+          "ComfyUI-AutoSplitGridImage",
+          "ComfyUI-AutoSplitGridImage"
+        ],
+        ">=4.7.0.72": [
+          "ComfyUI-Image-Filters",
+          "Comfyui-reactor-node",
+          "ComfyUI-ReActor",
+          "ComfyUI-ReActor",
+          "ComfyUI-Inference-Core-Nodes",
+          "comfyui-reactor-node",
+          "comfyui-reactor-node",
+          "comfyui_controlnet_aux",
+          "comfyui_controlnet_aux"
+        ],
+        ">=4.7.0.68": [
+          "ComfyUI-MMAudio"
+        ],
+        ">=4.11.0.86": [
+          "ComfyUI_InfiniteYou",
+          "ComfyUI_InfiniteYou"
+        ],
+        "~=4.8.1.78": [
+          "comfyui_bmad_nodes",
+          "comfyui_bmad_nodes"
+        ],
+        ">=4.8.0": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM",
+          "ComfyUI-SDMatte",
+          "ComfyUI-SDMatte",
+          "ComfyUI-SAM3",
+          "ComfyUI-SAM3",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-VideoBlender",
+          "ComfyUI-VideoBlender"
+        ],
+        ">=4.10.0": [
+          "ComfyUI_RyanOnTheInside",
+          "ComfyUI_RyanOnTheInside"
+        ],
+        ">=4.9.0.80": [
+          "ComfyUI-HyperLoRA",
+          "ComfyUI-HyperLoRA",
+          "hyperlora",
+          "hyperlora"
+        ],
+        ">=4.7.0": [
+          "ComfyUI-SDPose-OOD",
+          "ComfyUI-SDPose-OOD",
+          "ComfyUI-RMBG",
+          "ComfyUI-RMBG"
+        ],
+        ">=4.10.0.84": [
+          "ComfyUI_HelloMeme"
+        ],
+        ">=4.8.1.78": [
+          "ComfyUI-UltraPixel"
+        ]
+      },
+      "recommendation": "建议使用版本 >=4.8.0（10 个节点）"
+    },
+    {
+      "package": "sentencepiece",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=0.2.0": [
+          "ComfyUI-WanVideoWrapper-MultiTalk",
+          "ComfyUI-WanVideoStartEndFrames",
+          "ComfyUI-MMAudio",
+          "ComfyUI-PyramidFlowWrapper",
+          "ComfyUI-IPAdapter-Flux",
+          "ComfyUI-IPAdapter-Flux",
+          "ComfyUI-WanVideoWrapper"
+        ],
+        ">=0.1.99": [
+          "ComfyUI-Omini-Kontext"
+        ],
+        ">=0.1.97": [
+          "ComfyUI_ExtraModels"
+        ],
+        "==0.1.99": [
+          "ComfyUI-MiniCPM-Plus",
+          "ComfyUI-MiniCPM-Plus"
+        ],
+        "==0.2.0": [
+          "ComfyUI_SLK_joy_caption_two"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.2.0（7 个节点）"
+    },
+    {
+      "package": "protobuf",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=4.0.0": [
+          "ComfyUI-Omini-Kontext"
+        ],
+        ">=3.20.3": [
+          "ComfyUI_ExtraModels"
+        ],
+        ">=4.25.4": [
+          "ComfyUI-PyramidFlowWrapper",
+          "ComfyUI-PyramidFlowWrapper"
+        ],
+        "==4.25": [
+          "ComfyUI_NTCosyVoice"
+        ],
+        ">=4.25.5": [
+          "ComfyUI-IPAdapter-Flux",
+          "ComfyUI-IPAdapter-Flux"
+        ],
+        ">=3.20": [
+          "ComfyUI_omost",
+          "ComfyUI_omost"
+        ],
+        ">=3.20.2,<6.0.0": [
+          "ComfyUI-RMBG",
+          "ComfyUI-RMBG"
+        ],
+        "==3.20": [
+          "ComfyUI_Light_A_Video",
+          "ComfyUI_Light_A_Video"
+        ]
+      },
+      "recommendation": "建议使用版本 >=4.25.4（2 个节点）"
+    },
+    {
+      "package": "numpy",
+      "type": "version_conflict",
+      "severity": "critical",
+      "requirements": {
+        ">=1.19.0": [
+          "ComfyUI-Video-Segmentation",
+          "TT-tools",
+          "comfyui-relight"
+        ],
+        ">=1.26.4": [
+          "ComfyUI_ycHunyuanVideoFoley",
+          "ComfyUI-AdvancedLivePortrait",
+          "RES4LYF"
+        ],
+        ">=1.20.0": [
+          "PIP_ArtisticWords",
+          "PIP_ArtisticWords",
+          "ComfyUI-Easy-IndexTTS2",
+          "ComfyUI-Easy-IndexTTS2",
+          "ComfyUI_MatAnyone_Kytra",
+          "ComfyUI_MatAnyone_Kytra"
+        ],
+        ">=1.21.0": [
+          "comfyui-zhipu",
+          "ComfyUI-MiniCPM-Plus",
+          "ComfyUI-MiniCPM-Plus",
+          "ComfyUI-AutoSplitGridImage",
+          "ComfyUI-AutoSplitGridImage",
+          "Comfyui-HYPIR"
+        ],
+        "<=1.26.4": [
+          "ComfyUI-MMAudio",
+          "ComfyUI-PyramidFlowWrapper",
+          "ComfyUI-PyramidFlowWrapper",
+          "ComfyUI_FaceShaper"
+        ],
+        ">=1.26": [
+          "ComfyUI-Easy-Sam3",
+          "ComfyUI-Easy-Sam3",
+          "ComfyUI-SAM3",
+          "ComfyUI-SAM3"
+        ],
+        ">=1.24.0": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-VideoBlender",
+          "ComfyUI-VideoBlender"
+        ],
+        ">=1.26.2": [
+          "ComfyUI-MVAdapter",
+          "ComfyUI-MVAdapter"
+        ],
+        "==1.26.3": [
+          "Comfyui-reactor-node",
+          "comfyui-reactor-node",
+          "comfyui-reactor-node"
+        ],
+        "==1.26.4": [
+          "ComfyUI-ReActor",
+          "ComfyUI-ReActor",
+          "ComfyUI_SLK_joy_caption_two"
+        ],
+        "<2.0": [
+          "ComfyUI_CatVTON_Wrapper"
+        ],
+        "<2.0,>=1.18": [
+          "comfyui-dream-project",
+          "comfyui-dream-project"
+        ],
+        "<2": [
+          "ComfyUI-PhotoMaker-Plus",
+          "ComfyUI_InvSR",
+          "ComfyUI_OmniGen_Wrapper"
+        ],
+        ">=1.23.5": [
+          "ComfyUI-UltraPixel"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.20.0（6 个节点）"
+    },
+    {
+      "package": "pillow",
+      "type": "version_conflict",
+      "severity": "medium",
+      "requirements": {
+        ">=8.0.0": [
+          "ComfyUI-Video-Segmentation",
+          "comfyui-zhipu",
+          "TT-tools",
+          "Comfyui-SecNodes",
+          "Comfyui-SecNodes",
+          "ComfyUI-AutoSplitGridImage",
+          "ComfyUI-AutoSplitGridImage",
+          "Comfyui-HYPIR"
+        ],
+        ">=9.0.0": [
+          "PIP_ArtisticWords",
+          "PIP_ArtisticWords",
+          "ComfyUI_MatAnyone_Kytra",
+          "ComfyUI_MatAnyone_Kytra",
+          "comfyui-relight"
+        ],
+        ">=9.4.0": [
+          "comfyui-supir",
+          "comfyui-supir",
+          "ComfyUI-SUPIR",
+          "ComfyUI-SUPIR",
+          "ComfyUI-SDPose-OOD",
+          "ComfyUI-SDPose-OOD"
+        ],
+        ">=9.5.0": [
+          "comfyui-mixlab-nodes",
+          "comfyui-mixlab-nodes",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-IF_VideoPrompts"
+        ],
+        ">=10.0.0": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM"
+        ],
+        ">=10.3.0": [
+          "comfyui-KJNodes",
+          "comfyui-KJNodes",
+          "ComfyUI-KJNodes",
+          "ComfyUI-KJNodes"
+        ],
+        ">=10.2.0": [
+          "ComfyUI-Florence2",
+          "ComfyUI_HelloMeme"
+        ],
+        ">=10.1.0": [
+          "ComfyUI-MiniCPM-Plus",
+          "ComfyUI-MiniCPM-Plus",
+          "ComfyUI_LayerStyle_Advance",
+          "ComfyUI-Gemini-API",
+          "ComfyUI-Gemini-API",
+          "ComfyUI_SLK_joy_caption_two"
+        ],
+        ">=10.4.0": [
+          "ComfyUI_SLK_joy_caption_two"
+        ]
+      },
+      "recommendation": "建议使用版本 >=8.0.0（8 个节点）"
+    },
+    {
+      "package": "ftfy",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=6.1.1": [
+          "ComfyUI-MMAudio",
+          "ComfyUI-MMAudio"
+        ],
+        "==6.1.1": [
+          "ComfyUI-Easy-Sam3",
+          "ComfyUI-Easy-Sam3",
+          "ComfyUI-SAM3",
+          "ComfyUI-SAM3"
+        ]
+      },
+      "recommendation": "建议使用版本 ==6.1.1（4 个节点）"
+    },
+    {
+      "package": "accelerate",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=1.2.1": [
+          "ComfyUI-WanVideoWrapper-MultiTalk",
+          "ComfyUI-WanVideoStartEndFrames",
+          "ComfyUI-WanVideoWrapper"
+        ],
+        ">=0.26.0": [
+          "Ruyi-Models",
+          "Ruyi-Models",
+          "ComfyUI_YuE",
+          "ComfyUI_YuE",
+          "ComfyUI-Florence2",
+          "ComfyUI_LayerStyle_Advance"
+        ],
+        ">=0.25.0": [
+          "ComfyUI-Omini-Kontext",
+          "EasyAnimate",
+          "EasyAnimate",
+          "easyanimate",
+          "easyanimate"
+        ],
+        ">=0.22.0": [
+          "ComfyUI-Marigold",
+          "ComfyUI-Marigold"
+        ],
+        ">=0.33.0": [
+          "ComfyUI-MMAudio",
+          "ComfyUI-CogVideoXWrapper",
+          "ComfyUI-CogVideoXWrapper"
+        ],
+        ">=0.23.0": [
+          "ComfyUI_ExtraModels"
+        ],
+        "==0.23.0": [
+          "Lora-Training-in-Comfy"
+        ],
+        ">=0.30.0": [
+          "ComfyUI-PyramidFlowWrapper",
+          "ComfyUI-PyramidFlowWrapper",
+          "ComfyUI_CatVTON_Wrapper"
+        ],
+        ">=1.1.1": [
+          "ComfyUI-MVAdapter",
+          "ComfyUI-FramerWrapper",
+          "ComfyUI_HelloMeme"
+        ],
+        ">=0.17.0": [
+          "ComfyUI-DepthCrafter-Nodes",
+          "ComfyUI-DepthCrafter-Nodes",
+          "comfyui-depthcrafter-nodes",
+          "comfyui-depthcrafter-nodes"
+        ],
+        ">=0.30.1": [
+          "Comfyui_CXH_joy_caption",
+          "ComfyUI-MiniCPM-Plus",
+          "ComfyUI-MiniCPM-Plus"
+        ],
+        ">=0.29.0": [
+          "ComfyUI-BrushNet"
+        ],
+        ">=1.10": [
+          "ComfyUI-nunchaku",
+          "ComfyUI-nunchaku"
+        ],
+        ">=1.6.0": [
+          "ComfyUI-FramePackWrapper_Plus",
+          "ComfyUI_RH_FramePack",
+          "ComfyUI-FramePackWrapper_PlusOne"
+        ],
+        ">=0.20.0": [
+          "Comfyui-HYPIR"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.26.0（6 个节点）"
+    },
+    {
+      "package": "einops",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=0.7.0": [
+          "ComfyUI-Omini-Kontext",
+          "ComfyUI-MMAudio",
+          "ComfyUI-MMAudio",
+          "comfyui-mixlab-nodes",
+          "ComfyUI-SDMatte",
+          "ComfyUI-SDMatte",
+          "ComfyUI-UltraPixel"
+        ],
+        ">=0.6.0": [
+          "ComfyUI_ExtraModels",
+          "ComfyUI-Easy-Sam3",
+          "ComfyUI-Easy-Sam3",
+          "ComfyUI-SAM3"
+        ],
+        "==0.7.0": [
+          "comfyui-mixlab-nodes"
+        ],
+        "==0.8.0": [
+          "x-flux-comfyui",
+          "ComfyUI-IPAdapter-Flux"
+        ],
+        ">=0.8.0": [
+          "ComfyUI_HelloMeme"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.7.0（7 个节点）"
+    },
+    {
+      "package": "diffusers",
+      "type": "version_conflict",
+      "severity": "high",
+      "requirements": {
+        ">=0.33.0": [
+          "ComfyUI-WanVideoWrapper-MultiTalk",
+          "ComfyUI-Marigold",
+          "ComfyUI-Marigold",
+          "ComfyUI-WanVideoWrapper"
+        ],
+        ">=0.33.1": [
+          "ComfyUI-SeedVR2_VideoUpscaler",
+          "ComfyUI-SeedVR2_VideoUpscaler",
+          "ComfyUI-FramePackWrapper",
+          "ComfyUI-FramePackWrapper_Plus",
+          "ComfyUI_HelloMeme",
+          "ComfyUI_RH_FramePack",
+          "ComfyUI-FramePackWrapper_PlusOne",
+          "ComfyUI-CogVideoXWrapper"
+        ],
+        ">=0.32.0": [
+          "ComfyUI-WanVideoStartEndFrames"
+        ],
+        ">=0.28.2": [
+          "Ruyi-Models",
+          "Ruyi-Models"
+        ],
+        ">=0.28.0": [
+          "ComfyUI-MimicMotionWrapper"
+        ],
+        ">=0.27.0": [
+          "ComfyUI-MimicMotionWrapper",
+          "ComfyUI-BrushNet"
+        ],
+        ">=0.25.0": [
+          "ComfyUI-MMAudio",
+          "ComfyUI-SDMatte",
+          "ComfyUI-SDMatte",
+          "ComfyUI-layerdiffuse",
+          "comfyui-layerdiffuse"
+        ],
+        "==0.32.2": [
+          "ComfyUI-easycontrol",
+          "ComfyUI-InstantCharacter"
+        ],
+        ">=0.30.1": [
+          "ComfyUI-PyramidFlowWrapper",
+          "ComfyUI-PyramidFlowWrapper",
+          "EasyAnimate",
+          "easyanimate"
+        ],
+        "==0.27.2": [
+          "ComfyUI_NTCosyVoice"
+        ],
+        ">=0.31.0": [
+          "ComfyUI-MVAdapter",
+          "ComfyUI-FramerWrapper",
+          "FitDiT-ComfyUI",
+          "ComfyUI-Hunyuan3DWrapper",
+          "ComfyUI-Hunyuan3DWrapper",
+          "ComfyUI-CogVideoXWrapper"
+        ],
+        ">=0.26.3": [
+          "ComfyUI-HyperLoRA",
+          "ComfyUI-HyperLoRA",
+          "hyperlora",
+          "hyperlora"
+        ],
+        ">=0.29.1": [
+          "ComfyUI-DepthCrafter-Nodes",
+          "ComfyUI-DepthCrafter-Nodes",
+          "comfyui-depthcrafter-nodes",
+          "comfyui-depthcrafter-nodes"
+        ],
+        "==0.31.0": [
+          "ComfyUI-DreamO"
+        ],
+        ">=0.29.0": [
+          "ComfyUI-BrushNet",
+          "ComfyUI_Sonic",
+          "ComfyUI-Inference-Core-Nodes",
+          "ComfyUI-layerdiffuse",
+          "ComfyUI_OmniGen_Wrapper",
+          "comfyui-layerdiffuse"
+        ],
+        ">=0.30.0": [
+          "ComfyUI-ControlNeXt-SVD"
+        ],
+        ">=0.30.1,<=0.31.0": [
+          "EasyAnimate",
+          "easyanimate"
+        ],
+        ">=0.35": [
+          "ComfyUI-nunchaku",
+          "ComfyUI-nunchaku"
+        ],
+        ">=0.18.0": [
+          "ComfyUI-RMBG"
+        ],
+        ">=0.21.0": [
+          "Comfyui-HYPIR"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.33.1（8 个节点）"
+    },
+    {
+      "package": "torch",
+      "type": "version_conflict",
+      "severity": "critical",
+      "requirements": {
+        ">=1.12.0": [
+          "ComfyUI-Easy-IndexTTS2",
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        ">=2.0.0": [
+          "ComfyUI_RH_DreamID-V",
+          "ComfyUI-Omini-Kontext",
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM",
+          "ComfyUI-SAM3",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-VideoBlender",
+          "ComfyUI-VideoBlender",
+          "ComfyUI_JR_DreamID-V",
+          "Comfyui-HYPIR"
+        ],
+        ">=1.9.0": [
+          "TT-tools",
+          "ComfyUI-Fluxpromptenhancer",
+          "ComfyUI-Fluxpromptenhancer"
+        ],
+        ">=2.0.1": [
+          "ComfyUI-Marigold",
+          "ComfyUI-Marigold"
+        ],
+        ">=2.2,<=2.6.0": [
+          "comfyui_openvino"
+        ],
+        ">=2.1.1": [
+          "ComfyUI-MVAdapter",
+          "ComfyUI-MVAdapter"
+        ],
+        ">=2.1.2": [
+          "EasyAnimate",
+          "EasyAnimate",
+          "easyanimate",
+          "easyanimate"
+        ],
+        ">=1.7.0": [
+          "comfyui-relight",
+          "ComfyUI-AutoSplitGridImage",
+          "ComfyUI-AutoSplitGridImage"
+        ],
+        ">=2.6.0": [
+          "ComfyUI-EsesImageEffectBloom"
+        ]
+      },
+      "recommendation": "建议使用版本 >=2.0.0（11 个节点）"
+    },
+    {
+      "package": "torchvision",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=0.15.0": [
+          "ComfyUI_RH_DreamID-V",
+          "ComfyUI-SAM3",
+          "ComfyUI_JR_DreamID-V",
+          "Comfyui-HYPIR"
+        ],
+        ">=0.9.0": [
+          "ComfyUI-EvTexture",
+          "ComfyUI-EvTexture"
+        ],
+        "<=0.21.0": [
+          "comfyui_openvino"
+        ],
+        ">=0.16.1": [
+          "ComfyUI-MVAdapter",
+          "ComfyUI-MVAdapter"
+        ],
+        ">=0.16.0": [
+          "ComfyUI-SDMatte",
+          "ComfyUI-SDMatte"
+        ],
+        ">=0.18.0": [
+          "ComfyUI_HelloMeme"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.15.0（4 个节点）"
+    },
+    {
+      "package": "tqdm",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=4.66.1": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM",
+          "ComfyUI-SDPose-OOD",
+          "ComfyUI-SDPose-OOD",
+          "ComfyUI-UltraPixel"
+        ],
+        ">=4.65.0": [
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-IF_VideoPrompts"
+        ],
+        ">=4.67.0": [
+          "ComfyUI_HelloMeme"
+        ],
+        "==4.67.1": [
+          "ComfyUI_Light_A_Video",
+          "ComfyUI_Light_A_Video"
+        ],
+        ">=4.60.0": [
+          "Comfyui-HYPIR"
+        ]
+      },
+      "recommendation": "建议使用版本 >=4.66.1（5 个节点）"
+    },
+    {
+      "package": "psutil",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=5.9.0": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM",
+          "ComfyUI-SAM3",
+          "ComfyUI-SAM3"
+        ],
+        ">=5.9.5": [
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-IF_VideoPrompts"
+        ]
+      },
+      "recommendation": "建议使用版本 >=5.9.0（4 个节点）"
+    },
+    {
+      "package": "omegaconf",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=2.3.0": [
+          "ComfyUI-SeedVR2_VideoUpscaler",
+          "ComfyUI-SeedVR2_VideoUpscaler",
+          "ComfyUI-Easy-IndexTTS2",
+          "ComfyUI-MMAudio",
+          "comfyui-mixlab-nodes",
+          "ComfyUI-SDMatte",
+          "ComfyUI-SDMatte",
+          "ComfyUI-RMBG",
+          "ComfyUI-RMBG",
+          "Comfyui-HYPIR"
+        ],
+        ">=2.1.0": [
+          "ComfyUI_MatAnyone_Kytra",
+          "ComfyUI_MatAnyone_Kytra",
+          "Comfyui-SecNodes",
+          "Comfyui-SecNodes"
+        ],
+        "==2.3.0": [
+          "comfyui-mixlab-nodes",
+          "ComfyUI_NTCosyVoice"
+        ]
+      },
+      "recommendation": "建议使用版本 >=2.3.0（10 个节点）"
+    },
+    {
+      "package": "peft",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=0.17.0": [
+          "ComfyUI-SeedVR2_VideoUpscaler",
+          "ComfyUI-SeedVR2_VideoUpscaler",
+          "ComfyUI-WanVideoWrapper"
+        ],
+        ">=0.7.0": [
+          "ComfyUI-Omini-Kontext",
+          "ComfyUI-BrushNet",
+          "ComfyUI-BrushNet"
+        ],
+        ">=0.9.0": [
+          "Comfyui_CXH_joy_caption"
+        ],
+        ">=0.10.0": [
+          "Comfyui-SecNodes",
+          "Comfyui-SecNodes"
+        ],
+        ">=0.17": [
+          "ComfyUI-nunchaku",
+          "ComfyUI-nunchaku"
+        ],
+        ">=0.12.0": [
+          "ComfyUI_LayerStyle_Advance",
+          "ComfyUI_SLK_joy_caption_two"
+        ],
+        ">=0.15.2": [
+          "ComfyUI_HelloMeme"
+        ],
+        "==0.12.0": [
+          "ComfyUI_SLK_joy_caption_two",
+          "Comfyui_JC2",
+          "Comfyui_JC2"
+        ],
+        ">=0.4.0": [
+          "Comfyui-HYPIR"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.17.0（3 个节点）"
+    },
+    {
+      "package": "matplotlib",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        "==3.7.5": [
+          "ComfyUI_NTCosyVoice"
+        ],
+        ">=3.9.1": [
+          "ComfyUI-SDPose-OOD",
+          "ComfyUI-SDPose-OOD"
+        ],
+        ">=3.7.4": [
+          "ComfyUI-UltraPixel"
+        ]
+      },
+      "recommendation": "建议使用版本 >=3.9.1（2 个节点）"
+    },
+    {
+      "package": "aiohttp",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=3.8.5": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM"
+        ]
+      },
+      "recommendation": "建议使用版本 >=3.8.5（2 个节点）"
+    },
+    {
+      "package": "transformers",
+      "type": "version_conflict",
+      "severity": "high",
+      "requirements": {
+        ">=4.37.0": [
+          "ComfyUI_ycHunyuanVideoFoley",
+          "comfyui-deepseek-r1",
+          "comfyui-deepseek-r1"
+        ],
+        ">=4.50.0": [
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        ">=4.37.2": [
+          "Ruyi-Models",
+          "Ruyi-Models",
+          "ComfyUI-IPAdapter-Flux",
+          "ComfyUI-IPAdapter-Flux",
+          "EasyAnimate",
+          "easyanimate"
+        ],
+        ">=4.46.2": [
+          "ComfyUI_AniCrafter",
+          "ComfyUI_AniCrafter",
+          "EasyAnimate",
+          "ComfyUI-FramePackWrapper",
+          "ComfyUI-FramePackWrapper_Plus",
+          "ComfyUI_RH_FramePack",
+          "ComfyUI-FramePackWrapper_PlusOne",
+          "easyanimate"
+        ],
+        ">=4.43.2": [
+          "ComfyUI_LayerStyle"
+        ],
+        ">=4.35.0": [
+          "ComfyUI-Omini-Kontext"
+        ],
+        ">=4.32.1": [
+          "ComfyUI-Marigold",
+          "ComfyUI-Marigold",
+          "ComfyUI-MimicMotionWrapper",
+          "ComfyUI-MimicMotionWrapper"
+        ],
+        ">=4.44.0": [
+          "ComfyUI-MMAudio",
+          "ComfyUI_SLK_joy_caption_two",
+          "ComfyUI_SLK_joy_caption_two"
+        ],
+        ">=4.34.1": [
+          "ComfyUI_ExtraModels"
+        ],
+        ">=4.28.1": [
+          "comfyui-supir",
+          "comfyui-supir",
+          "ComfyUI-SUPIR",
+          "ComfyUI-SUPIR"
+        ],
+        ">=4.36.0": [
+          "comfyui-mixlab-nodes",
+          "comfyui-mixlab-nodes"
+        ],
+        "==4.30.2": [
+          "Lora-Training-in-Comfy"
+        ],
+        ">=4.44.2": [
+          "ComfyUI-PyramidFlowWrapper",
+          "Comfyui_CXH_joy_caption"
+        ],
+        ">=4.49.0": [
+          "ComfyUI-IF_LLM",
+          "Comfyui_Object_Detect_QWen_VL"
+        ],
+        "==4.40.1": [
+          "ComfyUI_NTCosyVoice"
+        ],
+        ">=4.46.3": [
+          "ComfyUI-MVAdapter",
+          "ComfyUI_HelloMeme"
+        ],
+        "==4.57.1": [
+          "soulx-podcast",
+          "soulx-podcast"
+        ],
+        ">=4.38.1": [
+          "ComfyUI-HyperLoRA",
+          "ComfyUI-HyperLoRA",
+          "hyperlora",
+          "hyperlora"
+        ],
+        ">=4.38.0": [
+          "ComfyUI-SDMatte",
+          "ComfyUI-SDMatte",
+          "ComfyUI-Miaoshouai-Tagger",
+          "comfyui-tensorops"
+        ],
+        ">=4.39.0,!=4.50.*": [
+          "ComfyUI-Florence2",
+          "ComfyUI-Florence2"
+        ],
+        ">=4.39.3": [
+          "FitDiT-ComfyUI"
+        ],
+        ">=4.54": [
+          "ComfyUI-nunchaku"
+        ],
+        ">=4.38.2": [
+          "ComfyUI_CatVTON_Wrapper"
+        ],
+        ">=4.40.0": [
+          "comfyui_bmab",
+          "comfyui_bmab"
+        ],
+        ">=4.18.0": [
+          "ComfyUI-Fluxpromptenhancer",
+          "ComfyUI-Fluxpromptenhancer"
+        ],
+        ">=4.45.0": [
+          "ComfyUI_LayerStyle_Advance",
+          "ComfyUI_OmniGen_Wrapper"
+        ],
+        ">=4.41.1": [
+          "ComfyUI_omost",
+          "ComfyUI_omost"
+        ],
+        ">=4.30.0": [
+          "ComfyUI-RMBG",
+          "Comfyui-HYPIR"
+        ],
+        ">=4.57.1": [
+          "ComfyUI_Qwen3-VL-Instruct-abliterated"
+        ],
+        ">=4.51.0": [
+          "Comfyui_JC2"
+        ],
+        ">=4.43.2,<=4.45.1": [
+          "Comfyui_JC2"
+        ]
+      },
+      "recommendation": "建议使用版本 >=4.46.2（8 个节点）"
+    },
+    {
+      "package": "huggingface-hub",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=0.24.5": [
+          "ComfyUI-MMAudio"
+        ],
+        "==0.25.2": [
+          "ComfyUI_NTCosyVoice"
+        ],
+        ">=0.34": [
+          "ComfyUI-nunchaku"
+        ],
+        ">=0.30.2": [
+          "ComfyUI_HelloMeme"
+        ],
+        ">=0.10.0": [
+          "ComfyUI-LatentSyncWrapper"
+        ],
+        ">=0.19.0": [
+          "ComfyUI-RMBG",
+          "ComfyUI-RMBG"
+        ],
+        ">=0.23.4": [
+          "ComfyUI_SLK_joy_caption_two"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.19.0（2 个节点）"
+    },
+    {
+      "package": "openai",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=1.57.2": [
+          "eden_comfy_pipelines"
+        ],
+        "==1.12.0": [
+          "comfyui-lf"
+        ],
+        ">=1.0.0": [
+          "ComfyUI_pandai"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.57.2（1 个节点）"
+    },
+    {
+      "package": "soundfile",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=0.10.0": [
+          "ComfyUI-Easy-IndexTTS2",
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        ">=0.12.1": [
+          "comfyui-mixlab-nodes"
+        ],
+        "==0.12.1": [
+          "ComfyUI_NTCosyVoice"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.10.0（2 个节点）"
+    },
+    {
+      "package": "librosa",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        "==0.10.2": [
+          "audio-separation-nodes-comfyui",
+          "audio-separation-nodes-comfyui",
+          "ComfyUI_NTCosyVoice"
+        ],
+        ">=0.10.0": [
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        ">=0.8.0": [
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        ">=0.10.1": [
+          "ComfyUI-MMAudio"
+        ],
+        ">=0.10.2": [
+          "ComfyUI_RyanOnTheInside",
+          "ComfyUI_RyanOnTheInside"
+        ]
+      },
+      "recommendation": "建议使用版本 ==0.10.2（3 个节点）"
+    },
+    {
+      "package": "torchaudio",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=2.3.0": [
+          "audio-separation-nodes-comfyui",
+          "audio-separation-nodes-comfyui"
+        ],
+        ">=2.0.0": [
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        "<=2.6.0": [
+          "comfyui_openvino"
+        ]
+      },
+      "recommendation": "建议使用版本 >=2.3.0（2 个节点）"
+    },
+    {
+      "package": "moviepy",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=2.1.2": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-IF_VideoPrompts"
+        ],
+        "==1.0.3": [
+          "ComfyUI_Fill-Nodes"
+        ],
+        "==2.2.1": [
+          "SS_tools"
+        ],
+        ">=1.0.3": [
+          "ComfyUI-VideoBlender",
+          "ComfyUI-VideoBlender"
+        ]
+      },
+      "recommendation": "建议使用版本 >=2.1.2（4 个节点）"
+    },
+    {
+      "package": "timm",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=1.0.7": [
+          "ComfyUI-AdvancedLivePortrait"
+        ],
+        ">=1.0.8": [
+          "ComfyUI-MMAudio"
+        ],
+        ">=0.6.13": [
+          "ComfyUI_ExtraModels"
+        ],
+        ">=1.0.17": [
+          "ComfyUI-Easy-Sam3",
+          "ComfyUI-Easy-Sam3",
+          "ComfyUI-SAM3",
+          "ComfyUI-SAM3"
+        ],
+        ">=0.6.12": [
+          "ComfyUI-PyramidFlowWrapper",
+          "ComfyUI-PyramidFlowWrapper"
+        ],
+        ">=0.4.12": [
+          "was-node-suite-comfyui",
+          "was-node-suite-comfyui"
+        ],
+        ">=0.9.7": [
+          "ComfyUI-SDMatte",
+          "ComfyUI-SDMatte"
+        ],
+        ">=0.9.0": [
+          "Comfyui-SecNodes",
+          "Comfyui-SecNodes"
+        ],
+        "==0.6.13": [
+          "comfyui-art-venture"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.0.17（4 个节点）"
+    },
+    {
+      "package": "huggingface_hub",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=0.23.0": [
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        ">=0.31.1": [
+          "Stand-In_Preprocessor_ComfyUI"
+        ],
+        ">=0.23.4": [
+          "ComfyUI_LayerStyle",
+          "ComfyUI_LayerStyle_Advance"
+        ],
+        ">=0.25.2": [
+          "ComfyUI-LTXVideo"
+        ],
+        ">=0.26.0": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-IF_VideoPrompts"
+        ],
+        ">=0.24.6": [
+          "ComfyUI-MVAdapter"
+        ],
+        ">=0.23.1": [
+          "Comfyui_Object_Detect_QWen_VL"
+        ],
+        ">=0.20.0": [
+          "Comfyui-SecNodes",
+          "Comfyui-SecNodes"
+        ],
+        ">=0.34": [
+          "ComfyUI-nunchaku"
+        ],
+        "==0.23.4": [
+          "ComfyUI_SLK_joy_caption_two"
+        ],
+        "==0.30.1": [
+          "Comfyui_JC2"
+        ],
+        ">=0.23.4,<=0.25": [
+          "Comfyui_JC2"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.26.0（4 个节点）"
+    },
+    {
+      "package": "pyyaml",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=6.0": [
+          "ComfyUI-Easy-IndexTTS2",
+          "ComfyUI-Easy-IndexTTS2"
+        ]
+      },
+      "recommendation": "建议使用版本 >=6.0（2 个节点）"
+    },
+    {
+      "package": "pynini",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        "==2.1.6": [
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        "==2.1.5": [
+          "ComfyUI-Easy-IndexTTS2"
+        ]
+      },
+      "recommendation": "建议使用版本 ==2.1.6（1 个节点）"
+    },
+    {
+      "package": "wetextprocessing",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=1.0.3": [
+          "ComfyUI-Easy-IndexTTS2",
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        "==1.0.3": [
+          "ComfyUI_NTCosyVoice"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.0.3（2 个节点）"
+    },
+    {
+      "package": "modelscope",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=1.13.0": [
+          "ComfyUI-Easy-IndexTTS2"
+        ],
+        "==1.15.0": [
+          "ComfyUI_NTCosyVoice"
+        ],
+        ">=1.21.0": [
+          "ComfyUI_HelloMeme"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.13.0（1 个节点）"
+    },
+    {
+      "package": "munch",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=4.0.0": [
+          "ComfyUI-Easy-IndexTTS2",
+          "ComfyUI-UltraPixel"
+        ]
+      },
+      "recommendation": "建议使用版本 >=4.0.0（2 个节点）"
+    },
+    {
+      "package": "insightface",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=0.7.3": [
+          "ComfyUI_InfiniteYou",
+          "ComfyUI_InfiniteYou",
+          "ComfyUI-HyperLoRA",
+          "ComfyUI-HyperLoRA",
+          "hyperlora",
+          "hyperlora",
+          "ComfyUI-UltraPixel"
+        ],
+        "==0.7.3": [
+          "Comfyui-reactor-node",
+          "ComfyUI-ReActor",
+          "ComfyUI-ReActor",
+          "comfyui-reactor-node",
+          "comfyui-reactor-node"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.7.3（7 个节点）"
+    },
+    {
+      "package": "onnxruntime",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=1.19.2": [
+          "ComfyUI_InfiniteYou",
+          "ComfyUI_InfiniteYou",
+          "ComfyUI-utils-nodes"
+        ],
+        ">=1.17.1": [
+          "ComfyUI-HyperLoRA",
+          "ComfyUI-HyperLoRA",
+          "hyperlora",
+          "hyperlora"
+        ],
+        ">=1.14.0": [
+          "ComfyUI_HelloMeme"
+        ],
+        ">=1.15.0": [
+          "ComfyUI-RMBG",
+          "ComfyUI-RMBG"
+        ],
+        ">=1.16.3": [
+          "ComfyUI-UltraPixel"
+        ],
+        "==1.18.0": [
+          "ComfyUI-tbox"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.17.1（4 个节点）"
+    },
+    {
+      "package": "onnxruntime-gpu",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=1.22.0": [
+          "Stand-In_Preprocessor_ComfyUI"
+        ],
+        ">=1.15.0": [
+          "ComfyUI-RMBG",
+          "ComfyUI-RMBG"
+        ],
+        "==1.18.0": [
+          "ComfyUI-tbox"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.15.0（2 个节点）"
+    },
+    {
+      "package": "scikit-image",
+      "type": "version_conflict",
+      "severity": "medium",
+      "requirements": {
+        "~=0.20.0": [
+          "comfyui_bmad_nodes",
+          "comfyui_bmad_nodes"
+        ],
+        ">=0.20.0": [
+          "was-node-suite-comfyui",
+          "was-node-suite-comfyui"
+        ],
+        ">=0.19.0": [
+          "ComfyUI-SAM3",
+          "ComfyUI-SAM3",
+          "Comfyui-SecNodes",
+          "Comfyui-SecNodes"
+        ],
+        ">=0.25.2": [
+          "ComfyUI_HelloMeme"
+        ]
+      },
+      "recommendation": "建议使用版本 >=0.19.0（4 个节点）"
+    },
+    {
+      "package": "albumentations",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=1.4.10": [
+          "ComfyUI-AdvancedLivePortrait"
+        ],
+        ">=1.4.16": [
+          "Comfyui-reactor-node",
+          "ComfyUI-ReActor",
+          "ComfyUI-ReActor",
+          "comfyui-reactor-node",
+          "comfyui-reactor-node"
+        ],
+        "==1.4.18": [
+          "ComfyUI_InvSR"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.4.16（5 个节点）"
+    },
+    {
+      "package": "rich",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=13.7.1": [
+          "ComfyUI-AdvancedLivePortrait"
+        ],
+        ">=13.7.0": [
+          "ComfyUI-MMAudio"
+        ],
+        "==13.7.1": [
+          "ComfyUI_NTCosyVoice"
+        ]
+      },
+      "recommendation": "建议使用版本 >=13.7.1（1 个节点）"
+    },
+    {
+      "package": "opencv-python-headless",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=4.7.0.72": [
+          "ComfyUI-Image-Filters",
+          "ComfyUI-tbox"
+        ],
+        ">=4.5.0": [
+          "Comfyui-SecNodes"
+        ]
+      },
+      "recommendation": "建议使用版本 >=4.7.0.72（2 个节点）"
+    },
+    {
+      "package": "ultralytics",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=8.2.0": [
+          "ComfyUI_LayerStyle_Advance"
+        ],
+        ">=8.3.162": [
+          "ComfyUI-Impact-Subpack"
+        ]
+      },
+      "recommendation": "建议使用版本 >=8.2.0（1 个节点）"
+    },
+    {
+      "package": "clip-interrogator",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        "==0.6.0": [
+          "eden_comfy_pipelines",
+          "comfyui-mixlab-nodes",
+          "comfyui-mixlab-nodes"
+        ]
+      },
+      "recommendation": "建议使用版本 ==0.6.0（3 个节点）"
+    },
+    {
+      "package": "open_clip_torch",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        "==2.26.1": [
+          "eden_comfy_pipelines"
+        ],
+        ">=2.29.0": [
+          "ComfyUI-MMAudio"
+        ]
+      },
+      "recommendation": "建议使用版本 ==2.26.1（1 个节点）"
+    },
+    {
+      "package": "trimesh",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=4.0.5": [
+          "comfyui-mixlab-nodes",
+          "comfyui-mixlab-nodes"
+        ]
+      },
+      "recommendation": "建议使用版本 >=4.0.5（2 个节点）"
+    },
+    {
+      "package": "lightning",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=2.0.0": [
+          "ComfyUI-Omini-Kontext"
+        ],
+        "==2.2.4": [
+          "ComfyUI_NTCosyVoice"
+        ]
+      },
+      "recommendation": "建议使用版本 >=2.0.0（1 个节点）"
+    },
+    {
+      "package": "fsspec",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=2023.4.0": [
+          "comfyui-supir",
+          "ComfyUI-SUPIR"
+        ]
+      },
+      "recommendation": "建议使用版本 >=2023.4.0（2 个节点）"
+    },
+    {
+      "package": "hydra-core",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=1.3.2": [
+          "comfyui-mixlab-nodes",
+          "ComfyUI-SDPose-OOD",
+          "ComfyUI-SDPose-OOD"
+        ],
+        "==1.3.2": [
+          "ComfyUI_NTCosyVoice"
+        ],
+        ">=1.3.0": [
+          "Comfyui-SecNodes",
+          "Comfyui-SecNodes",
+          "ComfyUI-RMBG",
+          "ComfyUI-RMBG"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.3.0（4 个节点）"
+    },
+    {
+      "package": "gradio",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        "==3.41.2": [
+          "Lora-Training-in-Comfy"
+        ],
+        ">=3.41.2,<=3.48.0": [
+          "EasyAnimate",
+          "EasyAnimate",
+          "easyanimate",
+          "easyanimate"
+        ]
+      },
+      "recommendation": "建议使用版本 >=3.41.2,<=3.48.0（4 个节点）"
+    },
+    {
+      "package": "ninja",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        "~=1.11.1.4": [
+          "ComfyUI-LTXVideo"
+        ],
+        ">=1.11.0": [
+          "Comfyui-SecNodes",
+          "Comfyui-SecNodes"
+        ]
+      },
+      "recommendation": "建议使用版本 >=1.11.0（2 个节点）"
+    },
+    {
+      "package": "packaging",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=23.1": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_VideoPrompts",
+          "ComfyUI-IF_VideoPrompts"
+        ],
+        ">=21.0": [
+          "Comfyui-SecNodes",
+          "Comfyui-SecNodes"
+        ]
+      },
+      "recommendation": "建议使用版本 >=23.1（4 个节点）"
+    },
+    {
+      "package": "yt-dlp",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=2023.3.4": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM"
+        ]
+      },
+      "recommendation": "建议使用版本 >=2023.3.4（2 个节点）"
+    },
+    {
+      "package": "python-slugify",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        ">=8.0.1": [
+          "ComfyUI-IF_LLM",
+          "ComfyUI-IF_LLM"
+        ]
+      },
+      "recommendation": "建议使用版本 >=8.0.1（2 个节点）"
+    },
+    {
+      "package": "pymunk",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        "==6.8.1": [
+          "ComfyUI_RyanOnTheInside",
+          "ComfyUI_RyanOnTheInside"
+        ]
+      },
+      "recommendation": "建议使用版本 ==6.8.1（2 个节点）"
+    },
+    {
+      "package": "dlib",
+      "type": "version_conflict",
+      "severity": "low",
+      "requirements": {
+        "==19.24.1": [
+          "bringing-old-photos-back-to-life",
+          "bringing-old-photos-back-to-life"
+        ]
+      },
+      "recommendation": "建议使用版本 ==19.24.1（2 个节点）"
+    }
+  ],
+  "recommendations": [
+    "✅ 需要 3 个环境，微服务架构可行",
+    "🔴 发现 2 个严重冲突，必须隔离",
+    "⚡ 环境大小差异大，考虑重新平衡"
+  ]
+}
