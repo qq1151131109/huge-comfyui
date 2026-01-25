@@ -1,0 +1,3162 @@
+{
+  "id": "8b7a9a57-2303-4ef5-9fc2-bf41713bd1fc",
+  "revision": 0,
+  "last_node_id": 357,
+  "last_link_id": 603,
+  "nodes": [
+    {
+      "id": 255,
+      "type": "Label (rgthree)",
+      "pos": [
+        -3000,
+        -2930
+      ],
+      "size": [
+        320,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "第一步：上传视频",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 256,
+      "type": "Label (rgthree)",
+      "pos": [
+        -2510,
+        -2930
+      ],
+      "size": [
+        320,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "第二步：上传图像",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 258,
+      "type": "Label (rgthree)",
+      "pos": [
+        -1990,
+        -2930
+      ],
+      "size": [
+        240,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "第三步：参数",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 259,
+      "type": "Label (rgthree)",
+      "pos": [
+        -1910,
+        -2770
+      ],
+      "size": [
+        80,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "时长",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 277,
+      "type": "Label (rgthree)",
+      "pos": [
+        -2000,
+        -2550
+      ],
+      "size": [
+        270,
+        30
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "分辨率：最长边尺寸",
+      "properties": {
+        "fontSize": 30,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 278,
+      "type": "Label (rgthree)",
+      "pos": [
+        -1910,
+        -2380
+      ],
+      "size": [
+        80,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "帧率",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 279,
+      "type": "Label (rgthree)",
+      "pos": [
+        -1930,
+        -2170
+      ],
+      "size": [
+        120,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "提示词",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 270,
+      "type": "Label (rgthree)",
+      "pos": [
+        -1350,
+        -2930
+      ],
+      "size": [
+        160,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "最后结果",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 272,
+      "type": "Label (rgthree)",
+      "pos": [
+        -710,
+        -2840
+      ],
+      "size": [
+        3176.89453125,
+        90
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "----------------------------------------------------------------------------------------------------------",
+      "properties": {
+        "fontSize": 90,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 254,
+      "type": "Label (rgthree)",
+      "pos": [
+        540,
+        -2920
+      ],
+      "size": [
+        200,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "核心区勿动",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffff00",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 274,
+      "type": "Label (rgthree)",
+      "pos": [
+        -2970,
+        -3380
+      ],
+      "size": [
+        395.0244140625,
+        90
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 10,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Pix工作室",
+      "properties": {
+        "fontSize": 90,
+        "fontFamily": "Arial",
+        "fontColor": "#fff000",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 354,
+      "type": "Float",
+      "pos": [
+        -1990,
+        -2260
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "浮点",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            595,
+            596
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyliterals",
+        "ver": "bdddb08ca82d90d75d97b1d437a652e0284a32ac",
+        "Node name for S&R": "Float"
+      },
+      "widgets_values": [
+        "16"
+      ]
+    },
+    {
+      "id": 343,
+      "type": "easy int",
+      "pos": [
+        -2000,
+        -2460
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "整数",
+          "name": "int",
+          "type": "INT",
+          "links": [
+            593
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "8ecc929cd41cf0f7ef6fcc45d4bbc5729c6f287f",
+        "Node name for S&R": "easy int",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        720
+      ]
+    },
+    {
+      "id": 346,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -1990,
+        -2050
+      ],
+      "size": [
+        286.8581237792969,
+        88
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "STRING",
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            567
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.64",
+        "Node name for S&R": "PrimitiveStringMultiline",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "女孩在跳舞",
+        true
+      ]
+    },
+    {
+      "id": 356,
+      "type": "LG_Lock",
+      "pos": [
+        -700,
+        -2580
+      ],
+      "size": [
+        270,
+        78
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "model_0",
+          "type": "WANVIDEOMODEL",
+          "links": [
+            601
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LG_Lock",
+        "hiddenJson": "gAAAAABpAdqHvJqUBUV1N7dkuF4C65YrNkiTr0R69lzgvPVqFMu2ftxQSqHlmFEO5Uof__NhfXUzQM1Rd0z67ltrVGZAF-PMCQb0tdI6qhKh-RSOcUHaYpC9uLpegGOP0AQlVOb0lpmh0ngyQ6PyVZVOiRtGDvgc60Vg3VCjoL3KLp0bFWN8W7_Ix-HceXiFY3dOJUnY09xhZfPJIHj2xPoeFkTRW896hdQhwH4RtERqVZOzIFnqjGppF2z6_vnSYMWUn7DrAW_qhuvQdl95YBAxe7Vw_UL3_VN6APo1tm0DGEz_huRxWK7jrK6vNKSbt-f2AHxpWEXSKqYBwkWtBaBo-20Yhdrnu2SvHN-W1-dgqiP8vgtxMUgl0iy9LCYAKD5IVrSZqfYILYmmqUY8HzNdYwjDJFFvs_ZjPs7NEaCm9oaFwAhBQA0z2spWXXEpt-lgHZ-Ll8s4ieSQ7dfjqwvVGe2GJKkJ5mRjYRAkexLmoh1fjnTET6r0FI3Wxs111Ko_gcUmZRt7F_sH8NmVKDPcNoIb6SJu5vgJ9E0b6b6FxCgkiGUONeD0YvadOSiB2fryfr5hjEThDKtRFVrUpVKpMEyVoD7UC5MC0KQxuF4gRxhaYVwwIN-ytPrTId2qNXpFRK7-KFBWLCCQJOy2VLHaIEia4NioSVfMt4XKoA1ZURpxJQ8nXtrv9_AuLKrsfsQ8jfOmanfE4VyByz57YgdRgmkw92WPBisl1TYw4mfuCbDkUHqUE1vTwTU9KuXqd_YlZevNxeC6_uuJ4rmZDiS2oXxNQTrnfw6IiOmTsADlOpAK8o8cL0RjVnb26Eh9W15IY0MijzPKB7h0ZGmEPaqFB7xgOoHEvLPYfxbu0cnMlpoGSnNITS-JCKl8GldaJ5LssbnR9GrY7e9m8dW7Q9PHApefu5iFmzmR7T-Fkfir6fdBSRTDqHyvA5xHJ2siRnJHyEWAvuUroNSwaVIacyZxT4IqIWRsOj9zsdoVrkxNjjgPFPU_2eJ1NcLM2RI7BCKSUUgQPjLUt6EAXA3dHDE5COt8KnUGqOprUlpA1MjmyLBhUoiHqidpTGKydaPdjIE7c8EtBswl15UoxwJgEgCbKwzEpZX6BpbZe-c3Yx5gO25Gz831rDacImeQj8GNa_dCgc-cYNLlK10KjmBZamkOuHuWGkhFk5cjDNYyUS7BR7dC-nBkwwlPFlwndBUbhi8sdvNocjcRnsRjsrJ482Cz02dRj0uqpyH-yeYwMcgiuleV1fiaU1lFoxQABd3qzn-GvH8qkRo7Ygjx1rRtaADgtECmi3OSLx37w32SpZwrS4w6hm-Hook7l0SfzKipn84lF4wQ8i9rvJxVtchVE5Q8aKCQI-jcBN6Wj5HO22al5m9VVy6eNYglv8xsHCsScWCt2ZMpP7ntB4b5YfphAOFhQJ5Ory4nkLMN3Z_GPq-U-r43SoTYv7b8frTy8FkGu_L8mJ8z9xdimgM0lGxHcy8sNv7QqHmaQSG_n5dSGiZ0s3mw73qQz3M5HRXdjoWGXbybH3gfAoqpTGhMt7I1nRdDgK5G8MzT4azUMzRdS2Ei_X5vISf-G05BlIpy1Rox0UypFoaxBPSBu4yPCA7ShA-R22EhCSl02btNojtjhJr0BXBQkOCSv40qzmw-ajTJ066I2rolZ7svo1srt53EPODUFzEVJfDhJjBgxc3Q24W_Qnh3qQw8AF3qGTNbFuPMQzE_Roqfg1XJpaSwHovmgRl-m1Q3VoVg8CArs9x3B_LSAHXRLoCWajhsaePMd4gT15khnTOU-xCb0SLlj6AxnTcEe8enf_SdwfQ5zUq0kv8CW-qcFsEsinX03U8eolTvSg2go8yvSe-ggVMUXMXFZLId6bnMtAUHbFbLru_nJ8SIEZtVYwMuH8ymXLnZWgdulDxIDUqepMxrf3ew9uOo6tjgbSF-j3Wb1BP8IHzkJh4GZQsxSNA37YFaYrHm8YAH6SdI-Xns9U9nwuBUoWo3nnHPOHP4Gmv6-Q2S3Rls7dpJPedLwyZwDk4-V1KjYaSH90zoxzFYNjS8jmzIAX94XqlB9TQcj4QW38jeuTEWVKy-n2L2kA_90mKI4lFrbnu4Ch4FzgIet2o9Tp-4K8Vgk6Wa-zE3usQq0lbJaJtKB-c5se7W5FN9RiEZaF7xqR6GYXsndvSyKHyORmbwSeJyaih4aZKBFsNL1yW_LBpoVqN5c4EBS6hBGJPqEenqgnosyPzSwksMGsUgKvFGNT5Ya27vNQSJAlf4HzyorqiVR_1FLfY0kFi1XrCw78WbSUHzIlvYYU8LdiDMqyvJjKCf1u1OGLN7KV4hFQyEfVBPC6BfUA4Ka6x8ut6DUR8ISCbictvfyXVZp0dzDNPY0JykESqFfX1EqLykjPoy3Luq2YxNhwSRnD6LCK_wMv-xWDC52QiKRAmMO6j1cGeiCBbTjL26MQY2bepU4Rys_G4jCrv10vpyuo4Z-GH0cOu6qzsU5QoccjiQLtXQXp0qP51Mi9Vb-T9sXHmRkmxvPsjmh-VWKwOttSZqZPnju5JE7gS5DWXhb-0ZJGFHXwMSDCx9JX0tNccqsZzd9y-0ii5b6QOhKmAZ10kz7ZpIh_4Dt08T3wFumge59jWUrV9lexfKPBR2J_8j8726OL56PlCaUl1QY5O2crx0NXvE5l7aAU06Z6pGaaQzzyPFZfC9D3-efdFXYqPsrh-Ip_7P7bVdIgclRdp1E_p965IcM-6OrdcQTrpZMlQk_WyAQjL9JZXvkk7KAkD7rohYFXoKas8LCHPucy1UuOY8gGdJr0cXM5O8RtO_lz1V5H8mzpAbolDMsiTYr8uQeNEXYf40tmXHHR9JTp-RtaR49ufZzNPYLEuPvwS6vKNKGJPG9ouPKZF6GPP118ZwSmScT9fRzBXSuA_5soODgJANhEMl2lcRtgJ6H9ic3hVTOczZ6YTm1JIpnxQ2rUnfM10FIiJfwxhSXq4c5aeFL1nJTi_RgSou2c0Zd0wDXrDosmuSKZ166VDsDtuAUMfBV1R-9t_gnYmQK25pezYAwoOHDm-FcyHyGdLdEokZRACP-mKpd97gdDPq3nHBxLFmY0hj5sUyfTO552EPQa_rVVKm3OzHEqLx3PpzzTVPbhecZrQwZjwwXX0reGie9zw6g2LbPVpfKtqkbrloHNY9SurM700TgQ0C_iaEXtDs2V2MZuEqaLPrBIkJ4HzFMzT40Fu2S6_lIgGJ_hlSu98IhwmLZUSFWm9KyC_QAFZaE4kPa6gsdLQEdedqu5UYM6Xx57PdZqq5JhAJ1HKT3ocEDCTu1Se62r4L4RknkOsdRh86AHDDD7M-JjNdN3RrUlldPMCwxV80XwoD4x4j207coRNpzsGO-1-Cs_kkvLZRjF4zQkSDVKBy2UrrndxWkHDMHpbZ-0dZytO1D_r9DUMlALcSr-GYUoqLDjEf2M3BaWyjJUSOTC_ypO3Bn38aB33p1oi6eknStssZomZmlR9TCRN1-9qD-cj4ORI0XYRefR02qzzkxAr3TuqtF7Mkg1ra4Q91NRnuMxhQglVVJaHOW9abe60U6gsNEGVPThstwrExaF5oHG686WzPwyunLsKtooHprn1Kul69LzNwO4D1n5_LayZbINdayALRRWETj0czSh9u_58jBqPCyii5qMjFUS4WczgyMvwnctb3eKL0ybcHUT24kVwZKkdLXYC0klkNPLL_r-nVukjlGGIfYyrpeyPTjtxJ09Hj0nrU0mtcqMLW4S3kS4a-MPGDpfFW5-wkTeUarsz7j9JCmhdMdrTb40CnmXamLaiBiafvLKzkZkad1VIbhWxcsGBWuOyIYlEboDF3vklPQfGE9NRcwT7f2hlHFRrnLGnBmfBci9jBr0xTIMC7ODSwjq5oVL5LHeL0iWLBQavhTlu1TM1tr_mShRTQIqVppETWd6Hpl8_rbjoB8yTmbT-7TwvyBEkW1rsEnNzAPKo69jw8wp2WQqSH2CP_sZCtdQmtIIFlb1LqTgNX9IODZiJTPaQy3yItG_fe1SGdYZvepeIM6ANJDaNffVBOiuCyG8AF01CaZ2ajSVevsr3M02P51GQ8h02qnD2opAQLtIIFML14BO6E-R-i6VuMgpEQ6A5Jzk9wXxG5M-uTb0RDvSb1_gDJeyQ4GMXvu3fuPAGz_Ybs5E3oQGQIRCAXUsTmNH7UutPL4Zf_4k9KkgGA6Ro9ZA-8WGB7kiPh-sdzffmg7AsRnWz4RkBktVJFIc_fgsbdFiWsiS_xwfBQzCAaUaPGnRvXFnzzqZgCAZpdK4EFVnEM4e72x-GcnvHqGikOBrL_cch4Q-C-3Tp-h1FKK-y7KRLNZOhqsRLsVmGESO5KziqSRNU1XKQsNI4fPW5cn62wRTrATStpK_gp0p2mxaRsbQbmfm7O_F4XsepMYJ05-Azt0__mc2UlLGV3S0Hp5-lNXTHbq200wqEpd6Tq1AW5DJlzseyfMu27idZmTM4gDp_wSszGjn2__ws-zI43QXJrQnmaW4vWASu4FE9pc_usNY0rfDwrsjo6GXiIxCS0XuP5FFG5d8Lv6ndIc0FcmzHxwuIXEGNdnrkGoHWojYb_Oo9gjDeeGcpNWpCxeWRgACRjwcy7H5ejYHq_HN8GnumW7djJPNo1l3u65qPRkqCjaF6X1WZ6M4LoD9pEEkpjM-0CHDBIoXkq7a4HaWMGOuBO1QIiIJdhfsPOl4hDKEbzl1cTE8buQTpEC1kA0j0PtSMtohS_-fByX73PLR_xairzB8ZJMGK6JCo0gloExmz7rWVBJrCxJH-lF0RLmNbSfYhPxcEhbxKAq0HWHfVLJ-3PPYqr-Z-lvbrKWsemVI-YXhRVZ1c9Es7flnI4OxcdLKL41wI2OUXHUCHZGaRa8tsMd3j5566Cg2Gjcy02kL4Xc4o7kDCS8Hp2oHe6Z6q_1BnywnnQJm06CfXgEEs8_tZAMBIlWb70MYjES-3mq5CymyyJcGTnwxzoZNZ5lt4r1DnfpHMM_PKTRLOuzW2oaveeqIMGI7UrkkDAR4o1Jo-aJlIxA0A0Bo9JOCQhM7OVkS35hmrsLFZpiGTnEHFnzcvyqLzeQP-FuwldJ0dR5v_gcxbeksZzqJGwJu_Xow-VeWBOIg6XMycp_15xvzjQmTWfjq2VB_Wg3zyPL2Y_NlW2r-PrboAMbC272j2o4m6Gv9rqlEs_4FGWvJZA7S3p6ORJvQ0GWzO1tUJYJJaG13c6YjPSyvEE27IM6OMIfgkbt_ncKqxR7PmtOJgrMq2eY74eAQjx87GpSO1Sc2CYkJdyP-pDqJSwig9_L7qqFbS-qrbQSBLHzjB9MMJQvjkVrTGOHsznDiO3RYFNFvPQBpsUmYcdUnPFbzx5SWhgrfC-1a9ifCOlnrVUWYumeVuhEoGiEVkyhFi2Y8ibLJSKg3KanUYHQG7i8WlueB-_vWvK1xhU1gUaS9rnKQQS-s6FRpmQPhz_14Rc5wH5TBFeGiOd4-9iq9wGpcXWEL9H2F1i6Qs49Ik2OzLC1aoTcsudGwdW72MgANoJXGNYS97C6Jso__JXM6-9UoOWAeWjPQw7hPSDeD1OuU9tf3ebO5UxvolLBYGfYb_SJaFHqaNJqUYLDLixKjn3lbryp5WiH0mEBxeSURzZR1wtmqjmZwI2rJgXS4adbNSzbiabcEkYsQCRac6YdkM4e4WGuF6YawJ_6uiFtBTkd2tKVXSMbBNCMWmxmyyRmByKBa2LZQuZZBb4hqvAKy09K506StotAzYy3AXH_6Au3byv2X8GQwuwPDLaD_IgGUy7jN-bczWe6b6ul79T85CfwLG_nsmsyuZYVvWE4J5bpxGDVp_M8B9cciGkP3TimYacJOazWmKGYb5rLb_Ltad60WSW0eeLo7fZLS57kdmnH7yuFl2FsSGiiawCl_2odxLMHV_T_7u-Ejo_xaKsXol3P0t7oM_YwmpMr1Mt4vx1DKRCPC8Gm3JMXK75KUziV4BLBuVe21YG8JZzyf-0E_szzjhOhfWzoD8PUmgfGKGdI14zPJtqjvXUPhEIOROrihHJI91IxHn068vNYpODxu_cw_59F5MGCJeDT79s1ymMb4gdo7Hz38MlJaJ4zwgtowkSG2LTC-IDLclEm9NhPwixv-774BmPpVN6KMZo6NqlwSSOzDyw8degD2tOpq5OUSe7cG3_IJUWmYuLzbQZkqjoNp-QXdbja9bQ1fmhKYRi72_DbXg8rG6QNunVup3Hnq7DKggCMm9FIT_21kfWcHZ33E9onp_NfpxMFXqADvLnQ-6CIAz_4hhXvmyQRwQvn5GJgrkdm__Q5Lmsfz9GrM1VY2uxVs1eSLO98pnfcnCpnjwyVgjqwNfspc_mfxiM7No7rmwJFHM8YgMghUVZzKQtVS9UoNiSy7FHEZfSpFofhSikA-3NylqdyBXV1Ms6PA1AZyMcqAzax8It3yJJJG5RLKX6ZJgqkFu9zRFS9OdHxdw6TjDBOFWZ1HmqMdD2OOeMbXqy6wSIUF-eIXVaUoH94fzM8OM1SQzQgujrW2mrPSU5JI5rBXaM6h4a7U4IlwJ5mYDVeGX-Mc73yUmg-XpoGMHN0tnJEzkbzE7FyoZlBbrYENILSp3PsFoC3txDROV4s0oAch_5S3hWnTaxcOkGJ-4-K-UHg-KFKULuvSB7DJNDBQzb4e9z18GQhuC3a2LeFcAKmCWNrMR4RAAZCBo8gFM5KnLuGV7s_keb91wI_aCWCeHF2IQfyIsgMMxa2fDo_iGp06w5k54SSRwvOL7AdpkapRrd1wZZWiCi1jZE0DXAnXwRVb_TPG_5gx-1TdKBGCQ6crJyPDPfZ36NMN3pKr--LbcHVUOWkAjgtUyE7N-jdv_1Y5QKYaCtQVZaclLhxUmFL1-PimrUTkMyb2q3tgwj5S7wCpIhz6hKlQXwh0C-2tpF4ZenKhEb-oDGuVQjqYoPyyiGynGng9Q8tPC8nwYD2ZWp-5fgkQYZ3IM7vM1oBMKle8Ay8zN9vmsReOhjNchAxBhdta1nP21aZ_KNW1PoCMn9AN60pOjNS1GhXZWdke9UFZQLQvB8AZkgD8h9yB02v0t44F-__7Lpde3W5iMB7YK5bUO53Avogh3jpePcczfY6v2L4Gb5MTDatAGdRG0B8YwJCS7cJLeeifJHAKXOm1hCCYM",
+        "originalHiddenJson": "gAAAAABpAdqHRpYFimT1bGJB80ywoY8FO7tNZC3reSO4CYC8avkmF2MFjuDNf7GVimvpAhxYRCENNN30VsKF1fM7rdDBbD-OvP2NLTAfVi0wYATTKkxsJ0B4XWV2T0V_boEq1z61iogbzTxsdSYtryh3K2YvZUQtcOfCmfyI406dptwNHA49CH4hvZRspPUgr5PC0F3K-T-URFUR_ORF_8lxfUnAD_g8t1FK7AOYszGNIYJReJLvM-yY1qu62MnDyLl2OsaX4kSuWXhg2pyqoLeemnzURkUgabI3gxI9Vs0Z038AOkv8DaizCbk8-KDku2n1wmWck-CSuwOI9heyRgZACi3tPrr7qNK7n0Kq_ps8QaM1I1JfyGQEjS7iSz17pcZy720nxjloNo54HYjXG0eil9-9xlb4KOMEtp4H4Mk2xjXwH64r_f1wkSukaSqtq6Xk8Uu0aljDG5z52gBuvmY3chfuAasTEgIhwTA0AVbshsn8Cd5TXR4QtYVvAElvoMKq3W71Nznz8cvNUtQFhIHFACYjIgSlJK8S0vCJnzMVVm25pWEL5I1mXp7OSJs8-ZmhJC4zyVKgLTi52y3CNZ3hHj30jfw6WNtpK8a0KYcT68pKamTqZdujdD-ZBDT9mFUdT61V5t2R2rgWpHCbTIs9iEkdlx9RPKko4jdSZiMvKt90n8L-mgUNZ_JyWk4M9wygHvtlCmBNK_i8YU8KV3chICNFwEmGlj6Hooq20a37z5BDHEkMOUY_gQ0kHtm6COSGTlpTgPLMvryYxbMXSD_NC6N4l2I_JYgRVIjhMiCxKryvrIO4_yEBIXzxWY3fiy1jbc0DMkLLG6VHEqU20hEBk9zSAUXBCXr_e3cRUM8RkjES1HGnybvsSzNFUfsgL3Nn1rRcpmDXv0afFLr02Mx0rDhTXbcjRkGSZKmRMMpnEueocsPTVXrL2LGZDHOjjCsNp4EgnqfNSeGOU2flAbWADXUeEHV-I-l5WECIYxDlNSMYDy6wS9IotrcjE-OizED6SyU0K2OEnhmP9o3NnmqORPPYmrAwGpz4KeCrClEtnAF7K9yOt5m13VKH9NLIztv6ndD0-80_vMXTCrUHKpFu2W7fJi4kSum0H2CpwwgsGmoc3xNmIPWEAvDm4_JGd1sagOnmlUcVBtKg8J_H9E4y_NlRbgkeXi0fWMpCSRH_eW44n_7P5JCZkxc9uNx5hu8tPf7bOzwOO2WbYjsDmZxrhcJn0A1zE11AW3udgcZihu3ZJug54NGFM0YGPO3ieEyt2cZ3m_sBnl8tgkq5wkMf0cozKUcg7vnGd7Bdc6sBwyfh0FIGXXFpx4ZEheNeZeXWU8raiFkkxatDc-YeAEeGlAqnjtMnzgrc5jDZKqx05icDxGPqQVlFnahChTppEbTBcLBfChtPMp4HWJGIFlfcI1XkAYU7Gy5Wq4KHinVcAWz6d1-LUu2WMeHtIxNyRi1NodJ_-m1OykYBFd8ubA-jYzYBbpYLbLbffE2E7cwaeykyVUdTn3MJPaNH7g4kTZV3I1DbyU-yL89k-ozrlbZLdrnhFekhfILGw8I4rDTyRVFaGoyCiAMucYE5WtEjdZqag9Zgbrjuv0XeBK5sN7u2z3zSzg68U4J_Sfzd9r9gxp0yoRZ8OUtsT0tSJXFdiUmOFUiKMvzXRx0c9SJc8_u6lo8cXk1kH2tU948OXXHxqG7fZCFNrHT2wK3IRPPGjm-0kAprN3HvISmx3r_nTFy9T4FXXSeSM4_yc4WVn4n8388MpcNP-XowZqm3U6f1RsCI4TGJWh_YksgRfdpezC2aD-FJejYn9HXFftAKhORjo6_SXCGcLPlBcDeEkQtxeUCYYUugsAEVLN9uf2JgCI2lMzg1zPBIasHhJ3Z5KC8dDP9a55kuqThxkSjfOl71aKtNHI42nHS8HtImNnvgwJYxsJZ1dwZA0a6XTrOsWMUOuP-IxcJ6Znntze7YWlNSHreyYiRCng3CdKeTu57bA8oi3Q287yfMrbp6yhdOG13iMrh_ZM8pEE_cdm5nir7tmo20da2Ze52u1hVwnW_tuwCaOPMwSZIe9DrMxCrWNFCFOrQOcD3oUYsf2HwOnKFqQ4xZTV1gNCZd-38qoKB6RddbOZuMN-6Gf4hVmcilBFfoAxG1DPsglLrAh-itA3Xr4S39Ao8qyrwPjiP34-FPv_1Axm911NTxamyXgqVUThUxDRYW_hVDjQh24AXvmD99t93gqVT6gMakTkAvmvISOriz51WMWiiPoyU-B7ltgi0jXer6N5Qs4eVIRdMr0A8V8Re3|||LGLOCK|||OzNw3IYOQKjj5v7o9GJXXDqnQuKqVJZzlmeP6THFQm4R0Hde5r1WiiQ2z94MtZwuassu71fscbqs418yAi8Tzns1S5YjTew9HFIhSDNE1eUra7NksAEmTF0PnyV9H3ejb_rbYhEMahi_MNh5w6XbuFqfigZn9jcih0izfFyJxMiX_x8yUtqGzduFG5x9CEpCUBTRy6TucK3U8g5ms3euLWM5UtHj5bKp2iGHZs5PHXx_Tqe2enMGJsRFOz_6zx97qnrvEC5gfFsOZsuI9PZ6eNloxvAEVfBJuH9Df1jxoaZql1WhHAYVvFV7KoyfYs6OUYkJDAf4UGlSWYr14i-BWe-mneUqyKLxFPFeFMLsvtBNdCdgzeKGZvNYJ4x_M1s2gqSAVSlNFusxeaEDa61tHswIBPtB4g5I85rHFbYq6urt7P6m4Uw6gPaIMDQJDCAFy6Xot3QQ5Fqqv1ORd6_JZGkRa_LRO36n8h3MPrQQMe-wz3wuAImvplSDWE1n5rBG-h9HwDuQPfhl5JfslbpdSgAsxRC_C3Vjx-GRBS1UzSrA_Nxke6bha8Exe4LLkpUGPDca-yOBUPX6XnkMsUnUQJGQiqvv-F0Fc6I_3OlSAc_UjTVLTdsoAizlrcY0hHOcfsN-8mxLMwruqs7-xGX7tQPO4qb2oIqnfl0U-E8R6BqhADO_H_3qPiRPtIwXMBkUw3SslEuzQc9QNSNDchcA4r9ehBNvHzuPcffbgbfyVTenIei7s05PhYVqo_s-nSf67mc-W0Wj-GPD7PwcKF9cTddBecwVY1PLBIcnzAsxJNLSkt0u425Skxw0hWnD8NyL94u5K3CvnKPSyBlzHdsN2S5RgyJIh4b8BCbKZ2JjXohAFVxvYHTRzDezFNpqNpXcnONeg6XlU4hq0atduTFvXTs5lcnUm6A5b7KqWFJI3uEQhO8_bwPCioZ6g9GlOsoh6JECrEP_MlES4qxadtQoDLwWK_TenM_fQzzdQKawnQmxAccEDuz79mRxI8WubHr-gGWkVw96Fe2ESmiTFSezngwLrVCoz63GNg1iUEZXLlg9wMTAwYO9qFZq70xXcGcxCs_sgbSJl6oTzD2R25nA0A8kRKpvVBuvxAtmXAhOoMZb5xrw7xQ-kuF_vPlU5cloEG4xtfe_v653auBxWba7vU_vyam8tw-zbCbx_5O3lyDVWEj_gkuePuyrZ21Qs3Af2VBBe3hSsxxySpYu3jBkeUj8O9i56cS-WZqkL1d-VdujkY-SWVIosO_M9BVAEH1-nJD0mUW9f8VnVmcG9hUxeuP9CV5OD_Vdjxzj4Xh_XqDIbFeQWVRdQmdDmRhzSvcIcuEClkbcxDbkgm_AG9q5ChZFf5ZuPG2a9v292igcj0V4cY84G-6Xe0wZkaxWPMH0OLm4MI9SW3FoFZdy523muu_6PpHslB-xCCCl4nKoD1Dt8oUb8wPaUeLs5s-rie3qEkGeWvzKaeQog7IYoZT33ngREDHRL8gBNnadffpvBt3rKUKXvFTjkyOB3Xz7ZN6z_CAzcYaFJnxij7eBOKHrBxkyEfofjAfcsea50GPkFQ_N_Bb9DLeRVYKu9I8r00kVfLp2qXGEXcTy8OlRn64HJ5OYcwmX9vRDUe7KblPcQFInoMwmfSAqx15l8Y2WLRu_kEebdKJ5yzazvYDe6Bav1rZZacn-ydHf8kZOpPDP-e-xFb3qDnEbZ7nHU5l1IcGoEkv5qG2K7EyEebZAWwtx6XmnXVz1DJE_h-X02krJImKTzukSawb29B7PQPNkYJFB4xg8qJdDlTFuTinD5oqLk4LYBvetefUzLcJQ8e9x0EN4AdrlpQYF8c5wY5aqTZLwlngPMo_OYQxxWy3QjkTxh99jFY--LDOrLDBXNxtcIRlhreDXJuMb7_nl2Htv1C6HKOG8WPdLTAtItLdxviTdm1lAOt5MtaF_jJvaUceV1uWRV0YOeLa9nQFXzg_lXiSQ93-UxFffu6N9z0SS_NTvYhzCAZGLa-qN9y_pIgAcjGNaeAzENHkLmcQ9pVzYF1zdEY3yFFuec8R5Euj005UMbhwt-qVnUvrJQWso8r0D9ht-DZppoE5Q5wXqbicrRXWVz4q9DJ4ecAo4DDT4wKDTy-YazbDCNQNbDzZqVn9WqWCL5I0_C1OBBH01LdHC74okzfRpeiwvUKjZ8P-6R4JoToEIKtPMGyHVbuJIftJ3lF4KhF2UdL0Of6Yh-7lez_qsmSpLAC5CtEBAcoXTJasE8x-bN3nwptCKCu6l4Z_60rMBBhTLymwqjczYaMN-UmGOKZRsULe94HYbfWhW9YlhnVVbnSIBaFnVbbBwH12Vrr-FkQDiJ67JMlgdh-PWvAxDl-9NtpYXfYSWzw_5ybqpJTJ2cpIEhNsEbfbbDdWX574YnKjTjmAdua3pFkTlDoGO93Km5MCrxTDesn9pBXRjDX6q6Q1QLM9FBbKCztWe4YafWtAHT7eznMk7sTJj3d2kHFJlObMMKiV1meMPz2cW6VuZINGNrxfXr4uP2PNpmh4fwdgVAjlDYT9n_Ph0a3Fety6dklCbeSqhdgQBc4Kr9hqSaCWThZuDM9HR0C6Wuoq5UPBIuRjyPP2B1dn5s1YLi7MCocM2NGrEENX7NYgL9SAFmsqwrEiVMLJGqIVN_PjKGDfMP28cTdJFb1xc2rLAM1Jz7LEJpog7RnvBbhgYt8C4Sz1p0vL7-g7avFSARe1oi4pjL3VjuXyC4jciY7Z7NqnQV26E70WpEFdaL4hhgk4U9-wji4N6nvKsxhoHOug8zc8Z7_wTG9mzpL0SavA3VyZAb1RPsYhZnuFxZb6I1BiNm5FIVyVvfMR6lhp4v4f_En4sOD49H78fM6X-GQXYlngk4Nerl0WRhVvCKtGS6vnL78HCOlBxcnZIWUArbU72k8X9WodwjG0fMr6mkzSoeu2bUsIi9boVl34nyCQm9ZgJpeg99YsL-DwqOa_Fd8KPXRnj8fkyFhnZCeEZzz_hOPHJwEdhIMgt8WJe7YWQ2gBHlgqcYKvvweGkYCibB7nFtzmxLvUFS8w5PqnoPAerUsCXwxVy3POc_OAbpD1JcWvWpWnsJ1ru4p1aJzIs3TQclp7iMWdjNzNjeDkPk12jvw-OapNbeE_jffQYoZAaguJFopK8MEXCfk3iTpVAxHVwE7kj4obEdV4aS97yJVIwmxJEUDuN2t-wEG9XXMj6QUfCpanwL1jj6kQACxMlIuMAjA3tcPN5tvc02huAweVt_RfOA0coGJ6I8TVDdVSQtRtlcMvF001geh7HijB0Kfo3DXLubeYJCidaJCoc-nzWp6IYN3WynK-IgBxTZpLRmthyAEHsFMIhZvdmSNPvjpAlb1uovJ7Xpl8l1WGqSjnj1qGU378a_nklTgwAIXxZVusO4rBmEpLS46hZSxxpbPWzHrlB7MuzvUaRbgJiuZiGI5070C8ihiMsbSV8MyYElAlYjoDKtmJ4plqdgtVAZDQi0xCaVAcMSwgEXRbyOWNB6lrRz48pq8mRvnyHjaG2FAX8q_y0pnFpkTwjw6TXcgkjpKJmAHPWg-Apbk93P1aVd21OwP6k1LaOFWM5n6LOkIP8b44wiqzP8aDVU5xcRpF_fEIhVCwk_QQRSeLugk6OUivCpGYNGkdaLxeU5w_NEg2A4bg-wtTV8n5fPPUMujuG2XCHQSTYSGe8ZDIu51OAPgjpGmisGm1ai_oguukWx26OSHAT0OJ6TWAOx8ixSRfVUSvRrdPewYgRX0PR1Mn7zh_yjCajJxEZ4RtrpbF-hKiijq9bxGYTaL7fHfFUFrtXje244rcdKalt9w47jRIK39gE6wOpMrW2WO2WzFztefZWD0DW6I_letK5-_lVnYfysjqACZbQsiMddq_Kjluget_tBu5-6pPPbUR_6xVRmuS_moJFDI9nSWToNJeYipoKzvuRdfxg2VPKsIFeGTU6Dv7oVeyCYnRHivWW0hpkr7RRgdekmpDnyjxH8vbUUhaX6e3K1oEs6GKDUFsQ2i0F_STFznz3yTgvpSwnYdwMm09ES4S0welpXoA-YLZizF0Y1DGbN_IQUpILQdefWA9bzqPfULnkV5Fl0DdOTacCGDPD2Un3SDANbFWA9yGVTIpeA-eBe5psH_H8ZgvkLpkf4-eGle2e4HAgMNIgKR-Ulx5rbSjzeGuikgMTT16fHhP1GGH3wj81Sw9X7X45VVSVKC5Io0wgrqHXcvty0AHD-XTjAQwOW0kLfavqtrqC_OZ0LRCj0asOzsHj-PGE4pAA0z_Ju5UVhc73R8KChQuLPbIlk-9p2PEBbLzV8YyeQbOAK1UHbyWlnC3mi42_qOdeAQUZMrwrreJXMTl18vKKnScZnyAUWXa6S0SJLGk4ET95ZkXdGwimUoI1x2t-_w30deyJd0_2lxo5Bm9r4KP7tkpiZjUo0aoqXJMCFhB_9Oq4ZGpuPo93tOpJv9IetmUVKoiXCrVnIkPHx4bmav15fdxHJ3J5A83vXRUSecwUNMOD806L88artLZ05qkgn96Glu7lusCSsg_O1mclj4xiGAu463Wjrjs8Eri-LMBuy1WNMFU6JPIgwNMjLCx7qoyLLItYbaYI",
+        "nodeConfig": "{\"inputs\":[{\"name\":\"seed\",\"type\":\"INT\",\"widget\":{\"name\":\"seed\",\"widgetConfig\":null},\"linkInfo\":null,\"isPrimitiveConnection\":false}],\"widgets\":[{\"name\":\"seed\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":0,\"max\":18446744073709552000,\"step\":10,\"step2\":1,\"precision\":0}},{\"name\":\"生成前控制\",\"type\":\"combo\",\"value\":\"randomize\",\"options\":{\"values\":[\"fixed\",\"increment\",\"decrement\",\"randomize\"],\"serialize\":false}}]}"
+      },
+      "widgets_values": [
+        0,
+        "fixed",
+        "gAAAAABpAdqHvJqUBUV1N7dkuF4C65YrNkiTr0R69lzgvPVqFMu2ftxQSqHlmFEO5Uof__NhfXUzQM1Rd0z67ltrVGZAF-PMCQb0tdI6qhKh-RSOcUHaYpC9uLpegGOP0AQlVOb0lpmh0ngyQ6PyVZVOiRtGDvgc60Vg3VCjoL3KLp0bFWN8W7_Ix-HceXiFY3dOJUnY09xhZfPJIHj2xPoeFkTRW896hdQhwH4RtERqVZOzIFnqjGppF2z6_vnSYMWUn7DrAW_qhuvQdl95YBAxe7Vw_UL3_VN6APo1tm0DGEz_huRxWK7jrK6vNKSbt-f2AHxpWEXSKqYBwkWtBaBo-20Yhdrnu2SvHN-W1-dgqiP8vgtxMUgl0iy9LCYAKD5IVrSZqfYILYmmqUY8HzNdYwjDJFFvs_ZjPs7NEaCm9oaFwAhBQA0z2spWXXEpt-lgHZ-Ll8s4ieSQ7dfjqwvVGe2GJKkJ5mRjYRAkexLmoh1fjnTET6r0FI3Wxs111Ko_gcUmZRt7F_sH8NmVKDPcNoIb6SJu5vgJ9E0b6b6FxCgkiGUONeD0YvadOSiB2fryfr5hjEThDKtRFVrUpVKpMEyVoD7UC5MC0KQxuF4gRxhaYVwwIN-ytPrTId2qNXpFRK7-KFBWLCCQJOy2VLHaIEia4NioSVfMt4XKoA1ZURpxJQ8nXtrv9_AuLKrsfsQ8jfOmanfE4VyByz57YgdRgmkw92WPBisl1TYw4mfuCbDkUHqUE1vTwTU9KuXqd_YlZevNxeC6_uuJ4rmZDiS2oXxNQTrnfw6IiOmTsADlOpAK8o8cL0RjVnb26Eh9W15IY0MijzPKB7h0ZGmEPaqFB7xgOoHEvLPYfxbu0cnMlpoGSnNITS-JCKl8GldaJ5LssbnR9GrY7e9m8dW7Q9PHApefu5iFmzmR7T-Fkfir6fdBSRTDqHyvA5xHJ2siRnJHyEWAvuUroNSwaVIacyZxT4IqIWRsOj9zsdoVrkxNjjgPFPU_2eJ1NcLM2RI7BCKSUUgQPjLUt6EAXA3dHDE5COt8KnUGqOprUlpA1MjmyLBhUoiHqidpTGKydaPdjIE7c8EtBswl15UoxwJgEgCbKwzEpZX6BpbZe-c3Yx5gO25Gz831rDacImeQj8GNa_dCgc-cYNLlK10KjmBZamkOuHuWGkhFk5cjDNYyUS7BR7dC-nBkwwlPFlwndBUbhi8sdvNocjcRnsRjsrJ482Cz02dRj0uqpyH-yeYwMcgiuleV1fiaU1lFoxQABd3qzn-GvH8qkRo7Ygjx1rRtaADgtECmi3OSLx37w32SpZwrS4w6hm-Hook7l0SfzKipn84lF4wQ8i9rvJxVtchVE5Q8aKCQI-jcBN6Wj5HO22al5m9VVy6eNYglv8xsHCsScWCt2ZMpP7ntB4b5YfphAOFhQJ5Ory4nkLMN3Z_GPq-U-r43SoTYv7b8frTy8FkGu_L8mJ8z9xdimgM0lGxHcy8sNv7QqHmaQSG_n5dSGiZ0s3mw73qQz3M5HRXdjoWGXbybH3gfAoqpTGhMt7I1nRdDgK5G8MzT4azUMzRdS2Ei_X5vISf-G05BlIpy1Rox0UypFoaxBPSBu4yPCA7ShA-R22EhCSl02btNojtjhJr0BXBQkOCSv40qzmw-ajTJ066I2rolZ7svo1srt53EPODUFzEVJfDhJjBgxc3Q24W_Qnh3qQw8AF3qGTNbFuPMQzE_Roqfg1XJpaSwHovmgRl-m1Q3VoVg8CArs9x3B_LSAHXRLoCWajhsaePMd4gT15khnTOU-xCb0SLlj6AxnTcEe8enf_SdwfQ5zUq0kv8CW-qcFsEsinX03U8eolTvSg2go8yvSe-ggVMUXMXFZLId6bnMtAUHbFbLru_nJ8SIEZtVYwMuH8ymXLnZWgdulDxIDUqepMxrf3ew9uOo6tjgbSF-j3Wb1BP8IHzkJh4GZQsxSNA37YFaYrHm8YAH6SdI-Xns9U9nwuBUoWo3nnHPOHP4Gmv6-Q2S3Rls7dpJPedLwyZwDk4-V1KjYaSH90zoxzFYNjS8jmzIAX94XqlB9TQcj4QW38jeuTEWVKy-n2L2kA_90mKI4lFrbnu4Ch4FzgIet2o9Tp-4K8Vgk6Wa-zE3usQq0lbJaJtKB-c5se7W5FN9RiEZaF7xqR6GYXsndvSyKHyORmbwSeJyaih4aZKBFsNL1yW_LBpoVqN5c4EBS6hBGJPqEenqgnosyPzSwksMGsUgKvFGNT5Ya27vNQSJAlf4HzyorqiVR_1FLfY0kFi1XrCw78WbSUHzIlvYYU8LdiDMqyvJjKCf1u1OGLN7KV4hFQyEfVBPC6BfUA4Ka6x8ut6DUR8ISCbictvfyXVZp0dzDNPY0JykESqFfX1EqLykjPoy3Luq2YxNhwSRnD6LCK_wMv-xWDC52QiKRAmMO6j1cGeiCBbTjL26MQY2bepU4Rys_G4jCrv10vpyuo4Z-GH0cOu6qzsU5QoccjiQLtXQXp0qP51Mi9Vb-T9sXHmRkmxvPsjmh-VWKwOttSZqZPnju5JE7gS5DWXhb-0ZJGFHXwMSDCx9JX0tNccqsZzd9y-0ii5b6QOhKmAZ10kz7ZpIh_4Dt08T3wFumge59jWUrV9lexfKPBR2J_8j8726OL56PlCaUl1QY5O2crx0NXvE5l7aAU06Z6pGaaQzzyPFZfC9D3-efdFXYqPsrh-Ip_7P7bVdIgclRdp1E_p965IcM-6OrdcQTrpZMlQk_WyAQjL9JZXvkk7KAkD7rohYFXoKas8LCHPucy1UuOY8gGdJr0cXM5O8RtO_lz1V5H8mzpAbolDMsiTYr8uQeNEXYf40tmXHHR9JTp-RtaR49ufZzNPYLEuPvwS6vKNKGJPG9ouPKZF6GPP118ZwSmScT9fRzBXSuA_5soODgJANhEMl2lcRtgJ6H9ic3hVTOczZ6YTm1JIpnxQ2rUnfM10FIiJfwxhSXq4c5aeFL1nJTi_RgSou2c0Zd0wDXrDosmuSKZ166VDsDtuAUMfBV1R-9t_gnYmQK25pezYAwoOHDm-FcyHyGdLdEokZRACP-mKpd97gdDPq3nHBxLFmY0hj5sUyfTO552EPQa_rVVKm3OzHEqLx3PpzzTVPbhecZrQwZjwwXX0reGie9zw6g2LbPVpfKtqkbrloHNY9SurM700TgQ0C_iaEXtDs2V2MZuEqaLPrBIkJ4HzFMzT40Fu2S6_lIgGJ_hlSu98IhwmLZUSFWm9KyC_QAFZaE4kPa6gsdLQEdedqu5UYM6Xx57PdZqq5JhAJ1HKT3ocEDCTu1Se62r4L4RknkOsdRh86AHDDD7M-JjNdN3RrUlldPMCwxV80XwoD4x4j207coRNpzsGO-1-Cs_kkvLZRjF4zQkSDVKBy2UrrndxWkHDMHpbZ-0dZytO1D_r9DUMlALcSr-GYUoqLDjEf2M3BaWyjJUSOTC_ypO3Bn38aB33p1oi6eknStssZomZmlR9TCRN1-9qD-cj4ORI0XYRefR02qzzkxAr3TuqtF7Mkg1ra4Q91NRnuMxhQglVVJaHOW9abe60U6gsNEGVPThstwrExaF5oHG686WzPwyunLsKtooHprn1Kul69LzNwO4D1n5_LayZbINdayALRRWETj0czSh9u_58jBqPCyii5qMjFUS4WczgyMvwnctb3eKL0ybcHUT24kVwZKkdLXYC0klkNPLL_r-nVukjlGGIfYyrpeyPTjtxJ09Hj0nrU0mtcqMLW4S3kS4a-MPGDpfFW5-wkTeUarsz7j9JCmhdMdrTb40CnmXamLaiBiafvLKzkZkad1VIbhWxcsGBWuOyIYlEboDF3vklPQfGE9NRcwT7f2hlHFRrnLGnBmfBci9jBr0xTIMC7ODSwjq5oVL5LHeL0iWLBQavhTlu1TM1tr_mShRTQIqVppETWd6Hpl8_rbjoB8yTmbT-7TwvyBEkW1rsEnNzAPKo69jw8wp2WQqSH2CP_sZCtdQmtIIFlb1LqTgNX9IODZiJTPaQy3yItG_fe1SGdYZvepeIM6ANJDaNffVBOiuCyG8AF01CaZ2ajSVevsr3M02P51GQ8h02qnD2opAQLtIIFML14BO6E-R-i6VuMgpEQ6A5Jzk9wXxG5M-uTb0RDvSb1_gDJeyQ4GMXvu3fuPAGz_Ybs5E3oQGQIRCAXUsTmNH7UutPL4Zf_4k9KkgGA6Ro9ZA-8WGB7kiPh-sdzffmg7AsRnWz4RkBktVJFIc_fgsbdFiWsiS_xwfBQzCAaUaPGnRvXFnzzqZgCAZpdK4EFVnEM4e72x-GcnvHqGikOBrL_cch4Q-C-3Tp-h1FKK-y7KRLNZOhqsRLsVmGESO5KziqSRNU1XKQsNI4fPW5cn62wRTrATStpK_gp0p2mxaRsbQbmfm7O_F4XsepMYJ05-Azt0__mc2UlLGV3S0Hp5-lNXTHbq200wqEpd6Tq1AW5DJlzseyfMu27idZmTM4gDp_wSszGjn2__ws-zI43QXJrQnmaW4vWASu4FE9pc_usNY0rfDwrsjo6GXiIxCS0XuP5FFG5d8Lv6ndIc0FcmzHxwuIXEGNdnrkGoHWojYb_Oo9gjDeeGcpNWpCxeWRgACRjwcy7H5ejYHq_HN8GnumW7djJPNo1l3u65qPRkqCjaF6X1WZ6M4LoD9pEEkpjM-0CHDBIoXkq7a4HaWMGOuBO1QIiIJdhfsPOl4hDKEbzl1cTE8buQTpEC1kA0j0PtSMtohS_-fByX73PLR_xairzB8ZJMGK6JCo0gloExmz7rWVBJrCxJH-lF0RLmNbSfYhPxcEhbxKAq0HWHfVLJ-3PPYqr-Z-lvbrKWsemVI-YXhRVZ1c9Es7flnI4OxcdLKL41wI2OUXHUCHZGaRa8tsMd3j5566Cg2Gjcy02kL4Xc4o7kDCS8Hp2oHe6Z6q_1BnywnnQJm06CfXgEEs8_tZAMBIlWb70MYjES-3mq5CymyyJcGTnwxzoZNZ5lt4r1DnfpHMM_PKTRLOuzW2oaveeqIMGI7UrkkDAR4o1Jo-aJlIxA0A0Bo9JOCQhM7OVkS35hmrsLFZpiGTnEHFnzcvyqLzeQP-FuwldJ0dR5v_gcxbeksZzqJGwJu_Xow-VeWBOIg6XMycp_15xvzjQmTWfjq2VB_Wg3zyPL2Y_NlW2r-PrboAMbC272j2o4m6Gv9rqlEs_4FGWvJZA7S3p6ORJvQ0GWzO1tUJYJJaG13c6YjPSyvEE27IM6OMIfgkbt_ncKqxR7PmtOJgrMq2eY74eAQjx87GpSO1Sc2CYkJdyP-pDqJSwig9_L7qqFbS-qrbQSBLHzjB9MMJQvjkVrTGOHsznDiO3RYFNFvPQBpsUmYcdUnPFbzx5SWhgrfC-1a9ifCOlnrVUWYumeVuhEoGiEVkyhFi2Y8ibLJSKg3KanUYHQG7i8WlueB-_vWvK1xhU1gUaS9rnKQQS-s6FRpmQPhz_14Rc5wH5TBFeGiOd4-9iq9wGpcXWEL9H2F1i6Qs49Ik2OzLC1aoTcsudGwdW72MgANoJXGNYS97C6Jso__JXM6-9UoOWAeWjPQw7hPSDeD1OuU9tf3ebO5UxvolLBYGfYb_SJaFHqaNJqUYLDLixKjn3lbryp5WiH0mEBxeSURzZR1wtmqjmZwI2rJgXS4adbNSzbiabcEkYsQCRac6YdkM4e4WGuF6YawJ_6uiFtBTkd2tKVXSMbBNCMWmxmyyRmByKBa2LZQuZZBb4hqvAKy09K506StotAzYy3AXH_6Au3byv2X8GQwuwPDLaD_IgGUy7jN-bczWe6b6ul79T85CfwLG_nsmsyuZYVvWE4J5bpxGDVp_M8B9cciGkP3TimYacJOazWmKGYb5rLb_Ltad60WSW0eeLo7fZLS57kdmnH7yuFl2FsSGiiawCl_2odxLMHV_T_7u-Ejo_xaKsXol3P0t7oM_YwmpMr1Mt4vx1DKRCPC8Gm3JMXK75KUziV4BLBuVe21YG8JZzyf-0E_szzjhOhfWzoD8PUmgfGKGdI14zPJtqjvXUPhEIOROrihHJI91IxHn068vNYpODxu_cw_59F5MGCJeDT79s1ymMb4gdo7Hz38MlJaJ4zwgtowkSG2LTC-IDLclEm9NhPwixv-774BmPpVN6KMZo6NqlwSSOzDyw8degD2tOpq5OUSe7cG3_IJUWmYuLzbQZkqjoNp-QXdbja9bQ1fmhKYRi72_DbXg8rG6QNunVup3Hnq7DKggCMm9FIT_21kfWcHZ33E9onp_NfpxMFXqADvLnQ-6CIAz_4hhXvmyQRwQvn5GJgrkdm__Q5Lmsfz9GrM1VY2uxVs1eSLO98pnfcnCpnjwyVgjqwNfspc_mfxiM7No7rmwJFHM8YgMghUVZzKQtVS9UoNiSy7FHEZfSpFofhSikA-3NylqdyBXV1Ms6PA1AZyMcqAzax8It3yJJJG5RLKX6ZJgqkFu9zRFS9OdHxdw6TjDBOFWZ1HmqMdD2OOeMbXqy6wSIUF-eIXVaUoH94fzM8OM1SQzQgujrW2mrPSU5JI5rBXaM6h4a7U4IlwJ5mYDVeGX-Mc73yUmg-XpoGMHN0tnJEzkbzE7FyoZlBbrYENILSp3PsFoC3txDROV4s0oAch_5S3hWnTaxcOkGJ-4-K-UHg-KFKULuvSB7DJNDBQzb4e9z18GQhuC3a2LeFcAKmCWNrMR4RAAZCBo8gFM5KnLuGV7s_keb91wI_aCWCeHF2IQfyIsgMMxa2fDo_iGp06w5k54SSRwvOL7AdpkapRrd1wZZWiCi1jZE0DXAnXwRVb_TPG_5gx-1TdKBGCQ6crJyPDPfZ36NMN3pKr--LbcHVUOWkAjgtUyE7N-jdv_1Y5QKYaCtQVZaclLhxUmFL1-PimrUTkMyb2q3tgwj5S7wCpIhz6hKlQXwh0C-2tpF4ZenKhEb-oDGuVQjqYoPyyiGynGng9Q8tPC8nwYD2ZWp-5fgkQYZ3IM7vM1oBMKle8Ay8zN9vmsReOhjNchAxBhdta1nP21aZ_KNW1PoCMn9AN60pOjNS1GhXZWdke9UFZQLQvB8AZkgD8h9yB02v0t44F-__7Lpde3W5iMB7YK5bUO53Avogh3jpePcczfY6v2L4Gb5MTDatAGdRG0B8YwJCS7cJLeeifJHAKXOm1hCCYM",
+        "{\"inputs\":[{\"name\":\"seed\",\"type\":\"INT\",\"widget\":{\"name\":\"seed\",\"widgetConfig\":null},\"linkInfo\":null,\"isPrimitiveConnection\":false}],\"widgets\":[{\"name\":\"seed\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":0,\"max\":18446744073709552000,\"step\":10,\"step2\":1,\"precision\":0}},{\"name\":\"生成前控制\",\"type\":\"combo\",\"value\":\"randomize\",\"options\":{\"values\":[\"fixed\",\"increment\",\"decrement\",\"randomize\"],\"serialize\":false}}]}"
+      ],
+      "color": "#222",
+      "bgcolor": "#000",
+      "_widgets": [
+        {
+          "name": "seed",
+          "type": "number",
+          "value": 0,
+          "options": {
+            "min": 0,
+            "max": 18446744073709552000,
+            "step": 10,
+            "step2": 1,
+            "precision": 0
+          },
+          "label": "seed"
+        },
+        {
+          "name": "生成前控制",
+          "type": "combo",
+          "value": "fixed",
+          "options": {
+            "values": [
+              "fixed",
+              "increment",
+              "decrement",
+              "randomize"
+            ],
+            "serialize": false
+          },
+          "label": "生成前控制"
+        },
+        {
+          "name": "hiddenJson",
+          "type": "hidden",
+          "value": "gAAAAABpAdqHvJqUBUV1N7dkuF4C65YrNkiTr0R69lzgvPVqFMu2ftxQSqHlmFEO5Uof__NhfXUzQM1Rd0z67ltrVGZAF-PMCQb0tdI6qhKh-RSOcUHaYpC9uLpegGOP0AQlVOb0lpmh0ngyQ6PyVZVOiRtGDvgc60Vg3VCjoL3KLp0bFWN8W7_Ix-HceXiFY3dOJUnY09xhZfPJIHj2xPoeFkTRW896hdQhwH4RtERqVZOzIFnqjGppF2z6_vnSYMWUn7DrAW_qhuvQdl95YBAxe7Vw_UL3_VN6APo1tm0DGEz_huRxWK7jrK6vNKSbt-f2AHxpWEXSKqYBwkWtBaBo-20Yhdrnu2SvHN-W1-dgqiP8vgtxMUgl0iy9LCYAKD5IVrSZqfYILYmmqUY8HzNdYwjDJFFvs_ZjPs7NEaCm9oaFwAhBQA0z2spWXXEpt-lgHZ-Ll8s4ieSQ7dfjqwvVGe2GJKkJ5mRjYRAkexLmoh1fjnTET6r0FI3Wxs111Ko_gcUmZRt7F_sH8NmVKDPcNoIb6SJu5vgJ9E0b6b6FxCgkiGUONeD0YvadOSiB2fryfr5hjEThDKtRFVrUpVKpMEyVoD7UC5MC0KQxuF4gRxhaYVwwIN-ytPrTId2qNXpFRK7-KFBWLCCQJOy2VLHaIEia4NioSVfMt4XKoA1ZURpxJQ8nXtrv9_AuLKrsfsQ8jfOmanfE4VyByz57YgdRgmkw92WPBisl1TYw4mfuCbDkUHqUE1vTwTU9KuXqd_YlZevNxeC6_uuJ4rmZDiS2oXxNQTrnfw6IiOmTsADlOpAK8o8cL0RjVnb26Eh9W15IY0MijzPKB7h0ZGmEPaqFB7xgOoHEvLPYfxbu0cnMlpoGSnNITS-JCKl8GldaJ5LssbnR9GrY7e9m8dW7Q9PHApefu5iFmzmR7T-Fkfir6fdBSRTDqHyvA5xHJ2siRnJHyEWAvuUroNSwaVIacyZxT4IqIWRsOj9zsdoVrkxNjjgPFPU_2eJ1NcLM2RI7BCKSUUgQPjLUt6EAXA3dHDE5COt8KnUGqOprUlpA1MjmyLBhUoiHqidpTGKydaPdjIE7c8EtBswl15UoxwJgEgCbKwzEpZX6BpbZe-c3Yx5gO25Gz831rDacImeQj8GNa_dCgc-cYNLlK10KjmBZamkOuHuWGkhFk5cjDNYyUS7BR7dC-nBkwwlPFlwndBUbhi8sdvNocjcRnsRjsrJ482Cz02dRj0uqpyH-yeYwMcgiuleV1fiaU1lFoxQABd3qzn-GvH8qkRo7Ygjx1rRtaADgtECmi3OSLx37w32SpZwrS4w6hm-Hook7l0SfzKipn84lF4wQ8i9rvJxVtchVE5Q8aKCQI-jcBN6Wj5HO22al5m9VVy6eNYglv8xsHCsScWCt2ZMpP7ntB4b5YfphAOFhQJ5Ory4nkLMN3Z_GPq-U-r43SoTYv7b8frTy8FkGu_L8mJ8z9xdimgM0lGxHcy8sNv7QqHmaQSG_n5dSGiZ0s3mw73qQz3M5HRXdjoWGXbybH3gfAoqpTGhMt7I1nRdDgK5G8MzT4azUMzRdS2Ei_X5vISf-G05BlIpy1Rox0UypFoaxBPSBu4yPCA7ShA-R22EhCSl02btNojtjhJr0BXBQkOCSv40qzmw-ajTJ066I2rolZ7svo1srt53EPODUFzEVJfDhJjBgxc3Q24W_Qnh3qQw8AF3qGTNbFuPMQzE_Roqfg1XJpaSwHovmgRl-m1Q3VoVg8CArs9x3B_LSAHXRLoCWajhsaePMd4gT15khnTOU-xCb0SLlj6AxnTcEe8enf_SdwfQ5zUq0kv8CW-qcFsEsinX03U8eolTvSg2go8yvSe-ggVMUXMXFZLId6bnMtAUHbFbLru_nJ8SIEZtVYwMuH8ymXLnZWgdulDxIDUqepMxrf3ew9uOo6tjgbSF-j3Wb1BP8IHzkJh4GZQsxSNA37YFaYrHm8YAH6SdI-Xns9U9nwuBUoWo3nnHPOHP4Gmv6-Q2S3Rls7dpJPedLwyZwDk4-V1KjYaSH90zoxzFYNjS8jmzIAX94XqlB9TQcj4QW38jeuTEWVKy-n2L2kA_90mKI4lFrbnu4Ch4FzgIet2o9Tp-4K8Vgk6Wa-zE3usQq0lbJaJtKB-c5se7W5FN9RiEZaF7xqR6GYXsndvSyKHyORmbwSeJyaih4aZKBFsNL1yW_LBpoVqN5c4EBS6hBGJPqEenqgnosyPzSwksMGsUgKvFGNT5Ya27vNQSJAlf4HzyorqiVR_1FLfY0kFi1XrCw78WbSUHzIlvYYU8LdiDMqyvJjKCf1u1OGLN7KV4hFQyEfVBPC6BfUA4Ka6x8ut6DUR8ISCbictvfyXVZp0dzDNPY0JykESqFfX1EqLykjPoy3Luq2YxNhwSRnD6LCK_wMv-xWDC52QiKRAmMO6j1cGeiCBbTjL26MQY2bepU4Rys_G4jCrv10vpyuo4Z-GH0cOu6qzsU5QoccjiQLtXQXp0qP51Mi9Vb-T9sXHmRkmxvPsjmh-VWKwOttSZqZPnju5JE7gS5DWXhb-0ZJGFHXwMSDCx9JX0tNccqsZzd9y-0ii5b6QOhKmAZ10kz7ZpIh_4Dt08T3wFumge59jWUrV9lexfKPBR2J_8j8726OL56PlCaUl1QY5O2crx0NXvE5l7aAU06Z6pGaaQzzyPFZfC9D3-efdFXYqPsrh-Ip_7P7bVdIgclRdp1E_p965IcM-6OrdcQTrpZMlQk_WyAQjL9JZXvkk7KAkD7rohYFXoKas8LCHPucy1UuOY8gGdJr0cXM5O8RtO_lz1V5H8mzpAbolDMsiTYr8uQeNEXYf40tmXHHR9JTp-RtaR49ufZzNPYLEuPvwS6vKNKGJPG9ouPKZF6GPP118ZwSmScT9fRzBXSuA_5soODgJANhEMl2lcRtgJ6H9ic3hVTOczZ6YTm1JIpnxQ2rUnfM10FIiJfwxhSXq4c5aeFL1nJTi_RgSou2c0Zd0wDXrDosmuSKZ166VDsDtuAUMfBV1R-9t_gnYmQK25pezYAwoOHDm-FcyHyGdLdEokZRACP-mKpd97gdDPq3nHBxLFmY0hj5sUyfTO552EPQa_rVVKm3OzHEqLx3PpzzTVPbhecZrQwZjwwXX0reGie9zw6g2LbPVpfKtqkbrloHNY9SurM700TgQ0C_iaEXtDs2V2MZuEqaLPrBIkJ4HzFMzT40Fu2S6_lIgGJ_hlSu98IhwmLZUSFWm9KyC_QAFZaE4kPa6gsdLQEdedqu5UYM6Xx57PdZqq5JhAJ1HKT3ocEDCTu1Se62r4L4RknkOsdRh86AHDDD7M-JjNdN3RrUlldPMCwxV80XwoD4x4j207coRNpzsGO-1-Cs_kkvLZRjF4zQkSDVKBy2UrrndxWkHDMHpbZ-0dZytO1D_r9DUMlALcSr-GYUoqLDjEf2M3BaWyjJUSOTC_ypO3Bn38aB33p1oi6eknStssZomZmlR9TCRN1-9qD-cj4ORI0XYRefR02qzzkxAr3TuqtF7Mkg1ra4Q91NRnuMxhQglVVJaHOW9abe60U6gsNEGVPThstwrExaF5oHG686WzPwyunLsKtooHprn1Kul69LzNwO4D1n5_LayZbINdayALRRWETj0czSh9u_58jBqPCyii5qMjFUS4WczgyMvwnctb3eKL0ybcHUT24kVwZKkdLXYC0klkNPLL_r-nVukjlGGIfYyrpeyPTjtxJ09Hj0nrU0mtcqMLW4S3kS4a-MPGDpfFW5-wkTeUarsz7j9JCmhdMdrTb40CnmXamLaiBiafvLKzkZkad1VIbhWxcsGBWuOyIYlEboDF3vklPQfGE9NRcwT7f2hlHFRrnLGnBmfBci9jBr0xTIMC7ODSwjq5oVL5LHeL0iWLBQavhTlu1TM1tr_mShRTQIqVppETWd6Hpl8_rbjoB8yTmbT-7TwvyBEkW1rsEnNzAPKo69jw8wp2WQqSH2CP_sZCtdQmtIIFlb1LqTgNX9IODZiJTPaQy3yItG_fe1SGdYZvepeIM6ANJDaNffVBOiuCyG8AF01CaZ2ajSVevsr3M02P51GQ8h02qnD2opAQLtIIFML14BO6E-R-i6VuMgpEQ6A5Jzk9wXxG5M-uTb0RDvSb1_gDJeyQ4GMXvu3fuPAGz_Ybs5E3oQGQIRCAXUsTmNH7UutPL4Zf_4k9KkgGA6Ro9ZA-8WGB7kiPh-sdzffmg7AsRnWz4RkBktVJFIc_fgsbdFiWsiS_xwfBQzCAaUaPGnRvXFnzzqZgCAZpdK4EFVnEM4e72x-GcnvHqGikOBrL_cch4Q-C-3Tp-h1FKK-y7KRLNZOhqsRLsVmGESO5KziqSRNU1XKQsNI4fPW5cn62wRTrATStpK_gp0p2mxaRsbQbmfm7O_F4XsepMYJ05-Azt0__mc2UlLGV3S0Hp5-lNXTHbq200wqEpd6Tq1AW5DJlzseyfMu27idZmTM4gDp_wSszGjn2__ws-zI43QXJrQnmaW4vWASu4FE9pc_usNY0rfDwrsjo6GXiIxCS0XuP5FFG5d8Lv6ndIc0FcmzHxwuIXEGNdnrkGoHWojYb_Oo9gjDeeGcpNWpCxeWRgACRjwcy7H5ejYHq_HN8GnumW7djJPNo1l3u65qPRkqCjaF6X1WZ6M4LoD9pEEkpjM-0CHDBIoXkq7a4HaWMGOuBO1QIiIJdhfsPOl4hDKEbzl1cTE8buQTpEC1kA0j0PtSMtohS_-fByX73PLR_xairzB8ZJMGK6JCo0gloExmz7rWVBJrCxJH-lF0RLmNbSfYhPxcEhbxKAq0HWHfVLJ-3PPYqr-Z-lvbrKWsemVI-YXhRVZ1c9Es7flnI4OxcdLKL41wI2OUXHUCHZGaRa8tsMd3j5566Cg2Gjcy02kL4Xc4o7kDCS8Hp2oHe6Z6q_1BnywnnQJm06CfXgEEs8_tZAMBIlWb70MYjES-3mq5CymyyJcGTnwxzoZNZ5lt4r1DnfpHMM_PKTRLOuzW2oaveeqIMGI7UrkkDAR4o1Jo-aJlIxA0A0Bo9JOCQhM7OVkS35hmrsLFZpiGTnEHFnzcvyqLzeQP-FuwldJ0dR5v_gcxbeksZzqJGwJu_Xow-VeWBOIg6XMycp_15xvzjQmTWfjq2VB_Wg3zyPL2Y_NlW2r-PrboAMbC272j2o4m6Gv9rqlEs_4FGWvJZA7S3p6ORJvQ0GWzO1tUJYJJaG13c6YjPSyvEE27IM6OMIfgkbt_ncKqxR7PmtOJgrMq2eY74eAQjx87GpSO1Sc2CYkJdyP-pDqJSwig9_L7qqFbS-qrbQSBLHzjB9MMJQvjkVrTGOHsznDiO3RYFNFvPQBpsUmYcdUnPFbzx5SWhgrfC-1a9ifCOlnrVUWYumeVuhEoGiEVkyhFi2Y8ibLJSKg3KanUYHQG7i8WlueB-_vWvK1xhU1gUaS9rnKQQS-s6FRpmQPhz_14Rc5wH5TBFeGiOd4-9iq9wGpcXWEL9H2F1i6Qs49Ik2OzLC1aoTcsudGwdW72MgANoJXGNYS97C6Jso__JXM6-9UoOWAeWjPQw7hPSDeD1OuU9tf3ebO5UxvolLBYGfYb_SJaFHqaNJqUYLDLixKjn3lbryp5WiH0mEBxeSURzZR1wtmqjmZwI2rJgXS4adbNSzbiabcEkYsQCRac6YdkM4e4WGuF6YawJ_6uiFtBTkd2tKVXSMbBNCMWmxmyyRmByKBa2LZQuZZBb4hqvAKy09K506StotAzYy3AXH_6Au3byv2X8GQwuwPDLaD_IgGUy7jN-bczWe6b6ul79T85CfwLG_nsmsyuZYVvWE4J5bpxGDVp_M8B9cciGkP3TimYacJOazWmKGYb5rLb_Ltad60WSW0eeLo7fZLS57kdmnH7yuFl2FsSGiiawCl_2odxLMHV_T_7u-Ejo_xaKsXol3P0t7oM_YwmpMr1Mt4vx1DKRCPC8Gm3JMXK75KUziV4BLBuVe21YG8JZzyf-0E_szzjhOhfWzoD8PUmgfGKGdI14zPJtqjvXUPhEIOROrihHJI91IxHn068vNYpODxu_cw_59F5MGCJeDT79s1ymMb4gdo7Hz38MlJaJ4zwgtowkSG2LTC-IDLclEm9NhPwixv-774BmPpVN6KMZo6NqlwSSOzDyw8degD2tOpq5OUSe7cG3_IJUWmYuLzbQZkqjoNp-QXdbja9bQ1fmhKYRi72_DbXg8rG6QNunVup3Hnq7DKggCMm9FIT_21kfWcHZ33E9onp_NfpxMFXqADvLnQ-6CIAz_4hhXvmyQRwQvn5GJgrkdm__Q5Lmsfz9GrM1VY2uxVs1eSLO98pnfcnCpnjwyVgjqwNfspc_mfxiM7No7rmwJFHM8YgMghUVZzKQtVS9UoNiSy7FHEZfSpFofhSikA-3NylqdyBXV1Ms6PA1AZyMcqAzax8It3yJJJG5RLKX6ZJgqkFu9zRFS9OdHxdw6TjDBOFWZ1HmqMdD2OOeMbXqy6wSIUF-eIXVaUoH94fzM8OM1SQzQgujrW2mrPSU5JI5rBXaM6h4a7U4IlwJ5mYDVeGX-Mc73yUmg-XpoGMHN0tnJEzkbzE7FyoZlBbrYENILSp3PsFoC3txDROV4s0oAch_5S3hWnTaxcOkGJ-4-K-UHg-KFKULuvSB7DJNDBQzb4e9z18GQhuC3a2LeFcAKmCWNrMR4RAAZCBo8gFM5KnLuGV7s_keb91wI_aCWCeHF2IQfyIsgMMxa2fDo_iGp06w5k54SSRwvOL7AdpkapRrd1wZZWiCi1jZE0DXAnXwRVb_TPG_5gx-1TdKBGCQ6crJyPDPfZ36NMN3pKr--LbcHVUOWkAjgtUyE7N-jdv_1Y5QKYaCtQVZaclLhxUmFL1-PimrUTkMyb2q3tgwj5S7wCpIhz6hKlQXwh0C-2tpF4ZenKhEb-oDGuVQjqYoPyyiGynGng9Q8tPC8nwYD2ZWp-5fgkQYZ3IM7vM1oBMKle8Ay8zN9vmsReOhjNchAxBhdta1nP21aZ_KNW1PoCMn9AN60pOjNS1GhXZWdke9UFZQLQvB8AZkgD8h9yB02v0t44F-__7Lpde3W5iMB7YK5bUO53Avogh3jpePcczfY6v2L4Gb5MTDatAGdRG0B8YwJCS7cJLeeifJHAKXOm1hCCYM",
+          "options": {
+            "hideOnZoom": true
+          }
+        },
+        {
+          "name": "nodeConfig",
+          "type": "hidden",
+          "value": "{\"inputs\":[{\"name\":\"seed\",\"type\":\"INT\",\"widget\":{\"name\":\"seed\",\"widgetConfig\":null},\"linkInfo\":null,\"isPrimitiveConnection\":false}],\"widgets\":[{\"name\":\"seed\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":0,\"max\":18446744073709552000,\"step\":10,\"step2\":1,\"precision\":0}},{\"name\":\"生成前控制\",\"type\":\"combo\",\"value\":\"randomize\",\"options\":{\"values\":[\"fixed\",\"increment\",\"decrement\",\"randomize\"],\"serialize\":false}}]}",
+          "options": {
+            "hideOnZoom": true
+          }
+        }
+      ],
+      "_inputWidgets": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          }
+        }
+      ],
+      "_nodeConfig": "{\"inputs\":[{\"name\":\"seed\",\"type\":\"INT\",\"widget\":{\"name\":\"seed\",\"widgetConfig\":null},\"linkInfo\":null,\"isPrimitiveConnection\":false}],\"widgets\":[{\"name\":\"seed\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":0,\"max\":18446744073709552000,\"step\":10,\"step2\":1,\"precision\":0}},{\"name\":\"生成前控制\",\"type\":\"combo\",\"value\":\"randomize\",\"options\":{\"values\":[\"fixed\",\"increment\",\"decrement\",\"randomize\"],\"serialize\":false}}]}",
+      "portCollapseState": {
+        "isInputsCollapsed": false,
+        "isOutputsCollapsed": true,
+        "originalInputNames": [],
+        "originalOutputNames": [
+          "model_0"
+        ],
+        "collapsedInputIndices": [],
+        "collapsedOutputIndices": [
+          0
+        ],
+        "originalSize": [
+          270,
+          90
+        ]
+      }
+    },
+    {
+      "id": 326,
+      "type": "WanVideoBlockSwap",
+      "pos": [
+        -690,
+        -2520
+      ],
+      "size": [
+        310,
+        202
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "block_swap_args",
+          "name": "block_swap_args",
+          "type": "BLOCKSWAPARGS",
+          "links": [
+            539
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "WanVideoBlockSwap",
+        "cnr_id": "ComfyUI-WanVideoWrapper",
+        "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        40,
+        false,
+        false,
+        true,
+        0,
+        1,
+        false
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 318,
+      "type": "WanVideoSetBlockSwap",
+      "pos": [
+        -590,
+        -2620
+      ],
+      "size": [
+        201.76815795898438,
+        50
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "model",
+          "name": "model",
+          "type": "WANVIDEOMODEL",
+          "link": 601
+        },
+        {
+          "label": "block_swap_args",
+          "name": "block_swap_args",
+          "shape": 7,
+          "type": "BLOCKSWAPARGS",
+          "link": 539
+        }
+      ],
+      "outputs": [
+        {
+          "label": "model",
+          "name": "model",
+          "type": "WANVIDEOMODEL",
+          "links": [
+            553
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "WanVideoSetBlockSwap",
+        "cnr_id": "ComfyUI-WanVideoWrapper",
+        "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 330,
+      "type": "LayerUtility: ImageScaleByAspectRatio V2",
+      "pos": [
+        -670,
+        -2270
+      ],
+      "size": [
+        303.6851501464844,
+        330
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 561
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "label": "scale_to_length",
+          "name": "scale_to_length",
+          "type": "INT",
+          "widget": {
+            "name": "scale_to_length"
+          },
+          "link": 593
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            582,
+            589
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK"
+        },
+        {
+          "label": "原始大小",
+          "name": "original_size",
+          "type": "BOX"
+        },
+        {
+          "label": "width",
+          "name": "width",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "label": "height",
+          "name": "height",
+          "type": "INT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_layerstyle",
+        "ver": "89014d833d2ad0998d724090eff1456692692a1d",
+        "Node name for S&R": "LayerUtility: ImageScaleByAspectRatio V2",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "fit": true,
+            "aspect_ratio": true,
+            "method": true,
+            "background_color": true,
+            "round_to_multiple": true,
+            "scale_to_side": true,
+            "proportional_height": true,
+            "proportional_width": true,
+            "scale_to_length": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {
+          "scale_to_length": true
+        }
+      },
+      "widgets_values": [
+        "original",
+        1,
+        1,
+        "crop",
+        "lanczos",
+        "16",
+        "longest",
+        768,
+        "#000000"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 348,
+      "type": "VHS_VideoInfoLoaded",
+      "pos": [
+        450,
+        -2590
+      ],
+      "size": [
+        247.837890625,
+        106
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 29,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "视频信息",
+          "name": "video_info",
+          "type": "VHS_VIDEOINFO",
+          "link": 578
+        }
+      ],
+      "outputs": [
+        {
+          "label": "FPS🟦",
+          "name": "fps🟦",
+          "type": "FLOAT",
+          "links": [
+            549,
+            577
+          ]
+        },
+        {
+          "label": "帧数🟦",
+          "name": "frame_count🟦",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "label": "时长🟦",
+          "name": "duration🟦",
+          "type": "FLOAT",
+          "links": []
+        },
+        {
+          "label": "宽度🟦",
+          "name": "width🟦",
+          "type": "INT"
+        },
+        {
+          "label": "高度🟦",
+          "name": "height🟦",
+          "type": "INT"
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "08e8df15db24da292d4b7f943c460dc2ab442b24",
+        "Node name for S&R": "VHS_VideoInfoLoaded",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        },
+        "widget_ue_connectable": {}
+      },
+      "color": "#222",
+      "bgcolor": "#000",
+      "widgets_values": {}
+    },
+    {
+      "id": 351,
+      "type": "LayerUtility: ImageMaskScaleAsV2",
+      "pos": [
+        -350,
+        -2250
+      ],
+      "size": [
+        270,
+        290
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "scale_as",
+          "name": "scale_as",
+          "type": "*",
+          "link": 589
+        },
+        {
+          "label": "image",
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 590
+        },
+        {
+          "label": "mask",
+          "name": "mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "image",
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            541,
+            571
+          ]
+        },
+        {
+          "label": "mask",
+          "name": "mask",
+          "type": "MASK"
+        },
+        {
+          "label": "original_size",
+          "name": "original_size",
+          "type": "BOX"
+        },
+        {
+          "label": "widht",
+          "name": "widht",
+          "type": "INT",
+          "links": [
+            542,
+            551,
+            585
+          ]
+        },
+        {
+          "label": "height",
+          "name": "height",
+          "type": "INT",
+          "links": [
+            543,
+            552,
+            586
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_layerstyle",
+        "ver": "89014d833d2ad0998d724090eff1456692692a1d",
+        "Node name for S&R": "LayerUtility: ImageMaskScaleAsV2",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "fit": true,
+            "method": true,
+            "background_color": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "letterbox",
+        "lanczos",
+        "#000000"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 355,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        450,
+        -2540
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "a",
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 594
+        },
+        {
+          "label": "b",
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 595
+        },
+        {
+          "label": "c",
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "整数",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            597
+          ]
+        },
+        {
+          "label": "浮点",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "bbda5e52ad580c13ceaa53136d9c2bed9137bd2e"
+      },
+      "widgets_values": [
+        "a*b+1",
+        true
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 320,
+      "type": "PoseAndFaceDetection",
+      "pos": [
+        10,
+        -2610
+      ],
+      "size": [
+        253.125,
+        166
+      ],
+      "flags": {},
+      "order": 31,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "model",
+          "name": "model",
+          "type": "POSEMODEL",
+          "link": 540
+        },
+        {
+          "label": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 541
+        },
+        {
+          "label": "retarget_image",
+          "name": "retarget_image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "width",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 542
+        },
+        {
+          "label": "height",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 543
+        }
+      ],
+      "outputs": [
+        {
+          "label": "pose_data",
+          "name": "pose_data",
+          "type": "POSEDATA",
+          "links": [
+            550
+          ]
+        },
+        {
+          "label": "face_images",
+          "name": "face_images",
+          "type": "IMAGE",
+          "links": [
+            584
+          ]
+        },
+        {
+          "label": "key_frame_body_points",
+          "name": "key_frame_body_points",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "label": "bboxes",
+          "name": "bboxes",
+          "type": "BBOX",
+          "links": []
+        },
+        {
+          "label": "face_bboxes",
+          "name": "face_bboxes",
+          "type": "BBOX,"
+        }
+      ],
+      "properties": {
+        "aux_id": "kijai/ComfyUI-WanAnimatePreprocess",
+        "Node name for S&R": "PoseAndFaceDetection",
+        "cnr_id": "ComfyUI-WanAnimatePreprocess",
+        "ver": "42315fa279e4e7725c9b694c2adc8db4541d5b25",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "retarget_padding": true,
+            "width": true,
+            "height": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {
+          "width": true,
+          "height": true
+        }
+      },
+      "widgets_values": [
+        480,
+        832
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 325,
+      "type": "DrawViTPose",
+      "pos": [
+        10,
+        -2410
+      ],
+      "size": [
+        270,
+        178
+      ],
+      "flags": {},
+      "order": 33,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "pose_data",
+          "name": "pose_data",
+          "type": "POSEDATA",
+          "link": 550
+        },
+        {
+          "label": "width",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 551
+        },
+        {
+          "label": "height",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 552
+        }
+      ],
+      "outputs": [
+        {
+          "label": "pose_images",
+          "name": "pose_images",
+          "type": "IMAGE",
+          "links": [
+            576,
+            583
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "kijai/ComfyUI-WanAnimatePreprocess",
+        "Node name for S&R": "DrawViTPose",
+        "cnr_id": "ComfyUI-WanAnimatePreprocess",
+        "ver": "e63d6e71ae4c271f3f81211a7ca7f87607b7e50d",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "draw_head": true,
+            "retarget_padding": true,
+            "width": true,
+            "hand_stick_width": true,
+            "height": true,
+            "body_stick_width": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {
+          "width": true,
+          "height": true
+        }
+      },
+      "widgets_values": [
+        832,
+        480,
+        16,
+        -1,
+        -1,
+        "True"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 336,
+      "type": "CLIPVisionLoader",
+      "pos": [
+        -40,
+        -2020
+      ],
+      "size": [
+        367.40045166015625,
+        58
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "CLIP视觉",
+          "name": "CLIP_VISION",
+          "type": "CLIP_VISION",
+          "links": [
+            570
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.59",
+        "Node name for S&R": "CLIPVisionLoader",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "clip_vision_h.safetensors"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 342,
+      "type": "WanVideoClipVisionEncode",
+      "pos": [
+        970,
+        -2620
+      ],
+      "size": [
+        220.97714233398438,
+        262
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 30,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "clip_vision",
+          "name": "clip_vision",
+          "type": "CLIP_VISION",
+          "link": 570
+        },
+        {
+          "label": "image_1",
+          "name": "image_1",
+          "type": "IMAGE",
+          "link": 571
+        },
+        {
+          "label": "image_2",
+          "name": "image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "negative_image",
+          "name": "negative_image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "image_embeds",
+          "name": "image_embeds",
+          "type": "WANVIDIMAGE_CLIPEMBEDS",
+          "links": [
+            581
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "WanVideoClipVisionEncode",
+        "cnr_id": "ComfyUI-WanVideoWrapper",
+        "ver": "2bdd81a10b03c14443c79bdf3b783b1feb3d1fa3",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        1,
+        1,
+        "center",
+        "average",
+        true,
+        0,
+        0.5
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 350,
+      "type": "WanVideoAnimateEmbeds",
+      "pos": [
+        1290,
+        -2610
+      ],
+      "size": [
+        274.2164001464844,
+        370
+      ],
+      "flags": {},
+      "order": 35,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "vae",
+          "name": "vae",
+          "type": "WANVAE",
+          "link": 580
+        },
+        {
+          "label": "clip_embeds",
+          "name": "clip_embeds",
+          "shape": 7,
+          "type": "WANVIDIMAGE_CLIPEMBEDS",
+          "link": 581
+        },
+        {
+          "label": "ref_images",
+          "name": "ref_images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 582
+        },
+        {
+          "label": "pose_images",
+          "name": "pose_images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 583
+        },
+        {
+          "label": "face_images",
+          "name": "face_images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 584
+        },
+        {
+          "label": "bg_images",
+          "name": "bg_images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "mask",
+          "name": "mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "label": "width",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 585
+        },
+        {
+          "label": "height",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 586
+        },
+        {
+          "label": "num_frames",
+          "name": "num_frames",
+          "type": "INT",
+          "widget": {
+            "name": "num_frames"
+          },
+          "link": 587
+        },
+        {
+          "label": "frame_window_size",
+          "name": "frame_window_size",
+          "type": "INT",
+          "widget": {
+            "name": "frame_window_size"
+          },
+          "link": 588
+        }
+      ],
+      "outputs": [
+        {
+          "label": "image_embeds",
+          "name": "image_embeds",
+          "type": "WANVIDIMAGE_EMBEDS",
+          "links": [
+            554
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "WanVideoAnimateEmbeds",
+        "cnr_id": "ComfyUI-WanVideoWrapper",
+        "ver": "761b1d191e50d589465e31dc0d40ff7c59b1b7b0",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "width": true,
+            "num_frames": true,
+            "height": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {
+          "width": true,
+          "num_frames": true,
+          "frame_window_size": true,
+          "height": true
+        }
+      },
+      "widgets_values": [
+        832,
+        480,
+        501,
+        false,
+        81,
+        "disabled",
+        1.0000000000000002,
+        1,
+        false
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 327,
+      "type": "WanVideoSampler",
+      "pos": [
+        1630,
+        -2600
+      ],
+      "size": [
+        315,
+        902
+      ],
+      "flags": {},
+      "order": 36,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "model",
+          "name": "model",
+          "type": "WANVIDEOMODEL",
+          "link": 553
+        },
+        {
+          "label": "image_embeds",
+          "name": "image_embeds",
+          "type": "WANVIDIMAGE_EMBEDS",
+          "link": 554
+        },
+        {
+          "label": "text_embeds",
+          "name": "text_embeds",
+          "shape": 7,
+          "type": "WANVIDEOTEXTEMBEDS",
+          "link": 555
+        },
+        {
+          "label": "samples",
+          "name": "samples",
+          "shape": 7,
+          "type": "LATENT",
+          "link": null
+        },
+        {
+          "label": "feta_args",
+          "name": "feta_args",
+          "shape": 7,
+          "type": "FETAARGS",
+          "link": null
+        },
+        {
+          "label": "context_options",
+          "name": "context_options",
+          "shape": 7,
+          "type": "WANVIDCONTEXT",
+          "link": 603
+        },
+        {
+          "label": "cache_args",
+          "name": "cache_args",
+          "shape": 7,
+          "type": "CACHEARGS",
+          "link": null
+        },
+        {
+          "label": "flowedit_args",
+          "name": "flowedit_args",
+          "shape": 7,
+          "type": "FLOWEDITARGS",
+          "link": null
+        },
+        {
+          "label": "slg_args",
+          "name": "slg_args",
+          "shape": 7,
+          "type": "SLGARGS",
+          "link": null
+        },
+        {
+          "label": "loop_args",
+          "name": "loop_args",
+          "shape": 7,
+          "type": "LOOPARGS",
+          "link": null
+        },
+        {
+          "label": "experimental_args",
+          "name": "experimental_args",
+          "shape": 7,
+          "type": "EXPERIMENTALARGS",
+          "link": null
+        },
+        {
+          "label": "sigmas",
+          "name": "sigmas",
+          "shape": 7,
+          "type": "SIGMAS",
+          "link": null
+        },
+        {
+          "label": "unianimate_poses",
+          "name": "unianimate_poses",
+          "shape": 7,
+          "type": "UNIANIMATE_POSE",
+          "link": null
+        },
+        {
+          "label": "fantasytalking_embeds",
+          "name": "fantasytalking_embeds",
+          "shape": 7,
+          "type": "FANTASYTALKING_EMBEDS",
+          "link": null
+        },
+        {
+          "label": "uni3c_embeds",
+          "name": "uni3c_embeds",
+          "shape": 7,
+          "type": "UNI3C_EMBEDS",
+          "link": null
+        },
+        {
+          "label": "multitalk_embeds",
+          "name": "multitalk_embeds",
+          "shape": 7,
+          "type": "MULTITALK_EMBEDS",
+          "link": null
+        },
+        {
+          "label": "freeinit_args",
+          "name": "freeinit_args",
+          "shape": 7,
+          "type": "FREEINITARGS",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "samples",
+          "name": "samples",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            557
+          ]
+        },
+        {
+          "label": "denoised_samples",
+          "name": "denoised_samples",
+          "type": "LATENT"
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "WanVideoSampler",
+        "cnr_id": "ComfyUI-WanVideoWrapper",
+        "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        6,
+        1,
+        3,
+        319359807108394,
+        "randomize",
+        true,
+        "dpm++_sde",
+        0,
+        1,
+        "",
+        "comfy",
+        0,
+        -1,
+        false
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 349,
+      "type": "Evaluate Integers",
+      "pos": [
+        1060,
+        -2220
+      ],
+      "size": [
+        210,
+        194
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 28,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "c",
+          "name": "c",
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "c"
+          },
+          "link": 579
+        }
+      ],
+      "outputs": [
+        {
+          "label": "整数",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            602
+          ]
+        },
+        {
+          "label": "浮点",
+          "name": "FLOAT",
+          "type": "FLOAT"
+        },
+        {
+          "label": "字符串",
+          "name": "STRING",
+          "type": "STRING"
+        }
+      ],
+      "properties": {
+        "cnr_id": "efficiency-nodes-comfyui",
+        "ver": "f0971b5553ead8f6e66bb99564431e2590cd3981",
+        "Node name for S&R": "Evaluate Integers",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        },
+        "widget_ue_connectable": {
+          "c": true
+        }
+      },
+      "widgets_values": [
+        "c if c<b else b",
+        "False",
+        0,
+        241,
+        0
+      ],
+      "color": "#222",
+      "bgcolor": "#000",
+      "shape": 1
+    },
+    {
+      "id": 328,
+      "type": "LayerUtility: PurgeVRAM V2",
+      "pos": [
+        2010,
+        -2590
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {},
+      "order": 37,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "anything",
+          "name": "anything",
+          "type": "*",
+          "link": 557
+        }
+      ],
+      "outputs": [
+        {
+          "label": "any",
+          "name": "any",
+          "type": "*",
+          "links": [
+            537
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_layerstyle",
+        "ver": "89014d833d2ad0998d724090eff1456692692a1d",
+        "Node name for S&R": "LayerUtility: PurgeVRAM V2",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        true,
+        true
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 317,
+      "type": "WanVideoDecode",
+      "pos": [
+        2010,
+        -2440
+      ],
+      "size": [
+        280.3896179199219,
+        198
+      ],
+      "flags": {},
+      "order": 38,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "vae",
+          "name": "vae",
+          "type": "WANVAE",
+          "link": 536
+        },
+        {
+          "label": "samples",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 537
+        }
+      ],
+      "outputs": [
+        {
+          "label": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            546
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "WanVideoDecode",
+        "cnr_id": "ComfyUI-WanVideoWrapper",
+        "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        false,
+        272,
+        272,
+        144,
+        128,
+        "default"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 323,
+      "type": "GetImageSizeAndCount",
+      "pos": [
+        2030,
+        -2130
+      ],
+      "size": [
+        277.20001220703125,
+        86
+      ],
+      "flags": {},
+      "order": 39,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 546
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            547
+          ]
+        },
+        {
+          "label": "416 width",
+          "name": "width",
+          "type": "INT"
+        },
+        {
+          "label": "720 height",
+          "name": "height",
+          "type": "INT"
+        },
+        {
+          "label": "161 count",
+          "name": "count",
+          "type": "INT"
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "36f6fdd7d4c393675ac622bd300ef667ee65d8b8",
+        "Node name for S&R": "GetImageSizeAndCount",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 335,
+      "type": "WanVideoVAELoader",
+      "pos": [
+        -40,
+        -2180
+      ],
+      "size": [
+        360,
+        90
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "compile_args",
+          "name": "compile_args",
+          "shape": 7,
+          "type": "WANCOMPILEARGS",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "vae",
+          "name": "vae",
+          "type": "WANVAE",
+          "slot_index": 0,
+          "links": [
+            536,
+            580
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "WanVideoVAELoader",
+        "cnr_id": "ComfyUI-WanVideoWrapper",
+        "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "wan_2.1_vae.safetensors",
+        "bf16"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 337,
+      "type": "WanVideoTextEncodeCached",
+      "pos": [
+        700,
+        -2590
+      ],
+      "size": [
+        250,
+        350
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "extender_args",
+          "name": "extender_args",
+          "shape": 7,
+          "type": "WANVIDEOPROMPTEXTENDER_ARGS",
+          "link": null
+        },
+        {
+          "label": "positive_prompt",
+          "name": "positive_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "positive_prompt"
+          },
+          "link": 567
+        }
+      ],
+      "outputs": [
+        {
+          "label": "text_embeds",
+          "name": "text_embeds",
+          "type": "WANVIDEOTEXTEMBEDS",
+          "links": [
+            555
+          ]
+        },
+        {
+          "label": "negative_text_embeds",
+          "name": "negative_text_embeds",
+          "type": "WANVIDEOTEXTEMBEDS"
+        },
+        {
+          "label": "positive_prompt",
+          "name": "positive_prompt",
+          "type": "STRING"
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "WanVideoTextEncodeCached",
+        "cnr_id": "ComfyUI-WanVideoWrapper",
+        "ver": "761b1d191e50d589465e31dc0d40ff7c59b1b7b0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {
+          "positive_prompt": true
+        }
+      },
+      "widgets_values": [
+        "umt5-xxl-enc-bf16.safetensors",
+        "bf16",
+        "",
+        "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+        "disabled",
+        false,
+        "gpu",
+        true,
+        true
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 331,
+      "type": "easy int",
+      "pos": [
+        -2000,
+        -2670
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "整数",
+          "name": "int",
+          "type": "INT",
+          "links": [
+            594
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "8ecc929cd41cf0f7ef6fcc45d4bbc5729c6f287f",
+        "Node name for S&R": "easy int",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        10
+      ]
+    },
+    {
+      "id": 352,
+      "type": "VHS_LoadVideo",
+      "pos": [
+        -2970,
+        -2720
+      ],
+      "size": [
+        290,
+        804
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "批次管理",
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "label": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "label": "force_rate",
+          "name": "force_rate",
+          "type": "FLOAT",
+          "widget": {
+            "name": "force_rate"
+          },
+          "link": 596
+        },
+        {
+          "label": "frame_load_cap",
+          "name": "frame_load_cap",
+          "type": "INT",
+          "widget": {
+            "name": "frame_load_cap"
+          },
+          "link": 597
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            590
+          ]
+        },
+        {
+          "label": "帧计数",
+          "name": "frame_count",
+          "type": "INT",
+          "links": [
+            579,
+            587,
+            588
+          ]
+        },
+        {
+          "label": "音频",
+          "name": "audio",
+          "type": "AUDIO",
+          "links": [
+            548
+          ]
+        },
+        {
+          "label": "视频信息",
+          "name": "video_info",
+          "type": "VHS_VIDEOINFO",
+          "links": [
+            578
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "4c7858ddd5126f7293dc3c9f6e0fc4c263cde079",
+        "Node name for S&R": "VHS_LoadVideo",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "widgets_values": {
+        "video": "WeChat_20250415172911.mp4",
+        "force_rate": 0,
+        "custom_width": 0,
+        "custom_height": 0,
+        "frame_load_cap": 0,
+        "skip_first_frames": 0,
+        "select_every_nth": 1,
+        "format": "Wan",
+        "choose video to upload": "image",
+        "videopreview": {
+          "paused": false,
+          "hidden": false,
+          "params": {
+            "custom_height": 0,
+            "filename": "WeChat_20250415172911.mp4",
+            "force_rate": 0,
+            "custom_width": 0,
+            "select_every_nth": 1,
+            "frame_load_cap": 0,
+            "format": "video/mp4",
+            "skip_first_frames": 0,
+            "type": "input"
+          }
+        }
+      }
+    },
+    {
+      "id": 353,
+      "type": "LoadImage",
+      "pos": [
+        -2560,
+        -2710
+      ],
+      "size": [
+        390,
+        750
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            561
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "MASK",
+          "type": "MASK"
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.57",
+        "Node name for S&R": "LoadImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "2-7-2402.png",
+        "image"
+      ]
+    },
+    {
+      "id": 319,
+      "type": "OnnxDetectionModelLoader",
+      "pos": [
+        -340,
+        -2610
+      ],
+      "size": [
+        322.1394348144531,
+        106
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "model",
+          "name": "model",
+          "type": "POSEMODEL",
+          "links": [
+            540
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "kijai/ComfyUI-WanAnimatePreprocess",
+        "Node name for S&R": "OnnxDetectionModelLoader",
+        "cnr_id": "ComfyUI-WanAnimatePreprocess",
+        "ver": "e63d6e71ae4c271f3f81211a7ca7f87607b7e50d",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "vitpose_h_wholebody_model.onnx",
+        "yolov10m.onnx",
+        "CUDAExecutionProvider"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 324,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        -1550,
+        -2730
+      ],
+      "size": [
+        602.6185913085938,
+        1356.3782958984375
+      ],
+      "flags": {},
+      "order": 40,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 547
+        },
+        {
+          "label": "音频",
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 548
+        },
+        {
+          "label": "批次管理",
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "label": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "label": "frame_rate",
+          "name": "frame_rate",
+          "type": "FLOAT",
+          "widget": {
+            "name": "frame_rate"
+          },
+          "link": 549
+        }
+      ],
+      "outputs": [
+        {
+          "label": "文件名",
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "8e4d79471bf1952154768e8435a9300077b534fa",
+        "Node name for S&R": "VHS_VideoCombine",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {
+          "frame_rate": true
+        }
+      },
+      "widgets_values": {
+        "frame_rate": 16,
+        "loop_count": 0,
+        "filename_prefix": "Pix",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": false,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": false,
+        "videopreview": {
+          "paused": false,
+          "hidden": false,
+          "params": {
+            "score": "0",
+            "filename": "Pix_00001-audio.mp4",
+            "workflow": "Pix_00001.png",
+            "fullpath": "/root/ComfyUI/temp/Pix_00001-audio.mp4",
+            "format": "video/h264-mp4",
+            "subfolder": "",
+            "label": "Normal",
+            "type": "temp",
+            "frame_rate": 16
+          }
+        }
+      }
+    },
+    {
+      "id": 347,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        420,
+        -2470
+      ],
+      "size": [
+        260,
+        334
+      ],
+      "flags": {},
+      "order": 34,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 576
+        },
+        {
+          "label": "音频",
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "label": "批次管理",
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "label": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "label": "frame_rate",
+          "name": "frame_rate",
+          "type": "FLOAT",
+          "widget": {
+            "name": "frame_rate"
+          },
+          "link": 577
+        }
+      ],
+      "outputs": [
+        {
+          "label": "文件名",
+          "name": "Filenames",
+          "type": "VHS_FILENAMES"
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "dabda5423a9df2d17940e619ba9bd6a6344453c7",
+        "Node name for S&R": "VHS_VideoCombine",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": {
+        "frame_rate": 16,
+        "loop_count": 0,
+        "filename_prefix": "Animate 遮罩",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": false,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": false,
+        "videopreview": {
+          "paused": false,
+          "hidden": false,
+          "params": {
+            "score": "0",
+            "filename": "Animate 遮罩_00001_p80_pruxd_1760258189.mp4",
+            "workflow": "Animate 遮罩_00001_p80.png",
+            "fullpath": "/data/ComfyUI/personal/4f26eb99d4f3d0299340a4a8e82b174d/temp/Animate 遮罩_00001_p80.mp4",
+            "format": "video/h264-mp4.json",
+            "subfolder": "",
+            "label": "Normal",
+            "type": "temp",
+            "frame_rate": 16
+          }
+        }
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 357,
+      "type": "LG_Lock",
+      "pos": [
+        1310,
+        -2170
+      ],
+      "size": [
+        270,
+        102
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 32,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "w_context_frames_341",
+          "type": "INT",
+          "widget": {
+            "name": "w_context_frames_341"
+          },
+          "link": 602
+        }
+      ],
+      "outputs": [
+        {
+          "name": "context_options_0",
+          "type": "WANVIDCONTEXT",
+          "links": [
+            603
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LG_Lock",
+        "hiddenJson": "gAAAAABpAd4-FOenIq0V-_2XixkNGNh6QowAlxNRc2srPugrK7h_8Feiec2eDOrbfQ5RxZ7OsJGNOS7ELhhSoJFu63HbimPeFZ2QuVxMAjd1WmXFEhhEV98ZJ0-f65GYqJslYKH-0vPjYpgcd4DFNzX7GyId0PxWd0PLCd-PmNt403JMErDwN1OJV1LJQacqU_LS80wbm8ZF2Iq98fXKNOkhYApN0Rkuzcj0CcHOyJgs8BptYlc2G5aU6PeHXoD2QLnBtiAM7JqMUwtZ32lDGiCuwHnQ4P9a3zvpcjwVPt_nVlSXPhorzRl7bxv_mE5fOaaFixq4zt2009pQrn0krGqyCUjy6Tg11ABSUD9NCt4E4TWcbsHoHoqfEZlRN6A8UB7fj2QhndYN9VckyUl4N1ojlB3RxWxJDViE1VD3uf1gq6Fc8c7ze_-6vHS9bczkF_ZV9_MCNNuX9h0v4ORcCkAhqVBCyHprjXkni8Qy_m3zL67q4p_zFjvgvHLsNigGl8nz_j6mSf0hxzN46GzJf3OjCWuIVbNH8deHgerejq5imi0nAfcYLCQAFR6oUmso-X-5ULcZdnjMJXGciaPoOxEC0sX6ivtui0rQ2eG6D31TJYxWkMdtsKlKtTSXODBfAI0lbsDM_8tMYCVkNa_kdHdqGM2fTRSKWnbUzSnGY9lsxtI0NFn5XTaeemPGpuRZjIa5ZbH_bM4_qC1wl3aThzpNgs4OmIpNNlf5975JGc8ekC6-hcBrE2ZcU9b2Labwj3ZWXC6da45xX1ETqIcFUgnQvjOTP_2lVZfBDZLFXd9YHif3Buay93_bjXqyzR_OPliwFHAQcqVIHBzw3pwN0CeAegTmk7qHAM9L1VrrBt7FVd9lobTBOd0fD7MOuQpjl9_1QmfQ2j8KYLAZbGzWoJzcRQWxhFmHib_OXyvU5fn5B2pc01s-NbZGmZEqsaJwWrAylf8QfiOiJ_Jmw2ySLjzeYs5jab760K90Z25MotSbLxvNfjSWvnl6o2rE14pgPJSU_myYMg3mUNG_di7_vul_vjNHOyzymulzxteihhaaQ3FrW3MR5E4_xGQlP0jGb9-84DJnL5q70L-zqY8Msqr7oGIY_dbeOkqol1ddzuq3dvH7x_rJbAAZWqK7OKjNj6mbgjdiEhgz-g7QYwkk6QQeJObWIbzSxdNmozbeDri7eaWEvImi5lvfTbdj1FbSs6TWcL2hvPol6DAWaBGMo818hw4k87w-iMChekZIFd1nIG7Dln_SDnnZ-hiHmnvplGSenSdktLJNdocD89amdb7n2uQDtfcyRGs6MhOX72kyRg3QjQIPfCfNtYqCpXSiuL6WnrdvqcuyvCKqgZjTvkV5Um7Jji8VMqweZrZ2jFFHfPBs6d3ww0_cru2Voo1IdRFL90utvp9r5PhCOMnpHQfDmTo2wzdGAka4h0DJxSvf9i8onzryrfB3gGUZxyPn-sqBh_jFnPlr4Dxx1Wx0PBv5AbvATO3EXdl69aCI8XktlTZkSKom0npkXXoIbeojrmCmGUgec-POsDa5QuxjJpWlTw-5Wi2tUZXQXXnJRm3KttUUW_qG6VUI6hS1D32C0lBBBeMbVIsgk3LBWkWd5dQr_K2Mqvad5yVeiO8eNqTR4xGwtgK2-wHqov2l5ZFquk5v5O6tDME8m9RBCAQBF80gWLMv8uhFNgscseKbohhc2hErGTwtlW7eHKNyNC5Q6VB-5gYu6OjKr6L8tzb5XOYw73Gvh9Fv8JfKGgMdXIUqMBBBLdAYVenUkaZuY3J6eRCMTb3wfwsjfGq74XKAGU9JR6Kxo1t-YSk9bBEXqo5Y1FWMvLh6vvUS84NMuQiwM2OsCOKbsykeCQBhJSBzy1pmMtkAOSeoZsQUQXnKxaNodRut99S28h3Q7ar0Te0rxHLl2cPxDDpuVxSvqL8RE2iI1RXksjYmtUR4sJsg_w4uQyTOGI-TDMC7w3TrNeDDmnA8jPUHhSmI_Tym4Ur6qD2JqL2HgQWBVcyrDax63CbWLSSxo0iKiLBCUgWCZ3pUeoBBrN2Ctp7qMPX3ox4prs2yj48CeSr5QMajqXrUJIZuDFL0WQj2U0woEuLcG0Mgw2NuGnckXVc-8rRGmaydxyWgB3sOxpdAyVcCQCoVeyw-7Y3TvoK11QyFmVQHmG_AJgyS896YQm5V9jP-cr3zhx4S5Ws7nGW82GX9zGTvl8UuJSzruntl2lPLPQf0-tFQ1l2FCLxwQWVPZRBBov8Gr1ExknDOosW92sNcR2Lftt_hzV3-VU9VrWnviZ4LN3VBGXWqBHNdNxybXNno4fu59HpEDczQHb7U7r6SA==",
+        "originalHiddenJson": "gAAAAABpAd4-AiLz8tfzmks1IBVuFZ8PgOVA-EWMo7u-0MmRPcPmmCq2P5YyT4Y38VSFR7_xGQbTBU8Gg5KrXEag0FRV1wOdpr6VzlEmGB-Rj9PfpfhylCHsmQcMFrPdIbN_BvIZ4jqPLzJceSoLAlN05zUzH_AIXjDly0CeBXN9LaDMm5XghDYxI_Diyasdu0vc4dmeGi66kmTzY5fpFEaJuhc2bePYfFCiKaJ1VIo33nVVuwfZ5qXLzY_FTG-GZar3QV9OAvq15H5NMf_uUljhP07H4VEQak9SwqymHdd5Jfp9m7TT8NGxratX6LAZdg-JbamxdH_2-oFeq7frVTQP4_mgaaJS3eIrzaC1llR6KzmA6Y5m4XXpYyJ_DM40Md3umjphBw1GumHWql9L8d1F0dYCRxmRy0Odp1sOdb3v0SsG4plcTSWXQDb5lHTulxHI7AelJYFelBErfoDvHnNTtmTsecfb-LBRZp_9QQ2Cdc_FGuUBJ6iT5xVZpL9vC_-QPjbsKMUmNX33ez_VPwGsM6r3SWpoOhcZKl6yDQ1CVKCOosgAXnE27lBOfLgrWHn0j4oEHDW9NGPLgUH1InlPaHav1JhIGYCPFguVofKk3CoJjV-5WamOr_Y8vb2gbic9DlOtg5QtqKsI2XJwkvsPhY6pRRxxvOemaagfysA7djMy15y-L6YmthKDM|||LGLOCK|||KY9vOh_uBU1MQSxLnX-qJZW2uJ136opB-BZMwODfAREdZMY1oLsQX-4vHC9cwrW0zMUYyhsbVw6qwxfeEPTZyGosBfn9iEND-bQFJnc2L4a71l0bqc-_PCc7uC_v_lcm0CBgjOZa56uNo55s5IfUneG9FAdkq0EnEXSxf4uCGqaF9TAx-Q1ItLRHef4mTGA29n-QMNG2Ag64Np9t1CT0Wxdk6tlR2xWuDa2rE09AWmfQcRir_M4w-XsdySYDWMJ3pk_a3uSRqK0VvguzOka48A10bEG7VO5F1_lgK3kfRgqkLDK49tNiYTBQhvxKYxHm6MAeLZIOkb8qMarL3EQtfEecRn3YDeYWBYPI8a5eHFJNlLsWpww9dSyolRs9ikXkwJdhIq_jiMYKgijtpB5OqumtP3lw7x-uUWYo0pG_gsZvt1kLAbUHEs9WQp3prmTGIqlgG82VFPmqx9H58m3gqQVGXwquvTnbQPhwsHXmbEel-BV-0iL5uZTrH0Ds-dqFyAxyRQ97XiM9DzEy3hJFszTUNQG-wHXp1HpzXbSwFfeJJdR7j54j9FT_PO-Z5Zk5v5C6UDZkJ5yEqKULH5hlvVIH70pyIm6SifJXcNoPWkU1ltWMQiSoTcEU4oR8PfJMy5wTMF36nNZLnc4zT3HoryOHSnWqqLrc_fBQfYvwczzPRyt7zhkh1bEw2pp_D9Vn4zteWJzQQGC-5pg3RE8muXn1qseX7_qIsl_AolmaatEnyrQKzMcoDgJp9fzp3bHpeGz02GjePEBITE2ac1FwUoAr7b79v01kMggr1Qq-ld7lWe9qO7aa-GNpbUI_wwQvfDZCS4BupbPojwv37O6yF_OmOaGog8V0sFeqnzCdMm7e6z5wSRYqI5Denu7mUI2x9uRPNXr3FVM3UpGxpBbblaMnka4xpA_hayqWlTmYr5fkDifJ6wCN0HaW3Er59reKeXdNvJ0gFmyliOaQbL9b80a0vpl8i5QuFVtBDrEEoDv_mGMDm4ctxu7g0tfMFDid4ZOcJm9jr92F6BqXlnizUl6iuz2z63DJuNf5Va7JH5FZ1HlLSuRAhTFx6fiAekgI2oXFNoW9gUnaAvnnVH_-wrrsd5YSyY-KQbOVC-bvAN9TncKvVnlYtt72LD9wYXseGRHPFlm-0BDdy-7e6kecM42RwA8N_YQaEYUlzq8mpKNR2luVyyZnlGz5x2thRhH60qpuKdiAK8WM6nDQFg_AtOqzwWap9dEDpdWe8mTFHkYXlG0q0W_L_2Q-0mIE3pgMx4oxf_p9ouNJ-OqbWRtvR5lZ_hVm9vEEgJsmWwCxs4kKlbaItrWaz_1REUKBL7s0bCeWkZx0_AbnEjBUbV4NTITyEYXLobSxfmLznD5_qMH97T6zTrlquuSGyM=",
+        "nodeConfig": "{\"inputs\":[{\"name\":\"seed\",\"type\":\"INT\",\"widget\":{\"name\":\"seed\",\"widgetConfig\":null},\"linkInfo\":null,\"isPrimitiveConnection\":false},{\"name\":\"w_context_frames_341\",\"type\":\"INT\",\"widget\":{\"name\":\"w_context_frames_341\",\"widgetConfig\":null},\"linkInfo\":{\"origin_id\":349,\"origin_slot\":0},\"isPrimitiveConnection\":false}],\"widgets\":[{\"name\":\"seed\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":0,\"max\":18446744073709552000,\"step\":10,\"step2\":1,\"precision\":0}},{\"name\":\"生成前控制\",\"type\":\"combo\",\"value\":\"randomize\",\"options\":{\"values\":[\"fixed\",\"increment\",\"decrement\",\"randomize\"],\"serialize\":false}},{\"name\":\"w_context_frames_341\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":2,\"max\":1000,\"step\":10,\"step2\":1,\"precision\":0}}]}"
+      },
+      "widgets_values": [
+        0,
+        "fixed",
+        "gAAAAABpAd4-FOenIq0V-_2XixkNGNh6QowAlxNRc2srPugrK7h_8Feiec2eDOrbfQ5RxZ7OsJGNOS7ELhhSoJFu63HbimPeFZ2QuVxMAjd1WmXFEhhEV98ZJ0-f65GYqJslYKH-0vPjYpgcd4DFNzX7GyId0PxWd0PLCd-PmNt403JMErDwN1OJV1LJQacqU_LS80wbm8ZF2Iq98fXKNOkhYApN0Rkuzcj0CcHOyJgs8BptYlc2G5aU6PeHXoD2QLnBtiAM7JqMUwtZ32lDGiCuwHnQ4P9a3zvpcjwVPt_nVlSXPhorzRl7bxv_mE5fOaaFixq4zt2009pQrn0krGqyCUjy6Tg11ABSUD9NCt4E4TWcbsHoHoqfEZlRN6A8UB7fj2QhndYN9VckyUl4N1ojlB3RxWxJDViE1VD3uf1gq6Fc8c7ze_-6vHS9bczkF_ZV9_MCNNuX9h0v4ORcCkAhqVBCyHprjXkni8Qy_m3zL67q4p_zFjvgvHLsNigGl8nz_j6mSf0hxzN46GzJf3OjCWuIVbNH8deHgerejq5imi0nAfcYLCQAFR6oUmso-X-5ULcZdnjMJXGciaPoOxEC0sX6ivtui0rQ2eG6D31TJYxWkMdtsKlKtTSXODBfAI0lbsDM_8tMYCVkNa_kdHdqGM2fTRSKWnbUzSnGY9lsxtI0NFn5XTaeemPGpuRZjIa5ZbH_bM4_qC1wl3aThzpNgs4OmIpNNlf5975JGc8ekC6-hcBrE2ZcU9b2Labwj3ZWXC6da45xX1ETqIcFUgnQvjOTP_2lVZfBDZLFXd9YHif3Buay93_bjXqyzR_OPliwFHAQcqVIHBzw3pwN0CeAegTmk7qHAM9L1VrrBt7FVd9lobTBOd0fD7MOuQpjl9_1QmfQ2j8KYLAZbGzWoJzcRQWxhFmHib_OXyvU5fn5B2pc01s-NbZGmZEqsaJwWrAylf8QfiOiJ_Jmw2ySLjzeYs5jab760K90Z25MotSbLxvNfjSWvnl6o2rE14pgPJSU_myYMg3mUNG_di7_vul_vjNHOyzymulzxteihhaaQ3FrW3MR5E4_xGQlP0jGb9-84DJnL5q70L-zqY8Msqr7oGIY_dbeOkqol1ddzuq3dvH7x_rJbAAZWqK7OKjNj6mbgjdiEhgz-g7QYwkk6QQeJObWIbzSxdNmozbeDri7eaWEvImi5lvfTbdj1FbSs6TWcL2hvPol6DAWaBGMo818hw4k87w-iMChekZIFd1nIG7Dln_SDnnZ-hiHmnvplGSenSdktLJNdocD89amdb7n2uQDtfcyRGs6MhOX72kyRg3QjQIPfCfNtYqCpXSiuL6WnrdvqcuyvCKqgZjTvkV5Um7Jji8VMqweZrZ2jFFHfPBs6d3ww0_cru2Voo1IdRFL90utvp9r5PhCOMnpHQfDmTo2wzdGAka4h0DJxSvf9i8onzryrfB3gGUZxyPn-sqBh_jFnPlr4Dxx1Wx0PBv5AbvATO3EXdl69aCI8XktlTZkSKom0npkXXoIbeojrmCmGUgec-POsDa5QuxjJpWlTw-5Wi2tUZXQXXnJRm3KttUUW_qG6VUI6hS1D32C0lBBBeMbVIsgk3LBWkWd5dQr_K2Mqvad5yVeiO8eNqTR4xGwtgK2-wHqov2l5ZFquk5v5O6tDME8m9RBCAQBF80gWLMv8uhFNgscseKbohhc2hErGTwtlW7eHKNyNC5Q6VB-5gYu6OjKr6L8tzb5XOYw73Gvh9Fv8JfKGgMdXIUqMBBBLdAYVenUkaZuY3J6eRCMTb3wfwsjfGq74XKAGU9JR6Kxo1t-YSk9bBEXqo5Y1FWMvLh6vvUS84NMuQiwM2OsCOKbsykeCQBhJSBzy1pmMtkAOSeoZsQUQXnKxaNodRut99S28h3Q7ar0Te0rxHLl2cPxDDpuVxSvqL8RE2iI1RXksjYmtUR4sJsg_w4uQyTOGI-TDMC7w3TrNeDDmnA8jPUHhSmI_Tym4Ur6qD2JqL2HgQWBVcyrDax63CbWLSSxo0iKiLBCUgWCZ3pUeoBBrN2Ctp7qMPX3ox4prs2yj48CeSr5QMajqXrUJIZuDFL0WQj2U0woEuLcG0Mgw2NuGnckXVc-8rRGmaydxyWgB3sOxpdAyVcCQCoVeyw-7Y3TvoK11QyFmVQHmG_AJgyS896YQm5V9jP-cr3zhx4S5Ws7nGW82GX9zGTvl8UuJSzruntl2lPLPQf0-tFQ1l2FCLxwQWVPZRBBov8Gr1ExknDOosW92sNcR2Lftt_hzV3-VU9VrWnviZ4LN3VBGXWqBHNdNxybXNno4fu59HpEDczQHb7U7r6SA==",
+        "{\"inputs\":[{\"name\":\"seed\",\"type\":\"INT\",\"widget\":{\"name\":\"seed\",\"widgetConfig\":null},\"linkInfo\":null,\"isPrimitiveConnection\":false},{\"name\":\"w_context_frames_341\",\"type\":\"INT\",\"widget\":{\"name\":\"w_context_frames_341\",\"widgetConfig\":null},\"linkInfo\":{\"origin_id\":349,\"origin_slot\":0},\"isPrimitiveConnection\":false}],\"widgets\":[{\"name\":\"seed\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":0,\"max\":18446744073709552000,\"step\":10,\"step2\":1,\"precision\":0}},{\"name\":\"生成前控制\",\"type\":\"combo\",\"value\":\"randomize\",\"options\":{\"values\":[\"fixed\",\"increment\",\"decrement\",\"randomize\"],\"serialize\":false}},{\"name\":\"w_context_frames_341\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":2,\"max\":1000,\"step\":10,\"step2\":1,\"precision\":0}}]}",
+        0
+      ],
+      "_widgets": [
+        {
+          "name": "seed",
+          "type": "number",
+          "value": 0,
+          "options": {
+            "min": 0,
+            "max": 18446744073709552000,
+            "step": 10,
+            "step2": 1,
+            "precision": 0
+          },
+          "label": "seed"
+        },
+        {
+          "name": "生成前控制",
+          "type": "combo",
+          "value": "fixed",
+          "options": {
+            "values": [
+              "fixed",
+              "increment",
+              "decrement",
+              "randomize"
+            ],
+            "serialize": false
+          },
+          "label": "生成前控制"
+        },
+        {
+          "name": "hiddenJson",
+          "type": "hidden",
+          "value": "gAAAAABpAd4-FOenIq0V-_2XixkNGNh6QowAlxNRc2srPugrK7h_8Feiec2eDOrbfQ5RxZ7OsJGNOS7ELhhSoJFu63HbimPeFZ2QuVxMAjd1WmXFEhhEV98ZJ0-f65GYqJslYKH-0vPjYpgcd4DFNzX7GyId0PxWd0PLCd-PmNt403JMErDwN1OJV1LJQacqU_LS80wbm8ZF2Iq98fXKNOkhYApN0Rkuzcj0CcHOyJgs8BptYlc2G5aU6PeHXoD2QLnBtiAM7JqMUwtZ32lDGiCuwHnQ4P9a3zvpcjwVPt_nVlSXPhorzRl7bxv_mE5fOaaFixq4zt2009pQrn0krGqyCUjy6Tg11ABSUD9NCt4E4TWcbsHoHoqfEZlRN6A8UB7fj2QhndYN9VckyUl4N1ojlB3RxWxJDViE1VD3uf1gq6Fc8c7ze_-6vHS9bczkF_ZV9_MCNNuX9h0v4ORcCkAhqVBCyHprjXkni8Qy_m3zL67q4p_zFjvgvHLsNigGl8nz_j6mSf0hxzN46GzJf3OjCWuIVbNH8deHgerejq5imi0nAfcYLCQAFR6oUmso-X-5ULcZdnjMJXGciaPoOxEC0sX6ivtui0rQ2eG6D31TJYxWkMdtsKlKtTSXODBfAI0lbsDM_8tMYCVkNa_kdHdqGM2fTRSKWnbUzSnGY9lsxtI0NFn5XTaeemPGpuRZjIa5ZbH_bM4_qC1wl3aThzpNgs4OmIpNNlf5975JGc8ekC6-hcBrE2ZcU9b2Labwj3ZWXC6da45xX1ETqIcFUgnQvjOTP_2lVZfBDZLFXd9YHif3Buay93_bjXqyzR_OPliwFHAQcqVIHBzw3pwN0CeAegTmk7qHAM9L1VrrBt7FVd9lobTBOd0fD7MOuQpjl9_1QmfQ2j8KYLAZbGzWoJzcRQWxhFmHib_OXyvU5fn5B2pc01s-NbZGmZEqsaJwWrAylf8QfiOiJ_Jmw2ySLjzeYs5jab760K90Z25MotSbLxvNfjSWvnl6o2rE14pgPJSU_myYMg3mUNG_di7_vul_vjNHOyzymulzxteihhaaQ3FrW3MR5E4_xGQlP0jGb9-84DJnL5q70L-zqY8Msqr7oGIY_dbeOkqol1ddzuq3dvH7x_rJbAAZWqK7OKjNj6mbgjdiEhgz-g7QYwkk6QQeJObWIbzSxdNmozbeDri7eaWEvImi5lvfTbdj1FbSs6TWcL2hvPol6DAWaBGMo818hw4k87w-iMChekZIFd1nIG7Dln_SDnnZ-hiHmnvplGSenSdktLJNdocD89amdb7n2uQDtfcyRGs6MhOX72kyRg3QjQIPfCfNtYqCpXSiuL6WnrdvqcuyvCKqgZjTvkV5Um7Jji8VMqweZrZ2jFFHfPBs6d3ww0_cru2Voo1IdRFL90utvp9r5PhCOMnpHQfDmTo2wzdGAka4h0DJxSvf9i8onzryrfB3gGUZxyPn-sqBh_jFnPlr4Dxx1Wx0PBv5AbvATO3EXdl69aCI8XktlTZkSKom0npkXXoIbeojrmCmGUgec-POsDa5QuxjJpWlTw-5Wi2tUZXQXXnJRm3KttUUW_qG6VUI6hS1D32C0lBBBeMbVIsgk3LBWkWd5dQr_K2Mqvad5yVeiO8eNqTR4xGwtgK2-wHqov2l5ZFquk5v5O6tDME8m9RBCAQBF80gWLMv8uhFNgscseKbohhc2hErGTwtlW7eHKNyNC5Q6VB-5gYu6OjKr6L8tzb5XOYw73Gvh9Fv8JfKGgMdXIUqMBBBLdAYVenUkaZuY3J6eRCMTb3wfwsjfGq74XKAGU9JR6Kxo1t-YSk9bBEXqo5Y1FWMvLh6vvUS84NMuQiwM2OsCOKbsykeCQBhJSBzy1pmMtkAOSeoZsQUQXnKxaNodRut99S28h3Q7ar0Te0rxHLl2cPxDDpuVxSvqL8RE2iI1RXksjYmtUR4sJsg_w4uQyTOGI-TDMC7w3TrNeDDmnA8jPUHhSmI_Tym4Ur6qD2JqL2HgQWBVcyrDax63CbWLSSxo0iKiLBCUgWCZ3pUeoBBrN2Ctp7qMPX3ox4prs2yj48CeSr5QMajqXrUJIZuDFL0WQj2U0woEuLcG0Mgw2NuGnckXVc-8rRGmaydxyWgB3sOxpdAyVcCQCoVeyw-7Y3TvoK11QyFmVQHmG_AJgyS896YQm5V9jP-cr3zhx4S5Ws7nGW82GX9zGTvl8UuJSzruntl2lPLPQf0-tFQ1l2FCLxwQWVPZRBBov8Gr1ExknDOosW92sNcR2Lftt_hzV3-VU9VrWnviZ4LN3VBGXWqBHNdNxybXNno4fu59HpEDczQHb7U7r6SA==",
+          "options": {
+            "hideOnZoom": true
+          }
+        },
+        {
+          "name": "nodeConfig",
+          "type": "hidden",
+          "value": "{\"inputs\":[{\"name\":\"seed\",\"type\":\"INT\",\"widget\":{\"name\":\"seed\",\"widgetConfig\":null},\"linkInfo\":null,\"isPrimitiveConnection\":false},{\"name\":\"w_context_frames_341\",\"type\":\"INT\",\"widget\":{\"name\":\"w_context_frames_341\",\"widgetConfig\":null},\"linkInfo\":{\"origin_id\":349,\"origin_slot\":0},\"isPrimitiveConnection\":false}],\"widgets\":[{\"name\":\"seed\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":0,\"max\":18446744073709552000,\"step\":10,\"step2\":1,\"precision\":0}},{\"name\":\"生成前控制\",\"type\":\"combo\",\"value\":\"randomize\",\"options\":{\"values\":[\"fixed\",\"increment\",\"decrement\",\"randomize\"],\"serialize\":false}},{\"name\":\"w_context_frames_341\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":2,\"max\":1000,\"step\":10,\"step2\":1,\"precision\":0}}]}",
+          "options": {
+            "hideOnZoom": true
+          }
+        },
+        {
+          "name": "w_context_frames_341",
+          "type": "number",
+          "value": 0,
+          "options": {
+            "min": 2,
+            "max": 1000,
+            "step": 10,
+            "step2": 1,
+            "precision": 0
+          }
+        }
+      ],
+      "_inputWidgets": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          }
+        },
+        {
+          "name": "w_context_frames_341",
+          "type": "INT",
+          "widget": {
+            "name": "w_context_frames_341"
+          }
+        }
+      ],
+      "_nodeConfig": "{\"inputs\":[{\"name\":\"seed\",\"type\":\"INT\",\"widget\":{\"name\":\"seed\",\"widgetConfig\":null},\"linkInfo\":null,\"isPrimitiveConnection\":false},{\"name\":\"w_context_frames_341\",\"type\":\"INT\",\"widget\":{\"name\":\"w_context_frames_341\",\"widgetConfig\":null},\"linkInfo\":{\"origin_id\":349,\"origin_slot\":0},\"isPrimitiveConnection\":false}],\"widgets\":[{\"name\":\"seed\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":0,\"max\":18446744073709552000,\"step\":10,\"step2\":1,\"precision\":0}},{\"name\":\"生成前控制\",\"type\":\"combo\",\"value\":\"randomize\",\"options\":{\"values\":[\"fixed\",\"increment\",\"decrement\",\"randomize\"],\"serialize\":false}},{\"name\":\"w_context_frames_341\",\"type\":\"number\",\"value\":0,\"options\":{\"min\":2,\"max\":1000,\"step\":10,\"step2\":1,\"precision\":0}}]}",
+      "portCollapseState": {
+        "isInputsCollapsed": false,
+        "isOutputsCollapsed": true,
+        "originalInputNames": [],
+        "originalOutputNames": [
+          "context_options_0"
+        ],
+        "collapsedInputIndices": [],
+        "collapsedOutputIndices": [
+          0
+        ],
+        "originalSize": [
+          270,
+          114
+        ]
+      }
+    },
+    {
+      "id": 276,
+      "type": "Label (rgthree)",
+      "pos": [
+        -2990,
+        -3640
+      ],
+      "size": [
+        2438.3203125,
+        120
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 21,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "119.会员优化版Animate V2：长视频动作迁移 ",
+      "properties": {
+        "fontSize": 120,
+        "fontFamily": "Arial",
+        "fontColor": "#ffffff",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    }
+  ],
+  "links": [
+    [
+      536,
+      335,
+      0,
+      317,
+      0,
+      "WANVAE"
+    ],
+    [
+      537,
+      328,
+      0,
+      317,
+      1,
+      "LATENT"
+    ],
+    [
+      539,
+      326,
+      0,
+      318,
+      1,
+      "BLOCKSWAPARGS"
+    ],
+    [
+      540,
+      319,
+      0,
+      320,
+      0,
+      "POSEMODEL"
+    ],
+    [
+      541,
+      351,
+      0,
+      320,
+      1,
+      "IMAGE"
+    ],
+    [
+      542,
+      351,
+      3,
+      320,
+      3,
+      "INT"
+    ],
+    [
+      543,
+      351,
+      4,
+      320,
+      4,
+      "INT"
+    ],
+    [
+      546,
+      317,
+      0,
+      323,
+      0,
+      "IMAGE"
+    ],
+    [
+      547,
+      323,
+      0,
+      324,
+      0,
+      "IMAGE"
+    ],
+    [
+      548,
+      352,
+      2,
+      324,
+      1,
+      "AUDIO"
+    ],
+    [
+      549,
+      348,
+      0,
+      324,
+      4,
+      "FLOAT"
+    ],
+    [
+      550,
+      320,
+      0,
+      325,
+      0,
+      "POSEDATA"
+    ],
+    [
+      551,
+      351,
+      3,
+      325,
+      1,
+      "INT"
+    ],
+    [
+      552,
+      351,
+      4,
+      325,
+      2,
+      "INT"
+    ],
+    [
+      553,
+      318,
+      0,
+      327,
+      0,
+      "WANVIDEOMODEL"
+    ],
+    [
+      554,
+      350,
+      0,
+      327,
+      1,
+      "WANVIDIMAGE_EMBEDS"
+    ],
+    [
+      555,
+      337,
+      0,
+      327,
+      2,
+      "WANVIDEOTEXTEMBEDS"
+    ],
+    [
+      557,
+      327,
+      0,
+      328,
+      0,
+      "*"
+    ],
+    [
+      561,
+      353,
+      0,
+      330,
+      0,
+      "IMAGE"
+    ],
+    [
+      567,
+      346,
+      0,
+      337,
+      1,
+      "STRING"
+    ],
+    [
+      570,
+      336,
+      0,
+      342,
+      0,
+      "CLIP_VISION"
+    ],
+    [
+      571,
+      351,
+      0,
+      342,
+      1,
+      "IMAGE"
+    ],
+    [
+      576,
+      325,
+      0,
+      347,
+      0,
+      "IMAGE"
+    ],
+    [
+      577,
+      348,
+      0,
+      347,
+      4,
+      "FLOAT"
+    ],
+    [
+      578,
+      352,
+      3,
+      348,
+      0,
+      "VHS_VIDEOINFO"
+    ],
+    [
+      579,
+      352,
+      1,
+      349,
+      0,
+      "INT"
+    ],
+    [
+      580,
+      335,
+      0,
+      350,
+      0,
+      "WANVAE"
+    ],
+    [
+      581,
+      342,
+      0,
+      350,
+      1,
+      "WANVIDIMAGE_CLIPEMBEDS"
+    ],
+    [
+      582,
+      330,
+      0,
+      350,
+      2,
+      "IMAGE"
+    ],
+    [
+      583,
+      325,
+      0,
+      350,
+      3,
+      "IMAGE"
+    ],
+    [
+      584,
+      320,
+      1,
+      350,
+      4,
+      "IMAGE"
+    ],
+    [
+      585,
+      351,
+      3,
+      350,
+      7,
+      "INT"
+    ],
+    [
+      586,
+      351,
+      4,
+      350,
+      8,
+      "INT"
+    ],
+    [
+      587,
+      352,
+      1,
+      350,
+      9,
+      "INT"
+    ],
+    [
+      588,
+      352,
+      1,
+      350,
+      10,
+      "INT"
+    ],
+    [
+      589,
+      330,
+      0,
+      351,
+      0,
+      "*"
+    ],
+    [
+      590,
+      352,
+      0,
+      351,
+      1,
+      "IMAGE"
+    ],
+    [
+      593,
+      343,
+      0,
+      330,
+      2,
+      "INT"
+    ],
+    [
+      594,
+      331,
+      0,
+      355,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      595,
+      354,
+      0,
+      355,
+      1,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      596,
+      354,
+      0,
+      352,
+      2,
+      "FLOAT"
+    ],
+    [
+      597,
+      355,
+      0,
+      352,
+      3,
+      "INT"
+    ],
+    [
+      601,
+      356,
+      0,
+      318,
+      0,
+      "WANVIDEOMODEL"
+    ],
+    [
+      602,
+      349,
+      0,
+      357,
+      0,
+      "INT"
+    ],
+    [
+      603,
+      357,
+      0,
+      327,
+      5,
+      "WANVIDCONTEXT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 5,
+      "title": "遮罩",
+      "bounding": [
+        -720,
+        -2700,
+        1110,
+        770
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 12,
+      "title": "Group",
+      "bounding": [
+        410,
+        -2690,
+        2100,
+        760
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 16,
+      "title": "Group",
+      "bounding": [
+        -3010,
+        -2810,
+        860,
+        933.4691162109375
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 17,
+      "title": "Group",
+      "bounding": [
+        -2020,
+        -2810,
+        330,
+        920
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "VHS_KeepIntermediate": true,
+    "links_added_by_ue": [],
+    "workspace_info": {
+      "saveLock": false,
+      "id": "Nk7EcURH2WMwRQKEonnf6"
+    },
+    "VHS_MetadataImage": true,
+    "ue_links": [],
+    "0246.VERSION": [
+      0,
+      0,
+      4
+    ],
+    "VHS_latentpreviewrate": 0,
+    "frontendVersion": "1.27.10",
+    "VHS_latentpreview": false,
+    "node_versions": {
+      "ComfyUI-WanVideoWrapper": "5a2383621a05825d0d0437781afcb8552d9590fd",
+      "ComfyUI-VideoHelperSuite": "0a75c7958fe320efcb052f1d9f8451fd20c730a8",
+      "ComfyUI-KJNodes": "a5bd3c86c8ed6b83c55c2d0e7a59515b15a0137f"
+    },
+    "ds": {
+      "scale": 0.214358881000004,
+      "offset": [
+        4647.076131208874,
+        4028.0959814906714
+      ]
+    }
+  },
+  "version": 0.4
+}

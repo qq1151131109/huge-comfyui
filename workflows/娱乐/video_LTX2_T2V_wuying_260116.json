@@ -1,0 +1,4068 @@
+{
+  "id": "7f5e0c56-93b4-4937-b7f2-efd0f1853e33",
+  "revision": 0,
+  "last_node_id": 600,
+  "last_link_id": 1109,
+  "nodes": [
+    {
+      "id": 269,
+      "type": "MarkdownNote",
+      "pos": [
+        1003.4849660887421,
+        7396.095085827552
+      ],
+      "size": [
+        561.9808457330628,
+        315.7834034537576
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "说明",
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "# 欢迎使用MMX系列ComfyUI云镜像\n---\n如果本地算力不足，可以点击下面链接一键创建云实例\n## [>>MMX-ComfyUI<<](https://spacehpc.com/image/share/HtGVPODvXOuDVVFZ?inviteCode=46153274)\n\n---\nMMX镜像系列云镜像，工作流实时更新，一键查看\n## [>>最新工作流<<](https://ai.feishu.cn/wiki/Ec0ewH0XIirHYlk9tkmcLdO6nlf?from=from_copylink)"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 104,
+      "type": "SaveVideo",
+      "pos": [
+        2205.7899198901428,
+        7392.401323797517
+      ],
+      "size": [
+        568.9402378715483,
+        433.05138922399055
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 1074
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.5.1",
+        "Node name for S&R": "SaveVideo",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "video/LTX-2",
+        "auto",
+        "auto"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 590,
+      "type": "f7cc0624-5596-4086-9cb1-db92cc7dc3c9",
+      "pos": [
+        1747.2852093821464,
+        7397.354523327364
+      ],
+      "size": [
+        403.5973764269934,
+        405.69043817696274
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "任何输出",
+          "type": "*",
+          "links": [
+            1074
+          ]
+        }
+      ],
+      "properties": {
+        "proxyWidgets": [
+          [
+            "587",
+            "217: prompt"
+          ],
+          [
+            "587",
+            "217: width"
+          ],
+          [
+            "587",
+            "217: height"
+          ],
+          [
+            "587",
+            "209: value"
+          ]
+        ],
+        "cnr_id": "comfy-core",
+        "ver": "0.9.2",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": []
+    }
+  ],
+  "links": [
+    [
+      1074,
+      590,
+      0,
+      104,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "LTX2-文生视频",
+      "bounding": [
+        1720.751041301097,
+        7268.394223237045,
+        1092.2109727970685,
+        572.908820042685
+      ],
+      "color": "#b58b2a",
+      "font_size": 50,
+      "flags": {}
+    }
+  ],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "c61c4fb6-fb8e-4f75-94d9-7d2057192a3e",
+        "version": 1,
+        "state": {
+          "lastGroupId": 13,
+          "lastNodeId": 217,
+          "lastLinkId": 416,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "New Subgraph",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            642.401153153153,
+            7334.699561303434,
+            120,
+            40
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            1279.1174735497736,
+            7294.699561303434,
+            120,
+            120
+          ]
+        },
+        "inputs": [],
+        "outputs": [
+          {
+            "id": "c00ddd8d-bda5-45bb-a941-da239c5320c8",
+            "name": "INT",
+            "type": "INT",
+            "linkIds": [
+              372,
+              376
+            ],
+            "localized_name": "整数",
+            "pos": [
+              20,
+              20
+            ]
+          },
+          {
+            "id": "28277ffc-6e48-41eb-acf4-77b37b9a4bbc",
+            "name": "prompt",
+            "type": "STRING",
+            "linkIds": [
+              414
+            ],
+            "localized_name": "prompt",
+            "pos": [
+              20,
+              40
+            ]
+          },
+          {
+            "id": "16bfda29-7f63-4f1d-b3ad-c27ca4b61a25",
+            "name": "width",
+            "type": "INT",
+            "linkIds": [
+              415
+            ],
+            "localized_name": "width",
+            "pos": [
+              20,
+              60
+            ]
+          },
+          {
+            "id": "d55e5b90-6813-462b-beab-194246f8050a",
+            "name": "height",
+            "type": "INT",
+            "linkIds": [
+              416
+            ],
+            "localized_name": "height",
+            "pos": [
+              20,
+              80
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 209,
+            "type": "PrimitiveInt",
+            "pos": [
+              843.1372170886774,
+              7594.042057536706
+            ],
+            "size": [
+              210,
+              82
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "整数",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  372,
+                  376
+                ]
+              }
+            ],
+            "title": "Frame Count",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "PrimitiveInt",
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65,
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              121,
+              "fixed"
+            ]
+          },
+          {
+            "id": 217,
+            "type": "MMXSimplePromptResolution",
+            "pos": [
+              822.401153153153,
+              7063.357065070162
+            ],
+            "size": [
+              396.71632039662063,
+              474.6775683304577
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "prompt",
+                "name": "prompt",
+                "type": "STRING",
+                "links": [
+                  414
+                ]
+              },
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "links": [
+                  415
+                ]
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "links": [
+                  416
+                ]
+              },
+              {
+                "localized_name": "latent",
+                "name": "latent",
+                "type": "LATENT",
+                "links": null
+              }
+            ],
+            "properties": {
+              "aux_id": "MuAIGC/ComfyUI-Aiya-MMX",
+              "ver": "985e6d5844f4a173fb0f137336ad923923afd2a6",
+              "Node name for S&R": "MMXSimplePromptResolution",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "A man in a black tuxedo stands motionless in a small, red-tiled bathroom, facing a mirror. The camera sits just behind his right shoulder, framing both his back and his solemn reflection. Suddenly, he opens his mouth and begins to sing opera in Italian: \"La donna è mobile, qual piuma al vento.\" Rich, resonant notes echo through the space. As his voice climbs in pitch, his brows lift, and his expression becomes more passionate, almost vulnerable. The overhead lighting casts a sharp glow on his face and tuxedo, reflecting in the glossy red tiles around him. The camera is static",
+              "Custom",
+              1280,
+              720,
+              1
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 372,
+            "origin_id": 209,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 376,
+            "origin_id": 209,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 414,
+            "origin_id": 217,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 415,
+            "origin_id": 217,
+            "origin_slot": 1,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 416,
+            "origin_id": 217,
+            "origin_slot": 2,
+            "target_id": -20,
+            "target_slot": 3,
+            "type": "INT"
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG",
+          "ue_links": [],
+          "links_added_by_ue": []
+        }
+      },
+      {
+        "id": "31361bf9-4786-4385-8321-f78245e78e0c",
+        "version": 1,
+        "state": {
+          "lastGroupId": 13,
+          "lastNodeId": 583,
+          "lastLinkId": 1054,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "New Subgraph",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -997.4229808825417,
+            5785.768640904022,
+            128.974609375,
+            120
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            2311.8854263372587,
+            5815.768640904022,
+            120,
+            60
+          ]
+        },
+        "inputs": [
+          {
+            "id": "80696c69-2347-41ed-a6cd-4284f2791115",
+            "name": "frames_number",
+            "type": "INT",
+            "linkIds": [
+              1031,
+              1032
+            ],
+            "localized_name": "frames_number",
+            "pos": [
+              55,
+              20
+            ]
+          },
+          {
+            "id": "2881d0f1-181c-415e-b1eb-1631438f58d2",
+            "name": "width",
+            "type": "INT",
+            "linkIds": [
+              1033
+            ],
+            "localized_name": "宽度",
+            "pos": [
+              55,
+              40
+            ]
+          },
+          {
+            "id": "123ae3d3-384f-403c-9ca9-8ffa5d8679b6",
+            "name": "height",
+            "type": "INT",
+            "linkIds": [
+              1034
+            ],
+            "localized_name": "高度",
+            "pos": [
+              55,
+              60
+            ]
+          },
+          {
+            "id": "0ba426bc-8e76-4280-b783-d9b98e45d1fb",
+            "name": "text",
+            "type": "STRING",
+            "linkIds": [
+              1035
+            ],
+            "localized_name": "文本",
+            "pos": [
+              55,
+              80
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "651978d6-7ae3-4107-99f5-2da71ac8d79b",
+            "name": "VIDEO",
+            "type": "VIDEO",
+            "linkIds": [
+              1036
+            ],
+            "localized_name": "视频",
+            "pos": [
+              20,
+              20
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 549,
+            "type": "LTXVConditioning",
+            "pos": [
+              51.884768618596624,
+              5732.10190238123
+            ],
+            "size": [
+              210,
+              93.99739583333334
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 13,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "正面条件",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 988
+              },
+              {
+                "localized_name": "负面条件",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 989
+              },
+              {
+                "localized_name": "帧率",
+                "name": "frame_rate",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "frame_rate"
+                },
+                "link": 990
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "正面条件",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "slot_index": 0,
+                "links": [
+                  997,
+                  1000
+                ]
+              },
+              {
+                "localized_name": "负面条件",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "slot_index": 1,
+                "links": [
+                  998,
+                  1001
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.28",
+              "Node name for S&R": "LTXVConditioning",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              25
+            ]
+          },
+          {
+            "id": 551,
+            "type": "LTXAVTextEncoderLoader",
+            "pos": [
+              -769.0540657544943,
+              5699.927962152474
+            ],
+            "size": [
+              389.3359375,
+              106
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  1029
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.7.0",
+              "Node name for S&R": "LTXAVTextEncoderLoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "models": [
+                {
+                  "name": "gemma_3_12B_it_fp4_mixed.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/ltx-2/resolve/main/split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors",
+                  "directory": "text_encoders"
+                },
+                {
+                  "name": "ltx-2-19b-distilled.safetensors",
+                  "url": "https://huggingface.co/Lightricks/LTX-2/resolve/main/ltx-2-19b-distilled.safetensors",
+                  "directory": "checkpoints"
+                }
+              ],
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "gemma_3_12B_it_fp4_mixed.safetensors",
+              "ltx-2-19b-distilled.safetensors",
+              "default"
+            ]
+          },
+          {
+            "id": 552,
+            "type": "LTXVEmptyLatentAudio",
+            "pos": [
+              -258.11457366274277,
+              6342.101880526871
+            ],
+            "size": [
+              210,
+              120
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 14,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "audio_vae",
+                "name": "audio_vae",
+                "type": "VAE",
+                "link": 991
+              },
+              {
+                "localized_name": "frames_number",
+                "name": "frames_number",
+                "type": "INT",
+                "widget": {
+                  "name": "frames_number"
+                },
+                "link": 1031
+              },
+              {
+                "localized_name": "frame_rate",
+                "name": "frame_rate",
+                "type": "INT",
+                "widget": {
+                  "name": "frame_rate"
+                },
+                "link": 992
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "Latent",
+                "name": "Latent",
+                "type": "LATENT",
+                "links": [
+                  1017
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.64",
+              "Node name for S&R": "LTXVEmptyLatentAudio",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              121,
+              25,
+              1
+            ]
+          },
+          {
+            "id": 553,
+            "type": "EmptyLTXVLatentVideo",
+            "pos": [
+              -258.1151289001837,
+              6142.10203663843
+            ],
+            "size": [
+              210,
+              170
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 15,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 993
+              },
+              {
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 994
+              },
+              {
+                "localized_name": "长度",
+                "name": "length",
+                "type": "INT",
+                "widget": {
+                  "name": "length"
+                },
+                "link": 1032
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "Latent",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  1016
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.43",
+              "Node name for S&R": "EmptyLTXVLatentVideo",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              960,
+              544,
+              121,
+              1
+            ]
+          },
+          {
+            "id": 554,
+            "type": "ImageScaleBy",
+            "pos": [
+              -488.1143702122219,
+              6042.101880526871
+            ],
+            "size": [
+              210,
+              95.546875
+            ],
+            "flags": {},
+            "order": 16,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 995
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "图像",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  1018
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "ImageScaleBy",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "nearest-exact",
+              0.5
+            ]
+          },
+          {
+            "id": 556,
+            "type": "CFGGuider",
+            "pos": [
+              361.88485622154093,
+              5512.101913792365
+            ],
+            "size": [
+              270,
+              113.99739583333334
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 17,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 996
+              },
+              {
+                "localized_name": "正面条件",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 997
+              },
+              {
+                "localized_name": "负面条件",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 998
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "引导器",
+                "name": "GUIDER",
+                "type": "GUIDER",
+                "links": [
+                  1020
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.71",
+              "Node name for S&R": "CFGGuider",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              1
+            ]
+          },
+          {
+            "id": 557,
+            "type": "KSamplerSelect",
+            "pos": [
+              361.88485622154093,
+              5702.1020594607
+            ],
+            "size": [
+              270,
+              73.99739583333334
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "采样器",
+                "name": "SAMPLER",
+                "type": "SAMPLER",
+                "links": [
+                  1021
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.71",
+              "Node name for S&R": "KSamplerSelect",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "euler_ancestral"
+            ]
+          },
+          {
+            "id": 558,
+            "type": "ManualSigmas",
+            "pos": [
+              361.88562978777844,
+              5852.101982252131
+            ],
+            "size": [
+              270,
+              70
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "Sigmas",
+                "name": "SIGMAS",
+                "type": "SIGMAS",
+                "links": [
+                  1022
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "ManualSigmas",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "1., 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+            ]
+          },
+          {
+            "id": 559,
+            "type": "ManualSigmas",
+            "pos": [
+              1001.8850194362155,
+              5852.101982252131
+            ],
+            "size": [
+              270,
+              70
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "Sigmas",
+                "name": "SIGMAS",
+                "type": "SIGMAS",
+                "links": [
+                  1027
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "ManualSigmas",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "0.909375, 0.725, 0.421875, 0.0"
+            ]
+          },
+          {
+            "id": 560,
+            "type": "KSamplerSelect",
+            "pos": [
+              1001.8847366236193,
+              5702.1020594607
+            ],
+            "size": [
+              270,
+              73.99739583333334
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "采样器",
+                "name": "SAMPLER",
+                "type": "SAMPLER",
+                "links": [
+                  1026
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.71",
+              "Node name for S&R": "KSamplerSelect",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "euler_ancestral"
+            ]
+          },
+          {
+            "id": 561,
+            "type": "CFGGuider",
+            "pos": [
+              1001.8850194362155,
+              5532.102287427912
+            ],
+            "size": [
+              270,
+              106.66666666666667
+            ],
+            "flags": {},
+            "order": 18,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 999
+              },
+              {
+                "localized_name": "正面条件",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 1000
+              },
+              {
+                "localized_name": "负面条件",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 1001
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "引导器",
+                "name": "GUIDER",
+                "type": "GUIDER",
+                "links": [
+                  1025
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.71",
+              "Node name for S&R": "CFGGuider",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              1
+            ]
+          },
+          {
+            "id": 562,
+            "type": "RandomNoise",
+            "pos": [
+              1001.8847366236193,
+              5382.102214301742
+            ],
+            "size": [
+              270,
+              82
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 5,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "噪波",
+                "name": "NOISE",
+                "type": "NOISE",
+                "links": [
+                  1024
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.71",
+              "Node name for S&R": "RandomNoise",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              420,
+              "fixed"
+            ]
+          },
+          {
+            "id": 563,
+            "type": "LTXVConcatAVLatent",
+            "pos": [
+              1001.8847366236193,
+              5982.10211405895
+            ],
+            "size": [
+              270,
+              60
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 19,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "video_latent",
+                "name": "video_latent",
+                "type": "LATENT",
+                "link": 1002
+              },
+              {
+                "localized_name": "audio_latent",
+                "name": "audio_latent",
+                "type": "LATENT",
+                "link": 1003
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "latent",
+                "name": "latent",
+                "type": "LATENT",
+                "links": [
+                  1028
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "LTXVConcatAVLatent",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 564,
+            "type": "CreateVideo",
+            "pos": [
+              2041.8854263372584,
+              5592.101880526871
+            ],
+            "size": [
+              210,
+              86.66666666666667
+            ],
+            "flags": {},
+            "order": 20,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "图像",
+                "name": "images",
+                "type": "IMAGE",
+                "link": 1004
+              },
+              {
+                "localized_name": "音频",
+                "name": "audio",
+                "shape": 7,
+                "type": "AUDIO",
+                "link": 1005
+              },
+              {
+                "localized_name": "帧率",
+                "name": "fps",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "fps"
+                },
+                "link": 1006
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "视频",
+                "name": "VIDEO",
+                "type": "VIDEO",
+                "links": [
+                  1036
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "CreateVideo",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              30
+            ]
+          },
+          {
+            "id": 565,
+            "type": "LTXVLatentUpsampler",
+            "pos": [
+              651.8848584599681,
+              6122.102141358077
+            ],
+            "size": [
+              265.4296875,
+              80
+            ],
+            "flags": {},
+            "order": 21,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "samples",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 1007
+              },
+              {
+                "localized_name": "upscale_model",
+                "name": "upscale_model",
+                "type": "LATENT_UPSCALE_MODEL",
+                "link": 1008
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 1009
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "Latent",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  1002
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.7.0",
+              "Node name for S&R": "LTXVLatentUpsampler",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 566,
+            "type": "LTXVSeparateAVLatent",
+            "pos": [
+              591.8847924505816,
+              6252.102221017025
+            ],
+            "size": [
+              370,
+              60
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 22,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "av_latent",
+                "name": "av_latent",
+                "type": "LATENT",
+                "link": 1010
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "video_latent",
+                "name": "video_latent",
+                "type": "LATENT",
+                "links": [
+                  1007
+                ]
+              },
+              {
+                "localized_name": "audio_latent",
+                "name": "audio_latent",
+                "type": "LATENT",
+                "links": [
+                  1003
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "LTXVSeparateAVLatent",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 567,
+            "type": "RandomNoise",
+            "pos": [
+              361.88485622154093,
+              5362.101938853063
+            ],
+            "size": [
+              270,
+              82
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 6,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "噪波",
+                "name": "NOISE",
+                "type": "NOISE",
+                "links": [
+                  1019
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.71",
+              "Node name for S&R": "RandomNoise",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              45,
+              "fixed"
+            ]
+          },
+          {
+            "id": 568,
+            "type": "VAEDecodeTiled",
+            "pos": [
+              1711.5516284924581,
+              5580.768640904022
+            ],
+            "size": [
+              242.4609375,
+              166.66666666666669
+            ],
+            "flags": {},
+            "order": 23,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "Latent",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 1011
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 1012
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "图像",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  1004
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "VAEDecodeTiled",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              512,
+              64,
+              4096,
+              8
+            ]
+          },
+          {
+            "id": 569,
+            "type": "LTXVAudioVAEDecode",
+            "pos": [
+              1711.5516284924581,
+              5920.768640904022
+            ],
+            "size": [
+              242.4609375,
+              60
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 24,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "samples",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 1013
+              },
+              {
+                "localized_name": "audio_vae",
+                "name": "audio_vae",
+                "type": "VAE",
+                "link": 1014
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "Audio",
+                "name": "Audio",
+                "type": "AUDIO",
+                "links": [
+                  1005
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.64",
+              "Node name for S&R": "LTXVAudioVAEDecode",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 570,
+            "type": "LTXVSeparateAVLatent",
+            "pos": [
+              1711.5516284924581,
+              5800.768640904022
+            ],
+            "size": [
+              242.4609375,
+              60
+            ],
+            "flags": {},
+            "order": 25,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "av_latent",
+                "name": "av_latent",
+                "type": "LATENT",
+                "link": 1015
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "video_latent",
+                "name": "video_latent",
+                "type": "LATENT",
+                "links": [
+                  1011
+                ]
+              },
+              {
+                "localized_name": "audio_latent",
+                "name": "audio_latent",
+                "type": "LATENT",
+                "links": [
+                  1013
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "LTXVSeparateAVLatent",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 571,
+            "type": "LTXVConcatAVLatent",
+            "pos": [
+              361.55162849245806,
+              5960.768640904022
+            ],
+            "size": [
+              270,
+              60
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 26,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "video_latent",
+                "name": "video_latent",
+                "type": "LATENT",
+                "link": 1016
+              },
+              {
+                "localized_name": "audio_latent",
+                "name": "audio_latent",
+                "type": "LATENT",
+                "link": 1017
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "latent",
+                "name": "latent",
+                "type": "LATENT",
+                "links": [
+                  1023
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "LTXVConcatAVLatent",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 572,
+            "type": "PrimitiveInt",
+            "pos": [
+              -768.4483715075418,
+              6520.768640904022
+            ],
+            "size": [
+              210,
+              82
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "整数",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  992
+                ]
+              }
+            ],
+            "title": "Frame Rate (Int)",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "PrimitiveInt",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              24,
+              "fixed"
+            ]
+          },
+          {
+            "id": 573,
+            "type": "PrimitiveFloat",
+            "pos": [
+              -768.4483715075418,
+              6410.768640904022
+            ],
+            "size": [
+              210,
+              66.66666666666667
+            ],
+            "flags": {},
+            "order": 8,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "浮点",
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": [
+                  990,
+                  1006
+                ]
+              }
+            ],
+            "title": "Frame Rate (Float)",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "PrimitiveFloat",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              24
+            ]
+          },
+          {
+            "id": 574,
+            "type": "EmptyImage",
+            "pos": [
+              -768.4483715075418,
+              6040.768640904022
+            ],
+            "size": [
+              210,
+              146.66666666666669
+            ],
+            "flags": {},
+            "order": 27,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 1033
+              },
+              {
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 1034
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "图像",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  995
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "EmptyImage",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              1280,
+              720,
+              1,
+              0
+            ]
+          },
+          {
+            "id": 575,
+            "type": "GetImageSize",
+            "pos": [
+              -478.4483715075418,
+              6190.768640904022
+            ],
+            "size": [
+              190,
+              124
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 28,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 1018
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "宽度",
+                "name": "宽度",
+                "type": "INT",
+                "links": [
+                  993
+                ]
+              },
+              {
+                "localized_name": "高度",
+                "name": "高度",
+                "type": "INT",
+                "links": [
+                  994
+                ]
+              },
+              {
+                "localized_name": "批处理大小",
+                "name": "batch_size",
+                "type": "INT",
+                "links": []
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.5.1",
+              "Node name for S&R": "GetImageSize",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 577,
+            "type": "SamplerCustomAdvanced",
+            "pos": [
+              1321.8849619509026,
+              5392.102161941919
+            ],
+            "size": [
+              212.3638671875,
+              120
+            ],
+            "flags": {},
+            "order": 30,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "噪波",
+                "name": "noise",
+                "type": "NOISE",
+                "link": 1024
+              },
+              {
+                "localized_name": "引导器",
+                "name": "guider",
+                "type": "GUIDER",
+                "link": 1025
+              },
+              {
+                "localized_name": "采样器",
+                "name": "sampler",
+                "type": "SAMPLER",
+                "link": 1026
+              },
+              {
+                "localized_name": "西格玛",
+                "name": "sigmas",
+                "type": "SIGMAS",
+                "link": 1027
+              },
+              {
+                "localized_name": "Latent图像",
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 1028
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "Latent",
+                "name": "output",
+                "type": "LATENT",
+                "links": []
+              },
+              {
+                "localized_name": "降噪Latent",
+                "name": "denoised_output",
+                "type": "LATENT",
+                "links": [
+                  1015
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.71",
+              "Node name for S&R": "SamplerCustomAdvanced",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 578,
+            "type": "CLIPTextEncode",
+            "pos": [
+              64.19852015803444,
+              5479.037455441785
+            ],
+            "size": [
+              222.3033203125,
+              127
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 31,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 1029
+              },
+              {
+                "localized_name": "文本",
+                "name": "text",
+                "type": "STRING",
+                "widget": {
+                  "name": "text"
+                },
+                "link": 1035
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "条件",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "slot_index": 0,
+                "links": [
+                  988,
+                  989
+                ]
+              }
+            ],
+            "title": "enhanced prompt (positive)",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.28",
+              "Node name for S&R": "CLIPTextEncode",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              ""
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 579,
+            "type": "LoraLoaderModelOnly",
+            "pos": [
+              -308.11406503644054,
+              5152.101982252131
+            ],
+            "size": [
+              520,
+              95.546875
+            ],
+            "flags": {},
+            "order": 12,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 1030
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "模型",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  996,
+                  999
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.68",
+              "Node name for S&R": "LoraLoaderModelOnly",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "models": [
+                {
+                  "name": "ltx-2-19b-lora-camera-control-dolly-left.safetensors",
+                  "url": "https://huggingface.co/Lightricks/LTX-2-19b-LoRA-Camera-Control-Dolly-Left/resolve/main/ltx-2-19b-lora-camera-control-dolly-left.safetensors",
+                  "directory": "loras"
+                }
+              ],
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "ltx-2-19b-lora-camera-control-dolly-left.safetensors",
+              1
+            ]
+          },
+          {
+            "id": 576,
+            "type": "SamplerCustomAdvanced",
+            "pos": [
+              681.5516284924578,
+              5370.768640904022
+            ],
+            "size": [
+              212.3638671875,
+              130
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 29,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "噪波",
+                "name": "noise",
+                "type": "NOISE",
+                "link": 1019
+              },
+              {
+                "localized_name": "引导器",
+                "name": "guider",
+                "type": "GUIDER",
+                "link": 1020
+              },
+              {
+                "localized_name": "采样器",
+                "name": "sampler",
+                "type": "SAMPLER",
+                "link": 1021
+              },
+              {
+                "localized_name": "西格玛",
+                "name": "sigmas",
+                "type": "SIGMAS",
+                "link": 1022
+              },
+              {
+                "localized_name": "Latent图像",
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 1023
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "Latent",
+                "name": "output",
+                "type": "LATENT",
+                "links": []
+              },
+              {
+                "localized_name": "降噪Latent",
+                "name": "denoised_output",
+                "type": "LATENT",
+                "links": [
+                  1010
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.71",
+              "Node name for S&R": "SamplerCustomAdvanced",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 550,
+            "type": "LatentUpscaleModelLoader",
+            "pos": [
+              -430.51533083193675,
+              5838.943367013935
+            ],
+            "size": [
+              399.6744791666667,
+              68.88020833333334
+            ],
+            "flags": {},
+            "order": 9,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "LATENT_UPSCALE_MODEL",
+                "name": "LATENT_UPSCALE_MODEL",
+                "type": "LATENT_UPSCALE_MODEL",
+                "links": [
+                  1008
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.7.0",
+              "Node name for S&R": "LatentUpscaleModelLoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "models": [
+                {
+                  "name": "ltx-2-spatial-upscaler-x2-1.0.safetensors",
+                  "url": "https://huggingface.co/Lightricks/LTX-2/resolve/main/ltx-2-spatial-upscaler-x2-1.0.safetensors",
+                  "directory": "latent_upscale_models"
+                }
+              ],
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "ltx-2-spatial-upscaler-x2-1.0.safetensors"
+            ]
+          },
+          {
+            "id": 548,
+            "type": "LTXVAudioVAELoader",
+            "pos": [
+              -781.4064574138711,
+              5561.734339066875
+            ],
+            "size": [
+              424.1796875,
+              68.88020833333334
+            ],
+            "flags": {},
+            "order": 10,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "Audio VAE",
+                "name": "Audio VAE",
+                "type": "VAE",
+                "links": [
+                  991,
+                  1014
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.64",
+              "Node name for S&R": "LTXVAudioVAELoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "models": [
+                {
+                  "name": "ltx-2-19b-distilled.safetensors",
+                  "url": "https://huggingface.co/Lightricks/LTX-2/resolve/main/ltx-2-19b-distilled.safetensors",
+                  "directory": "checkpoints"
+                }
+              ],
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "ltx-2-19b-distilled.safetensors"
+            ]
+          },
+          {
+            "id": 555,
+            "type": "CheckpointLoaderSimple",
+            "pos": [
+              -779.0536588534533,
+              5389.927860427212
+            ],
+            "size": [
+              407.1744791666667,
+              108.88020833333334
+            ],
+            "flags": {},
+            "order": 11,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "模型",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  1030
+                ]
+              },
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": []
+              },
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  1009,
+                  1012
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.56",
+              "Node name for S&R": "CheckpointLoaderSimple",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "models": [
+                {
+                  "name": "ltx-2-19b-distilled.safetensors",
+                  "url": "https://huggingface.co/Lightricks/LTX-2/resolve/main/ltx-2-19b-distilled.safetensors",
+                  "directory": "checkpoints"
+                }
+              ],
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "ltx-2-19b-distilled-fp8.safetensors"
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "id": 1,
+            "title": "Step 3 - Prompt",
+            "bounding": [
+              -338.4483715075417,
+              5290.768640904022,
+              640,
+              640
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 2,
+            "title": "Step 2 - Video Settings",
+            "bounding": [
+              -808.4483715075417,
+              5960.768640904022,
+              290,
+              680
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 3,
+            "title": "Step 1 - Load Model",
+            "bounding": [
+              -808.4483715075417,
+              5290.768640904022,
+              452.3095579190394,
+              647.2826361680727
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 4,
+            "title": "Enhancer",
+            "bounding": [
+              31.55162849245814,
+              5570.768640904022,
+              250,
+              310
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 6,
+            "title": "Latent",
+            "bounding": [
+              -498.4483715075419,
+              5960.768640904022,
+              463.6953405262971,
+              523.207489244216
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 7,
+            "title": "Sampler stage 2",
+            "bounding": [
+              951.5516284924578,
+              5290.768640904022,
+              620,
+              760
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 11,
+            "title": "Camera LoRAs (Ctrl-B to enable)",
+            "bounding": [
+              -328.4483715075417,
+              5050.768640904022,
+              560,
+              220
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 12,
+            "title": "Sampler stage 1",
+            "bounding": [
+              351.55162849245806,
+              5290.768640904022,
+              562.3638671875001,
+              745.6
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 13,
+            "title": "Frame Rate",
+            "bounding": [
+              -778.4483715075418,
+              6340.768640904022,
+              230.33316641554893,
+              276.9336870710782
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          }
+        ],
+        "links": [
+          {
+            "id": 988,
+            "origin_id": 578,
+            "origin_slot": 0,
+            "target_id": 549,
+            "target_slot": 0,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 989,
+            "origin_id": 578,
+            "origin_slot": 0,
+            "target_id": 549,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 990,
+            "origin_id": 573,
+            "origin_slot": 0,
+            "target_id": 549,
+            "target_slot": 2,
+            "type": "FLOAT"
+          },
+          {
+            "id": 991,
+            "origin_id": 548,
+            "origin_slot": 0,
+            "target_id": 552,
+            "target_slot": 0,
+            "type": "VAE"
+          },
+          {
+            "id": 992,
+            "origin_id": 572,
+            "origin_slot": 0,
+            "target_id": 552,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 993,
+            "origin_id": 575,
+            "origin_slot": 0,
+            "target_id": 553,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 994,
+            "origin_id": 575,
+            "origin_slot": 1,
+            "target_id": 553,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 995,
+            "origin_id": 574,
+            "origin_slot": 0,
+            "target_id": 554,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 996,
+            "origin_id": 579,
+            "origin_slot": 0,
+            "target_id": 556,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 997,
+            "origin_id": 549,
+            "origin_slot": 0,
+            "target_id": 556,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 998,
+            "origin_id": 549,
+            "origin_slot": 1,
+            "target_id": 556,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 999,
+            "origin_id": 579,
+            "origin_slot": 0,
+            "target_id": 561,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 1000,
+            "origin_id": 549,
+            "origin_slot": 0,
+            "target_id": 561,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 1001,
+            "origin_id": 549,
+            "origin_slot": 1,
+            "target_id": 561,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 1002,
+            "origin_id": 565,
+            "origin_slot": 0,
+            "target_id": 563,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 1003,
+            "origin_id": 566,
+            "origin_slot": 1,
+            "target_id": 563,
+            "target_slot": 1,
+            "type": "LATENT"
+          },
+          {
+            "id": 1004,
+            "origin_id": 568,
+            "origin_slot": 0,
+            "target_id": 564,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1005,
+            "origin_id": 569,
+            "origin_slot": 0,
+            "target_id": 564,
+            "target_slot": 1,
+            "type": "AUDIO"
+          },
+          {
+            "id": 1006,
+            "origin_id": 573,
+            "origin_slot": 0,
+            "target_id": 564,
+            "target_slot": 2,
+            "type": "FLOAT"
+          },
+          {
+            "id": 1007,
+            "origin_id": 566,
+            "origin_slot": 0,
+            "target_id": 565,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 1008,
+            "origin_id": 550,
+            "origin_slot": 0,
+            "target_id": 565,
+            "target_slot": 1,
+            "type": "LATENT_UPSCALE_MODEL"
+          },
+          {
+            "id": 1009,
+            "origin_id": 555,
+            "origin_slot": 2,
+            "target_id": 565,
+            "target_slot": 2,
+            "type": "VAE"
+          },
+          {
+            "id": 1010,
+            "origin_id": 576,
+            "origin_slot": 1,
+            "target_id": 566,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 1011,
+            "origin_id": 570,
+            "origin_slot": 0,
+            "target_id": 568,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 1012,
+            "origin_id": 555,
+            "origin_slot": 2,
+            "target_id": 568,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 1013,
+            "origin_id": 570,
+            "origin_slot": 1,
+            "target_id": 569,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 1014,
+            "origin_id": 548,
+            "origin_slot": 0,
+            "target_id": 569,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 1015,
+            "origin_id": 577,
+            "origin_slot": 1,
+            "target_id": 570,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 1016,
+            "origin_id": 553,
+            "origin_slot": 0,
+            "target_id": 571,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 1017,
+            "origin_id": 552,
+            "origin_slot": 0,
+            "target_id": 571,
+            "target_slot": 1,
+            "type": "LATENT"
+          },
+          {
+            "id": 1018,
+            "origin_id": 554,
+            "origin_slot": 0,
+            "target_id": 575,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 1024,
+            "origin_id": 562,
+            "origin_slot": 0,
+            "target_id": 577,
+            "target_slot": 0,
+            "type": "NOISE"
+          },
+          {
+            "id": 1025,
+            "origin_id": 561,
+            "origin_slot": 0,
+            "target_id": 577,
+            "target_slot": 1,
+            "type": "GUIDER"
+          },
+          {
+            "id": 1026,
+            "origin_id": 560,
+            "origin_slot": 0,
+            "target_id": 577,
+            "target_slot": 2,
+            "type": "SAMPLER"
+          },
+          {
+            "id": 1027,
+            "origin_id": 559,
+            "origin_slot": 0,
+            "target_id": 577,
+            "target_slot": 3,
+            "type": "SIGMAS"
+          },
+          {
+            "id": 1028,
+            "origin_id": 563,
+            "origin_slot": 0,
+            "target_id": 577,
+            "target_slot": 4,
+            "type": "LATENT"
+          },
+          {
+            "id": 1029,
+            "origin_id": 551,
+            "origin_slot": 0,
+            "target_id": 578,
+            "target_slot": 0,
+            "type": "CLIP"
+          },
+          {
+            "id": 1030,
+            "origin_id": 555,
+            "origin_slot": 0,
+            "target_id": 579,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 1019,
+            "origin_id": 567,
+            "origin_slot": 0,
+            "target_id": 576,
+            "target_slot": 0,
+            "type": "NOISE"
+          },
+          {
+            "id": 1020,
+            "origin_id": 556,
+            "origin_slot": 0,
+            "target_id": 576,
+            "target_slot": 1,
+            "type": "GUIDER"
+          },
+          {
+            "id": 1021,
+            "origin_id": 557,
+            "origin_slot": 0,
+            "target_id": 576,
+            "target_slot": 2,
+            "type": "SAMPLER"
+          },
+          {
+            "id": 1022,
+            "origin_id": 558,
+            "origin_slot": 0,
+            "target_id": 576,
+            "target_slot": 3,
+            "type": "SIGMAS"
+          },
+          {
+            "id": 1023,
+            "origin_id": 571,
+            "origin_slot": 0,
+            "target_id": 576,
+            "target_slot": 4,
+            "type": "LATENT"
+          },
+          {
+            "id": 1031,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 552,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1032,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 553,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 1033,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 574,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 1034,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 574,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1035,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 578,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 1036,
+            "origin_id": 564,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "VIDEO"
+          }
+        ],
+        "extra": {
+          "ue_links": [],
+          "links_added_by_ue": [],
+          "workflowRendererVersion": "LG"
+        }
+      },
+      {
+        "id": "8f486894-95aa-42f3-9362-5538131c621d",
+        "version": 1,
+        "state": {
+          "lastGroupId": 13,
+          "lastNodeId": 588,
+          "lastLinkId": 1068,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "New Subgraph",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            1562.2002656271043,
+            7509.150219383218,
+            128.974609375,
+            120
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            2168.248202939801,
+            7539.150219383218,
+            120,
+            60
+          ]
+        },
+        "inputs": [
+          {
+            "id": "cd763870-029a-43c1-bc96-75c01c7eee51",
+            "name": "frames_number",
+            "type": "INT",
+            "linkIds": [
+              1061
+            ],
+            "localized_name": "frames_number",
+            "pos": [
+              55,
+              20
+            ]
+          },
+          {
+            "id": "03cbac0f-bcd7-48f6-a8d9-80bcc22c0b9a",
+            "name": "width",
+            "type": "INT",
+            "linkIds": [
+              1062
+            ],
+            "localized_name": "宽度",
+            "pos": [
+              55,
+              40
+            ]
+          },
+          {
+            "id": "0f2babc8-87e4-4f30-922f-bbd578c89f63",
+            "name": "height",
+            "type": "INT",
+            "linkIds": [
+              1063
+            ],
+            "localized_name": "高度",
+            "pos": [
+              55,
+              60
+            ]
+          },
+          {
+            "id": "0a43207e-6ae0-434f-a608-4ae016204b78",
+            "name": "text",
+            "type": "STRING",
+            "linkIds": [
+              1064
+            ],
+            "localized_name": "文本",
+            "pos": [
+              55,
+              80
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "af711102-2f61-440c-88ee-d3ddae1f15dd",
+            "name": "任何输出",
+            "type": "*",
+            "linkIds": [
+              1068
+            ],
+            "localized_name": "任何输出",
+            "pos": [
+              20,
+              20
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 586,
+            "type": "31361bf9-4786-4385-8321-f78245e78e0c",
+            "pos": [
+              1751.1748750021043,
+              7390.404969257226
+            ],
+            "size": [
+              210,
+              199
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "frames_number",
+                "name": "frames_number",
+                "type": "INT",
+                "widget": {
+                  "name": "frames_number"
+                },
+                "link": 1061
+              },
+              {
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 1062
+              },
+              {
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 1063
+              },
+              {
+                "localized_name": "文本",
+                "name": "text",
+                "type": "STRING",
+                "widget": {
+                  "name": "text"
+                },
+                "link": 1064
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "视频",
+                "name": "VIDEO",
+                "type": "VIDEO",
+                "links": [
+                  1066
+                ]
+              }
+            ],
+            "properties": {
+              "proxyWidgets": [
+                [
+                  "-1",
+                  "frames_number"
+                ],
+                [
+                  "-1",
+                  "width"
+                ],
+                [
+                  "-1",
+                  "height"
+                ],
+                [
+                  "-1",
+                  "text"
+                ]
+              ],
+              "cnr_id": "comfy-core",
+              "ver": "0.9.2",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {},
+                "version": "7.5.2"
+              }
+            },
+            "widgets_values": [
+              121,
+              1280,
+              720,
+              ""
+            ]
+          },
+          {
+            "id": 588,
+            "type": "VRAM_Debug",
+            "pos": [
+              1838.248202939801,
+              7591.89546950921
+            ],
+            "size": [
+              278.671875,
+              186
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "任何输入",
+                "localized_name": "任何输入",
+                "name": "any_input",
+                "shape": 7,
+                "type": "*",
+                "link": 1066
+              },
+              {
+                "label": "图像通过",
+                "localized_name": "图像通过",
+                "name": "image_pass",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": null
+              },
+              {
+                "label": "模型通过",
+                "localized_name": "模型通过",
+                "name": "model_pass",
+                "shape": 7,
+                "type": "MODEL",
+                "link": null
+              },
+              {
+                "label": "清空缓存",
+                "localized_name": "清空缓存",
+                "name": "empty_cache",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "empty_cache"
+                },
+                "link": null
+              },
+              {
+                "label": "垃圾回收",
+                "localized_name": "垃圾回收",
+                "name": "gc_collect",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "gc_collect"
+                },
+                "link": null
+              },
+              {
+                "label": "卸载所有模型",
+                "localized_name": "卸载所有模型",
+                "name": "unload_all_models",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "unload_all_models"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "任何输出",
+                "name": "任何输出",
+                "type": "*",
+                "links": [
+                  1068
+                ]
+              },
+              {
+                "localized_name": "图像通过",
+                "name": "图像通过",
+                "type": "IMAGE",
+                "links": null
+              },
+              {
+                "localized_name": "模型通过",
+                "name": "模型通过",
+                "type": "MODEL",
+                "links": null
+              },
+              {
+                "label": "18,414,729,124   freemem_before",
+                "localized_name": "清理前剩余内存",
+                "name": "清理前剩余内存",
+                "type": "INT",
+                "links": null
+              },
+              {
+                "label": "48,597,041,152      freemem_after",
+                "localized_name": "清理后剩余内存",
+                "name": "清理后剩余内存",
+                "type": "INT",
+                "links": null
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-kjnodes",
+              "ver": "e414e13ff4f1180166f936d0b61eece5a8c94f79",
+              "Node name for S&R": "VRAM_Debug",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {},
+                "version": "7.5.2"
+              }
+            },
+            "widgets_values": [
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 1066,
+            "origin_id": 586,
+            "origin_slot": 0,
+            "target_id": 588,
+            "target_slot": 0,
+            "type": "VIDEO"
+          },
+          {
+            "id": 1061,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 586,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 1062,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 586,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1063,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 586,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 1064,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 586,
+            "target_slot": 3,
+            "type": "STRING"
+          },
+          {
+            "id": 1068,
+            "origin_id": 588,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "VIDEO"
+          }
+        ],
+        "extra": {
+          "ue_links": [],
+          "links_added_by_ue": [],
+          "workflowRendererVersion": "LG"
+        }
+      },
+      {
+        "id": "f7cc0624-5596-4086-9cb1-db92cc7dc3c9",
+        "version": 1,
+        "state": {
+          "lastGroupId": 13,
+          "lastNodeId": 589,
+          "lastLinkId": 1073,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "New Subgraph",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            1124.51171379324,
+            7572.498766983625,
+            120,
+            40
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            2094.7115389709525,
+            7562.498766983625,
+            120,
+            60
+          ]
+        },
+        "inputs": [],
+        "outputs": [
+          {
+            "id": "4a8a9300-3710-44e0-a280-8f56a054febb",
+            "name": "任何输出",
+            "type": "*",
+            "linkIds": [
+              1073
+            ],
+            "localized_name": "任何输出",
+            "pos": [
+              20,
+              20
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 589,
+            "type": "8f486894-95aa-42f3-9362-5538131c621d",
+            "pos": [
+              1824.7115389709527,
+              7504.150219383218
+            ],
+            "size": [
+              210,
+              160
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "frames_number",
+                "name": "frames_number",
+                "type": "INT",
+                "widget": {
+                  "name": "frames_number"
+                },
+                "link": 1069
+              },
+              {
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 1070
+              },
+              {
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 1071
+              },
+              {
+                "localized_name": "文本",
+                "name": "text",
+                "type": "STRING",
+                "widget": {
+                  "name": "text"
+                },
+                "link": 1072
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "任何输出",
+                "name": "任何输出",
+                "type": "*",
+                "links": [
+                  1073
+                ]
+              }
+            ],
+            "properties": {
+              "proxyWidgets": [
+                [
+                  "-1",
+                  "frames_number"
+                ],
+                [
+                  "-1",
+                  "width"
+                ],
+                [
+                  "-1",
+                  "height"
+                ],
+                [
+                  "-1",
+                  "text"
+                ]
+              ],
+              "cnr_id": "comfy-core",
+              "ver": "0.9.2",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {},
+                "version": "7.5.2"
+              }
+            },
+            "widgets_values": [
+              121,
+              1280,
+              720,
+              ""
+            ]
+          },
+          {
+            "id": 587,
+            "type": "c61c4fb6-fb8e-4f75-94d9-7d2057192a3e",
+            "pos": [
+              1304.51171379324,
+              7364.353399640363
+            ],
+            "size": [
+              390.37967726622367,
+              486.2907346865222
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "整数",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  1069
+                ]
+              },
+              {
+                "localized_name": "prompt",
+                "name": "prompt",
+                "type": "STRING",
+                "links": [
+                  1072
+                ]
+              },
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "links": [
+                  1070
+                ]
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "links": [
+                  1071
+                ]
+              }
+            ],
+            "properties": {
+              "proxyWidgets": [
+                [
+                  "217",
+                  "prompt"
+                ],
+                [
+                  "217",
+                  "width"
+                ],
+                [
+                  "217",
+                  "height"
+                ],
+                [
+                  "209",
+                  "value"
+                ]
+              ],
+              "cnr_id": "comfy-core",
+              "ver": "0.9.1",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [],
+            "color": "#232",
+            "bgcolor": "#353"
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 1069,
+            "origin_id": 587,
+            "origin_slot": 0,
+            "target_id": 589,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 1070,
+            "origin_id": 587,
+            "origin_slot": 2,
+            "target_id": 589,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 1071,
+            "origin_id": 587,
+            "origin_slot": 3,
+            "target_id": 589,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 1072,
+            "origin_id": 587,
+            "origin_slot": 1,
+            "target_id": 589,
+            "target_slot": 3,
+            "type": "STRING"
+          },
+          {
+            "id": 1073,
+            "origin_id": 589,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "VIDEO"
+          }
+        ],
+        "extra": {
+          "ue_links": [],
+          "links_added_by_ue": [],
+          "workflowRendererVersion": "LG"
+        }
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.45,
+      "offset": [
+        74.50117184880155,
+        -6526.527867415846
+      ]
+    },
+    "frontendVersion": "1.36.14",
+    "workflowRendererVersion": "LG",
+    "prompt": {
+      "1": {
+        "inputs": {
+          "ckpt_name": "ltx-av-step-1751000_vocoder_24K.safetensors"
+        },
+        "class_type": "CheckpointLoaderSimple",
+        "_meta": {
+          "title": "Load Checkpoint"
+        }
+      },
+      "2": {
+        "inputs": {
+          "gemma_path": "gemma-3-12b-it-qat-q4_0-unquantized_readout_proj/model/model.safetensors",
+          "ltxv_path": "ltx-av-step-1751000_vocoder_24K.safetensors",
+          "max_length": 1024
+        },
+        "class_type": "LTXVGemmaCLIPModelLoader",
+        "_meta": {
+          "title": "🅛🅣🅧 Gemma 3 Model Loader"
+        }
+      },
+      "3": {
+        "inputs": {
+          "text": "",
+          "clip": [
+            "2",
+            0
+          ]
+        },
+        "class_type": "CLIPTextEncode",
+        "_meta": {
+          "title": "CLIP Text Encode (Prompt)"
+        }
+      },
+      "4": {
+        "inputs": {
+          "text": "blurry, low quality, still frame, frames, watermark, overlay, titles, has blurbox, has subtitles",
+          "clip": [
+            "2",
+            0
+          ]
+        },
+        "class_type": "CLIPTextEncode",
+        "_meta": {
+          "title": "CLIP Text Encode (Prompt)"
+        }
+      },
+      "8": {
+        "inputs": {
+          "sampler_name": "euler"
+        },
+        "class_type": "KSamplerSelect",
+        "_meta": {
+          "title": "KSamplerSelect"
+        }
+      },
+      "9": {
+        "inputs": {
+          "steps": 20,
+          "max_shift": 2.05,
+          "base_shift": 0.95,
+          "stretch": true,
+          "terminal": 0.1,
+          "latent": [
+            "28",
+            0
+          ]
+        },
+        "class_type": "LTXVScheduler",
+        "_meta": {
+          "title": "LTXVScheduler"
+        }
+      },
+      "11": {
+        "inputs": {
+          "noise_seed": 10
+        },
+        "class_type": "RandomNoise",
+        "_meta": {
+          "title": "RandomNoise"
+        }
+      },
+      "12": {
+        "inputs": {
+          "samples": [
+            "29",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        },
+        "class_type": "VAEDecode",
+        "_meta": {
+          "title": "VAE Decode"
+        }
+      },
+      "13": {
+        "inputs": {
+          "ckpt_name": "ltx-av-step-1751000_vocoder_24K.safetensors"
+        },
+        "class_type": "LTXVAudioVAELoader",
+        "_meta": {
+          "title": "🅛🅣🅧 LTXV Audio VAE Loader"
+        }
+      },
+      "14": {
+        "inputs": {
+          "samples": [
+            "29",
+            1
+          ],
+          "audio_vae": [
+            "13",
+            0
+          ]
+        },
+        "class_type": "LTXVAudioVAEDecode",
+        "_meta": {
+          "title": "🅛🅣🅧 LTXV Audio VAE Decode"
+        }
+      },
+      "15": {
+        "inputs": {
+          "frame_rate": [
+            "23",
+            0
+          ],
+          "loop_count": 0,
+          "filename_prefix": "AnimateDiff",
+          "format": "video/h264-mp4",
+          "pix_fmt": "yuv420p",
+          "crf": 19,
+          "save_metadata": true,
+          "trim_to_audio": false,
+          "pingpong": false,
+          "save_output": true,
+          "images": [
+            "12",
+            0
+          ],
+          "audio": [
+            "14",
+            0
+          ]
+        },
+        "class_type": "VHS_VideoCombine",
+        "_meta": {
+          "title": "Video Combine 🎥🅥🅗🅢"
+        }
+      },
+      "17": {
+        "inputs": {
+          "skip_blocks": "29",
+          "model": [
+            "28",
+            1
+          ],
+          "positive": [
+            "22",
+            0
+          ],
+          "negative": [
+            "22",
+            1
+          ],
+          "parameters": [
+            "18",
+            0
+          ]
+        },
+        "class_type": "MultimodalGuider",
+        "_meta": {
+          "title": "🅛🅣🅧 Multimodal Guider"
+        }
+      },
+      "18": {
+        "inputs": {
+          "modality": "VIDEO",
+          "cfg": 3,
+          "stg": 0,
+          "rescale": 0,
+          "modality_scale": 3,
+          "parameters": [
+            "19",
+            0
+          ]
+        },
+        "class_type": "GuiderParameters",
+        "_meta": {
+          "title": "🅛🅣🅧 Guider Parameters"
+        }
+      },
+      "19": {
+        "inputs": {
+          "modality": "AUDIO",
+          "cfg": 7,
+          "stg": 0,
+          "rescale": 0,
+          "modality_scale": 3
+        },
+        "class_type": "GuiderParameters",
+        "_meta": {
+          "title": "🅛🅣🅧 Guider Parameters"
+        }
+      },
+      "21": {
+        "inputs": {
+          "audioUI": "",
+          "audio": [
+            "14",
+            0
+          ]
+        },
+        "class_type": "PreviewAudio",
+        "_meta": {
+          "title": "PreviewAudio"
+        }
+      },
+      "22": {
+        "inputs": {
+          "frame_rate": [
+            "23",
+            0
+          ],
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ]
+        },
+        "class_type": "LTXVConditioning",
+        "_meta": {
+          "title": "LTXVConditioning"
+        }
+      },
+      "23": {
+        "inputs": {
+          "value": 25
+        },
+        "class_type": "FloatConstant",
+        "_meta": {
+          "title": "Float Constant"
+        }
+      },
+      "26": {
+        "inputs": {
+          "frames_number": [
+            "27",
+            0
+          ],
+          "frame_rate": [
+            "42",
+            0
+          ],
+          "batch_size": 1
+        },
+        "class_type": "LTXVEmptyLatentAudio",
+        "_meta": {
+          "title": "🅛🅣🅧 LTXV Empty Latent Audio"
+        }
+      },
+      "27": {
+        "inputs": {
+          "value": 105
+        },
+        "class_type": "INTConstant",
+        "_meta": {
+          "title": "INT Constant"
+        }
+      },
+      "28": {
+        "inputs": {
+          "video_latent": [
+            "43",
+            0
+          ],
+          "audio_latent": [
+            "26",
+            0
+          ],
+          "model": [
+            "44",
+            0
+          ]
+        },
+        "class_type": "LTXVConcatAVLatent",
+        "_meta": {
+          "title": "🅛🅣🅧 LTXV Concat AV Latent"
+        }
+      },
+      "29": {
+        "inputs": {
+          "av_latent": [
+            "41",
+            0
+          ],
+          "model": [
+            "28",
+            1
+          ]
+        },
+        "class_type": "LTXVSeparateAVLatent",
+        "_meta": {
+          "title": "🅛🅣🅧 LTXV Separate AV Latent"
+        }
+      },
+      "41": {
+        "inputs": {
+          "noise": [
+            "11",
+            0
+          ],
+          "guider": [
+            "17",
+            0
+          ],
+          "sampler": [
+            "8",
+            0
+          ],
+          "sigmas": [
+            "9",
+            0
+          ],
+          "latent_image": [
+            "28",
+            0
+          ]
+        },
+        "class_type": "SamplerCustomAdvanced",
+        "_meta": {
+          "title": "SamplerCustomAdvanced"
+        }
+      },
+      "42": {
+        "inputs": {
+          "a": [
+            "23",
+            0
+          ]
+        },
+        "class_type": "CM_FloatToInt",
+        "_meta": {
+          "title": "FloatToInt"
+        }
+      },
+      "43": {
+        "inputs": {
+          "width": 768,
+          "height": 512,
+          "length": [
+            "27",
+            0
+          ],
+          "batch_size": 1
+        },
+        "class_type": "EmptyLTXVLatentVideo",
+        "_meta": {
+          "title": "EmptyLTXVLatentVideo"
+        }
+      },
+      "44": {
+        "inputs": {
+          "torch_compile": true,
+          "disable_backup": false,
+          "model": [
+            "1",
+            0
+          ]
+        },
+        "class_type": "LTXVSequenceParallelMultiGPUPatcher",
+        "_meta": {
+          "title": "LTXVSequenceParallelMultiGPUPatcher"
+        }
+      },
+      "45": {
+        "inputs": {
+          "frame_idx": 0,
+          "strength": 1
+        },
+        "class_type": "LTXVAddGuide",
+        "_meta": {
+          "title": "LTXVAddGuide"
+        }
+      }
+    },
+    "comfy_fork_version": "feature/av_inference@a6994ed1",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true,
+    "ue_links": [],
+    "links_added_by_ue": []
+  },
+  "version": 0.4
+}

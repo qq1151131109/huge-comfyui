@@ -1,0 +1,1391 @@
+{
+  "id": "7c192506-44fc-4682-ad10-f0dd6fbc07d4",
+  "revision": 0,
+  "last_node_id": 31,
+  "last_link_id": 28,
+  "nodes": [
+    {
+      "id": 17,
+      "type": "SaveImageToLocal",
+      "pos": [
+        1110,
+        390
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 14
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "SaveImageToLocal",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {
+            "file_path": true
+          }
+        }
+      },
+      "widgets_values": [
+        "/root/Templates",
+        true
+      ]
+    },
+    {
+      "id": 14,
+      "type": "Label (rgthree)",
+      "pos": [
+        630,
+        110
+      ],
+      "size": [
+        480,
+        60
+      ],
+      "flags": {
+        "allow_interaction": false,
+        "pinned": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "批量图像背景移除",
+      "properties": {
+        "fontSize": 60,
+        "fontFamily": "Arial",
+        "fontColor": "#ffffff",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 20,
+      "type": "Label (rgthree)",
+      "pos": [
+        50,
+        260
+      ],
+      "size": [
+        200,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "地址可以改",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffffff",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 21,
+      "type": "Label (rgthree)",
+      "pos": [
+        1090,
+        300
+      ],
+      "size": [
+        200,
+        40
+      ],
+      "flags": {
+        "allow_interaction": false,
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "地址可以改",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffffff",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 19,
+      "type": "Label (rgthree)",
+      "pos": [
+        1090,
+        240
+      ],
+      "size": [
+        400,
+        40
+      ],
+      "flags": {
+        "allow_interaction": false,
+        "pinned": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "保存图像到下面的地址",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffffff",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 16,
+      "type": "PreviewImage",
+      "pos": [
+        -40,
+        660
+      ],
+      "size": [
+        530,
+        258
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 12
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.64",
+        "Node name for S&R": "PreviewImage",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 24,
+      "type": "easy imageCount",
+      "pos": [
+        750,
+        850
+      ],
+      "size": [
+        210,
+        26
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 22
+        }
+      ],
+      "outputs": [
+        {
+          "label": "整数",
+          "name": "count",
+          "type": "INT",
+          "links": [
+            17
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "0daf114fe8870aeacfea484aa59e7f9973b91cd5",
+        "Node name for S&R": "easy imageCount",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 25,
+      "type": "easy forLoopStart",
+      "pos": [
+        740,
+        910
+      ],
+      "size": [
+        210,
+        378
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "初始值1",
+          "name": "initial_value1",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "total",
+          "name": "total",
+          "type": "INT",
+          "widget": {
+            "name": "total"
+          },
+          "link": 17
+        },
+        {
+          "label": "initial_value3",
+          "name": "initial_value3",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value4",
+          "name": "initial_value4",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value5",
+          "name": "initial_value5",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value6",
+          "name": "initial_value6",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value7",
+          "name": "initial_value7",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value8",
+          "name": "initial_value8",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value9",
+          "name": "initial_value9",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value10",
+          "name": "initial_value10",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value11",
+          "name": "initial_value11",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value12",
+          "name": "initial_value12",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value13",
+          "name": "initial_value13",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value14",
+          "name": "initial_value14",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value15",
+          "name": "initial_value15",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value16",
+          "name": "initial_value16",
+          "type": "*",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "流",
+          "name": "flow",
+          "shape": 5,
+          "type": "FLOW_CONTROL",
+          "slot_index": 0,
+          "links": [
+            20
+          ]
+        },
+        {
+          "label": "索引",
+          "name": "index",
+          "type": "INT",
+          "slot_index": 1,
+          "links": [
+            15
+          ]
+        },
+        {
+          "label": "值1",
+          "name": "value1",
+          "type": "*",
+          "slot_index": 2,
+          "links": [
+            18
+          ]
+        },
+        {
+          "label": "value3",
+          "name": "value3",
+          "type": "*"
+        },
+        {
+          "label": "value4",
+          "name": "value4",
+          "type": "*"
+        },
+        {
+          "label": "value5",
+          "name": "value5",
+          "type": "*"
+        },
+        {
+          "label": "value6",
+          "name": "value6",
+          "type": "*"
+        },
+        {
+          "label": "value7",
+          "name": "value7",
+          "type": "*"
+        },
+        {
+          "label": "value8",
+          "name": "value8",
+          "type": "*"
+        },
+        {
+          "label": "value9",
+          "name": "value9",
+          "type": "*"
+        },
+        {
+          "label": "value10",
+          "name": "value10",
+          "type": "*"
+        },
+        {
+          "label": "value11",
+          "name": "value11",
+          "type": "*"
+        },
+        {
+          "label": "value12",
+          "name": "value12",
+          "type": "*"
+        },
+        {
+          "label": "value13",
+          "name": "value13",
+          "type": "*"
+        },
+        {
+          "label": "value14",
+          "name": "value14",
+          "type": "*"
+        },
+        {
+          "label": "value15",
+          "name": "value15",
+          "type": "*"
+        },
+        {
+          "label": "value16",
+          "name": "value16",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "0daf114fe8870aeacfea484aa59e7f9973b91cd5",
+        "Node name for S&R": "easy forLoopStart",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {
+            "total": true
+          }
+        }
+      },
+      "widgets_values": [
+        2
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 26,
+      "type": "Reroute",
+      "pos": [
+        910,
+        880
+      ],
+      "size": [
+        75,
+        26
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "",
+          "name": "",
+          "type": "*",
+          "link": 23
+        }
+      ],
+      "outputs": [
+        {
+          "name": "",
+          "type": "IMAGE",
+          "links": [
+            19
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": false,
+        "horizontal": false,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 27,
+      "type": "easy batchAnything",
+      "pos": [
+        740,
+        960
+      ],
+      "size": [
+        140,
+        50
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "any_1",
+          "name": "any_1",
+          "type": "*",
+          "link": 18
+        },
+        {
+          "label": "any_2",
+          "name": "any_2",
+          "type": "*",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "label": "batch",
+          "name": "batch",
+          "type": "*",
+          "links": [
+            21
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "0daf114fe8870aeacfea484aa59e7f9973b91cd5",
+        "Node name for S&R": "easy batchAnything",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "widgets_values": [],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 28,
+      "type": "easy forLoopEnd",
+      "pos": [
+        920,
+        950
+      ],
+      "size": [
+        178,
+        306
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "流",
+          "name": "flow",
+          "shape": 5,
+          "type": "FLOW_CONTROL",
+          "link": 20
+        },
+        {
+          "label": "初始值1",
+          "name": "initial_value1",
+          "shape": 7,
+          "type": "*",
+          "link": 21
+        },
+        {
+          "label": "initial_value4",
+          "name": "initial_value4",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value5",
+          "name": "initial_value5",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value6",
+          "name": "initial_value6",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value7",
+          "name": "initial_value7",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value8",
+          "name": "initial_value8",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value9",
+          "name": "initial_value9",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value10",
+          "name": "initial_value10",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value11",
+          "name": "initial_value11",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value12",
+          "name": "initial_value12",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value13",
+          "name": "initial_value13",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value14",
+          "name": "initial_value14",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value15",
+          "name": "initial_value15",
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "initial_value16",
+          "name": "initial_value16",
+          "type": "*",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "值1",
+          "name": "value1",
+          "type": "*",
+          "slot_index": 0,
+          "links": [
+            16
+          ]
+        },
+        {
+          "label": "value4",
+          "name": "value4",
+          "type": "*"
+        },
+        {
+          "label": "value5",
+          "name": "value5",
+          "type": "*"
+        },
+        {
+          "label": "value6",
+          "name": "value6",
+          "type": "*"
+        },
+        {
+          "label": "value7",
+          "name": "value7",
+          "type": "*"
+        },
+        {
+          "label": "value8",
+          "name": "value8",
+          "type": "*"
+        },
+        {
+          "label": "value9",
+          "name": "value9",
+          "type": "*"
+        },
+        {
+          "label": "value10",
+          "name": "value10",
+          "type": "*"
+        },
+        {
+          "label": "value11",
+          "name": "value11",
+          "type": "*"
+        },
+        {
+          "label": "value12",
+          "name": "value12",
+          "type": "*"
+        },
+        {
+          "label": "value13",
+          "name": "value13",
+          "type": "*"
+        },
+        {
+          "label": "value14",
+          "name": "value14",
+          "type": "*"
+        },
+        {
+          "label": "value15",
+          "name": "value15",
+          "type": "*"
+        },
+        {
+          "label": "value16",
+          "name": "value16",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "0daf114fe8870aeacfea484aa59e7f9973b91cd5",
+        "Node name for S&R": "easy forLoopEnd",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "widgets_values": [],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 15,
+      "type": "VHS_LoadImagesPath",
+      "pos": [
+        60,
+        380
+      ],
+      "size": [
+        290,
+        194
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            12,
+            22,
+            25
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "frame_count",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "4c7858ddd5126f7293dc3c9f6e0fc4c263cde079",
+        "Node name for S&R": "VHS_LoadImagesPath",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {
+            "directory": true,
+            "image_load_cap": true,
+            "skip_first_images": true,
+            "select_every_nth": true
+          }
+        }
+      },
+      "widgets_values": {
+        "directory": "/root/Pictures",
+        "image_load_cap": 0,
+        "skip_first_images": 0,
+        "select_every_nth": 1,
+        "choose folder to upload": "image",
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "image_load_cap": 0,
+            "skip_first_images": 0,
+            "select_every_nth": 1,
+            "filename": "/root/Pictures",
+            "type": "path",
+            "format": "folder"
+          }
+        }
+      }
+    },
+    {
+      "id": 30,
+      "type": "ImpactInt",
+      "pos": [
+        390,
+        380
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "整数",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            26
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "808b0dedf03534a2594ecb60a9d6305a044efdc2",
+        "Node name for S&R": "ImpactInt",
+        "ue_properties": {
+          "version": "7.0.1"
+        }
+      },
+      "widgets_values": [
+        1024
+      ]
+    },
+    {
+      "id": 29,
+      "type": "LayerUtility: ImageScaleByAspectRatio V2",
+      "pos": [
+        900,
+        820
+      ],
+      "size": [
+        270,
+        330
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 28
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "scale_to_length",
+          "type": "INT",
+          "widget": {
+            "name": "scale_to_length"
+          },
+          "link": 26
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            27
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "label": "原始大小",
+          "name": "original_size",
+          "type": "BOX",
+          "links": null
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_layerstyle",
+        "ver": "3bfe8e435d167b4a5bf08716729f89802dbbaa6f",
+        "Node name for S&R": "LayerUtility: ImageScaleByAspectRatio V2",
+        "ue_properties": {
+          "version": "7.0.1"
+        }
+      },
+      "widgets_values": [
+        "original",
+        1,
+        1,
+        "letterbox",
+        "lanczos",
+        "8",
+        "shortest",
+        1024,
+        "#000000"
+      ],
+      "color": "rgba(38, 73, 116, 0.7)"
+    },
+    {
+      "id": 22,
+      "type": "ImageFromBatch",
+      "pos": [
+        900,
+        870
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 25
+        },
+        {
+          "name": "batch_index",
+          "type": "INT",
+          "widget": {
+            "name": "batch_index"
+          },
+          "link": 15
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            28
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.59",
+        "Node name for S&R": "ImageFromBatch",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {
+            "batch_index": true,
+            "length": true
+          }
+        }
+      },
+      "widgets_values": [
+        0,
+        1
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 18,
+      "type": "Label (rgthree)",
+      "pos": [
+        50,
+        200
+      ],
+      "size": [
+        400,
+        40
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "上传图像到下面的地址",
+      "properties": {
+        "fontSize": 40,
+        "fontFamily": "Arial",
+        "fontColor": "#ffffff",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 31,
+      "type": "Label (rgthree)",
+      "pos": [
+        410,
+        270
+      ],
+      "size": [
+        270,
+        30
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "统一图像最短边尺寸",
+      "properties": {
+        "fontSize": 30,
+        "fontFamily": "Arial",
+        "fontColor": "#ffffff",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 23,
+      "type": "PreviewImage",
+      "pos": [
+        690,
+        810
+      ],
+      "size": [
+        400,
+        258
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 16
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.59",
+        "Node name for S&R": "PreviewImage",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {}
+        }
+      },
+      "widgets_values": [],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 11,
+      "type": "easy imageRemBg",
+      "pos": [
+        710,
+        370
+      ],
+      "size": [
+        270,
+        362
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 27
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            14,
+            23
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "0daf114fe8870aeacfea484aa59e7f9973b91cd5",
+        "Node name for S&R": "easy imageRemBg",
+        "ue_properties": {
+          "version": "7.0.1",
+          "widget_ue_connectable": {
+            "rem_mode": true,
+            "image_output": true,
+            "save_prefix": true,
+            "torchscript_jit": true,
+            "add_background": true,
+            "refine_foreground": true
+          }
+        }
+      },
+      "widgets_values": [
+        "BEN2",
+        "Preview",
+        "ComfyUI",
+        false,
+        "white",
+        false
+      ]
+    }
+  ],
+  "links": [
+    [
+      12,
+      15,
+      0,
+      16,
+      0,
+      "IMAGE"
+    ],
+    [
+      14,
+      11,
+      0,
+      17,
+      0,
+      "IMAGE"
+    ],
+    [
+      15,
+      25,
+      1,
+      22,
+      1,
+      "INT"
+    ],
+    [
+      16,
+      28,
+      0,
+      23,
+      0,
+      "IMAGE"
+    ],
+    [
+      17,
+      24,
+      0,
+      25,
+      1,
+      "INT"
+    ],
+    [
+      18,
+      25,
+      2,
+      27,
+      0,
+      "*"
+    ],
+    [
+      19,
+      26,
+      0,
+      27,
+      1,
+      "*"
+    ],
+    [
+      20,
+      25,
+      0,
+      28,
+      0,
+      "FLOW_CONTROL"
+    ],
+    [
+      21,
+      27,
+      0,
+      28,
+      1,
+      "*"
+    ],
+    [
+      22,
+      15,
+      0,
+      24,
+      0,
+      "IMAGE"
+    ],
+    [
+      23,
+      11,
+      0,
+      26,
+      0,
+      "*"
+    ],
+    [
+      25,
+      15,
+      0,
+      22,
+      0,
+      "IMAGE"
+    ],
+    [
+      26,
+      30,
+      0,
+      29,
+      2,
+      "INT"
+    ],
+    [
+      27,
+      29,
+      0,
+      11,
+      0,
+      "IMAGE"
+    ],
+    [
+      28,
+      22,
+      0,
+      29,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.45,
+      "offset": [
+        1243.8888888888887,
+        432.33333333333326
+      ]
+    },
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "frontendVersion": "1.27.10",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

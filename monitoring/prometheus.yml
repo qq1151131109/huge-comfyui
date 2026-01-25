@@ -1,0 +1,19 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: 'comfyui-main'
+    static_configs:
+      - targets: ['comfyui-main:8188']
+    metrics_path: /metrics
+
+  - job_name: 'gpu_media-service'
+    static_configs:
+      - targets: ['gpu_media-service:8000']
+    metrics_path: /metrics
+
+  - job_name: 'numpy1_gpu-service'
+    static_configs:
+      - targets: ['numpy1_gpu-service:8000']
+    metrics_path: /metrics

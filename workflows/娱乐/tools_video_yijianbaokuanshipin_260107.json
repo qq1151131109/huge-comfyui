@@ -1,0 +1,4995 @@
+{
+  "id": "345e0e8a-c0f7-48e7-8536-443517b7d519",
+  "revision": 0,
+  "last_node_id": 1423,
+  "last_link_id": 2287,
+  "nodes": [
+    {
+      "id": 1337,
+      "type": "VHS_VideoInfo",
+      "pos": [
+        -4752.728430294304,
+        675.5117320729046
+      ],
+      "size": [
+        262,
+        206
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "视频信息",
+          "name": "video_info",
+          "type": "VHS_VIDEOINFO",
+          "link": 2146
+        }
+      ],
+      "outputs": [
+        {
+          "label": "source_fps🟨",
+          "name": "初始FPS🟨",
+          "type": "FLOAT"
+        },
+        {
+          "label": "source_frame_count🟨",
+          "name": "初始帧数🟨",
+          "type": "INT"
+        },
+        {
+          "label": "source_duration🟨",
+          "name": "初始时长🟨",
+          "type": "FLOAT"
+        },
+        {
+          "label": "source_width🟨",
+          "name": "初始宽度🟨",
+          "type": "INT"
+        },
+        {
+          "label": "source_height🟨",
+          "name": "初始高度🟨",
+          "type": "INT"
+        },
+        {
+          "label": "loaded_fps🟦",
+          "name": "选中FPS🟦",
+          "type": "FLOAT",
+          "links": [
+            2205
+          ]
+        },
+        {
+          "label": "loaded_frame_count🟦",
+          "name": "选中帧数🟦",
+          "type": "INT"
+        },
+        {
+          "label": "loaded_duration🟦",
+          "name": "选中时长🟦",
+          "type": "FLOAT"
+        },
+        {
+          "label": "loaded_width🟦",
+          "name": "选中宽度🟦",
+          "type": "INT"
+        },
+        {
+          "label": "loaded_height🟦",
+          "name": "选中高度🟦",
+          "type": "INT"
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "8e4d79471bf1952154768e8435a9300077b534fa",
+        "Node name for S&R": "VHS_VideoInfo",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.0.1"
+        },
+        "widget_ue_connectable": {},
+        "ttNbgOverride": {
+          "bgcolor": "#000",
+          "groupcolor": "#444",
+          "color": "#222"
+        }
+      },
+      "widgets_values": {},
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1399,
+      "type": "LoadImage",
+      "pos": [
+        -4985.940621529098,
+        525.2154372484939
+      ],
+      "size": [
+        447.3504638463901,
+        993.392811741608
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "image",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          }
+        },
+        {
+          "label": "upload",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "label": "IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2284
+          ]
+        },
+        {
+          "label": "MASK",
+          "name": "MASK",
+          "type": "MASK"
+        }
+      ],
+      "title": "载入参考图",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.26",
+        "Node name for S&R": "LoadImage",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "image": true,
+            "upload": true
+          },
+          "version": "7.0.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "TT-mote.png",
+        "image"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 1412,
+      "type": "VHS_LoadVideo",
+      "pos": [
+        -5431.084342737938,
+        519.5313569072774
+      ],
+      "size": [
+        400,
+        999.5555555555555
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "批次管理",
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager"
+        },
+        {
+          "label": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE"
+        },
+        {
+          "label": "视频",
+          "name": "video",
+          "type": "COMBO",
+          "widget": {
+            "name": "video"
+          }
+        },
+        {
+          "label": "强制帧率",
+          "name": "force_rate",
+          "type": "FLOAT",
+          "widget": {
+            "name": "force_rate"
+          }
+        },
+        {
+          "label": "自定义宽度",
+          "name": "custom_width",
+          "type": "INT",
+          "widget": {
+            "name": "custom_width"
+          }
+        },
+        {
+          "label": "自定义高度",
+          "name": "custom_height",
+          "type": "INT",
+          "widget": {
+            "name": "custom_height"
+          }
+        },
+        {
+          "label": "帧数读取上限",
+          "name": "frame_load_cap",
+          "type": "INT",
+          "widget": {
+            "name": "frame_load_cap"
+          }
+        },
+        {
+          "label": "跳过前X帧",
+          "name": "skip_first_frames",
+          "type": "INT",
+          "widget": {
+            "name": "skip_first_frames"
+          }
+        },
+        {
+          "label": "间隔",
+          "name": "select_every_nth",
+          "type": "INT",
+          "widget": {
+            "name": "select_every_nth"
+          }
+        },
+        {
+          "label": "格式",
+          "name": "format",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "format"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            2285
+          ]
+        },
+        {
+          "label": "frame_count",
+          "name": "帧计数",
+          "type": "INT",
+          "slot_index": 1,
+          "links": []
+        },
+        {
+          "label": "audio",
+          "name": "音频",
+          "type": "AUDIO",
+          "links": [
+            2204
+          ]
+        },
+        {
+          "label": "video_info",
+          "name": "视频信息",
+          "type": "VHS_VIDEOINFO",
+          "links": [
+            2146
+          ]
+        }
+      ],
+      "title": "载入视频",
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "3a96e87951f498ebcbb6d5bf685f6b0014c8f591",
+        "Node name for S&R": "VHS_LoadVideo",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "custom_height": true,
+            "force_rate": true,
+            "custom_width": true,
+            "select_every_nth": true,
+            "frame_load_cap": true,
+            "format": true,
+            "video": true,
+            "skip_first_frames": true
+          },
+          "version": "7.0.1"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": {
+        "video": "A1.mp4",
+        "force_rate": 16,
+        "custom_width": 0,
+        "custom_height": 0,
+        "frame_load_cap": 161,
+        "skip_first_frames": 0,
+        "select_every_nth": 1,
+        "format": "AnimateDiff",
+        "videopreview": {
+          "paused": false,
+          "hidden": false,
+          "params": {
+            "custom_height": 0,
+            "filename": "A1.mp4",
+            "force_rate": 16,
+            "custom_width": 0,
+            "select_every_nth": 1,
+            "frame_load_cap": 161,
+            "format": "video/mp4",
+            "skip_first_frames": 0,
+            "type": "input"
+          }
+        }
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 1422,
+      "type": "MarkdownNote",
+      "pos": [
+        -6081.198394614872,
+        427.3344132672023
+      ],
+      "size": [
+        561.9808457330628,
+        315.7834034537576
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "说明",
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "# 欢迎使用MMX系列ComfyUI云镜像\n---\n如果本地算力不足，可以点击下面链接一键创建云实例\n## [>>MMX-ComfyUI<<](https://spacehpc.com/image/share/HtGVPODvXOuDVVFZ?inviteCode=46153274)\n\n---\nMMX镜像系列云镜像，工作流实时更新，一键查看\n## [>>最新工作流<<](https://ai.feishu.cn/wiki/Ec0ewH0XIirHYlk9tkmcLdO6nlf?from=from_copylink)"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 1400,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        -4329.176488588598,
+        536.3162570932232
+      ],
+      "size": [
+        375.1007463156179,
+        334
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 2287
+        },
+        {
+          "label": "音频",
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 2204
+        },
+        {
+          "label": "批次管理",
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager"
+        },
+        {
+          "label": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE"
+        },
+        {
+          "label": "帧率",
+          "name": "frame_rate",
+          "type": "FLOAT",
+          "widget": {
+            "name": "frame_rate"
+          },
+          "link": 2205
+        },
+        {
+          "label": "循环次数",
+          "name": "loop_count",
+          "type": "INT",
+          "widget": {
+            "name": "loop_count"
+          }
+        },
+        {
+          "label": "文件名前缀",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "label": "格式",
+          "name": "format",
+          "type": "COMBO",
+          "widget": {
+            "name": "format"
+          }
+        },
+        {
+          "label": "Ping-Pong",
+          "name": "pingpong",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "pingpong"
+          }
+        },
+        {
+          "label": "保存到输出文件夹",
+          "name": "save_output",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "save_output"
+          }
+        },
+        {
+          "label": "保存元数据",
+          "name": "save_metadata",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "save_metadata"
+          },
+          "link": null
+        },
+        {
+          "label": "修剪音频",
+          "name": "trim_to_audio",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "trim_to_audio"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Filenames",
+          "name": "文件名",
+          "type": "VHS_FILENAMES"
+        }
+      ],
+      "title": "保存视频",
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "8e4d79471bf1952154768e8435a9300077b534fa",
+        "Node name for S&R": "VHS_VideoCombine",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "save_output": true,
+            "filename_prefix": true,
+            "loop_count": true,
+            "format": true,
+            "frame_rate": true,
+            "pingpong": true
+          },
+          "version": "7.0.1"
+        },
+        "widget_ue_connectable": {
+          "filename_prefix": true,
+          "frame_rate": true
+        }
+      },
+      "widgets_values": {
+        "frame_rate": 8,
+        "loop_count": 0,
+        "filename_prefix": "video/video-",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "paused": false,
+          "hidden": false,
+          "params": {
+            "score": "0",
+            "filename": "video-_00003-audio.mp4",
+            "workflow": "video-_00003.png",
+            "fullpath": "/mnt/storage/MMX_ComfyUI-output/video/video-_00003-audio.mp4",
+            "format": "video/h264-mp4",
+            "subfolder": "video",
+            "label": "Normal",
+            "type": "output",
+            "frame_rate": 16
+          },
+          "muted": false
+        }
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 1423,
+      "type": "9eedc0b7-9a40-4c7a-88bb-6397c6a07482",
+      "pos": [
+        -4494.696707221129,
+        531.3982443781039
+      ],
+      "size": [
+        140,
+        46
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 2284
+        },
+        {
+          "label": "图像",
+          "name": "image_1",
+          "type": "IMAGE",
+          "link": 2285
+        }
+      ],
+      "outputs": [
+        {
+          "label": "images",
+          "name": "图像",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "label": "image",
+          "name": "图像_1",
+          "type": "IMAGE",
+          "links": [
+            2287
+          ]
+        }
+      ],
+      "properties": {
+        "proxyWidgets": [],
+        "cnr_id": "comfy-core",
+        "ver": "0.7.0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    }
+  ],
+  "links": [
+    [
+      2146,
+      1412,
+      3,
+      1337,
+      0,
+      "VHS_VIDEOINFO"
+    ],
+    [
+      2204,
+      1412,
+      2,
+      1400,
+      1,
+      "AUDIO"
+    ],
+    [
+      2205,
+      1337,
+      5,
+      1400,
+      4,
+      "FLOAT"
+    ],
+    [
+      2284,
+      1399,
+      0,
+      1423,
+      0,
+      "IMAGE"
+    ],
+    [
+      2285,
+      1412,
+      0,
+      1423,
+      1,
+      "IMAGE"
+    ],
+    [
+      2287,
+      1423,
+      1,
+      1400,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 65,
+      "title": "参数设置",
+      "bounding": [
+        -5467.028189156573,
+        399.2479864100165,
+        936.6840034985589,
+        1154.1381961062127
+      ],
+      "color": "#67fee5",
+      "font_size": 50,
+      "flags": {}
+    },
+    {
+      "id": 67,
+      "title": "输出结果",
+      "bounding": [
+        -4500.771848995969,
+        402.69542776567727,
+        1338.5471466382787,
+        1152.0448566130258
+      ],
+      "color": "#ffbd2e",
+      "font_size": 50,
+      "flags": {}
+    }
+  ],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "9eedc0b7-9a40-4c7a-88bb-6397c6a07482",
+        "version": 1,
+        "state": {
+          "lastGroupId": 67,
+          "lastNodeId": 1422,
+          "lastLinkId": 2283,
+          "lastRerouteId": 1
+        },
+        "revision": 0,
+        "config": {},
+        "name": "处理核心",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -2274.2943779059797,
+            1417.425856108201,
+            120,
+            80
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            948.7643804700224,
+            1417.425856108201,
+            120,
+            80
+          ]
+        },
+        "inputs": [
+          {
+            "id": "f33da7cb-c94a-4cbb-80ce-7294cabff73b",
+            "name": "image",
+            "type": "IMAGE",
+            "linkIds": [
+              2268
+            ],
+            "localized_name": "图像",
+            "label": "图像",
+            "pos": [
+              -2174.2943779059797,
+              1437.425856108201
+            ]
+          },
+          {
+            "id": "b48fca20-e1c0-4844-b64b-47712fe16980",
+            "name": "image_1",
+            "type": "IMAGE",
+            "linkIds": [
+              2221
+            ],
+            "localized_name": "图像_1",
+            "label": "图像",
+            "pos": [
+              -2174.2943779059797,
+              1457.425856108201
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "2741e2bd-5ef7-483d-95a1-416549ff677d",
+            "name": "图像",
+            "type": "IMAGE",
+            "linkIds": [
+              2264
+            ],
+            "localized_name": "图像",
+            "label": "images",
+            "pos": [
+              968.7643804700224,
+              1437.425856108201
+            ]
+          },
+          {
+            "id": "5da4290d-40b8-446c-b86a-267b48caa14e",
+            "name": "图像_1",
+            "type": "IMAGE",
+            "linkIds": [
+              2265
+            ],
+            "localized_name": "图像_1",
+            "label": "image",
+            "pos": [
+              968.7643804700224,
+              1457.425856108201
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 1388,
+            "type": "WanVideoAnimateEmbeds",
+            "pos": [
+              -146.45201611905316,
+              1760.5473650424267
+            ],
+            "size": [
+              274.2164001464844,
+              370
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 29,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "vae",
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "WANVAE",
+                "link": 2239
+              },
+              {
+                "label": "CLIP嵌入",
+                "localized_name": "CLIP嵌入",
+                "name": "clip_embeds",
+                "shape": 7,
+                "type": "WANVIDIMAGE_CLIPEMBEDS",
+                "link": 2193
+              },
+              {
+                "label": "参考图像",
+                "localized_name": "参考图像",
+                "name": "ref_images",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 2234
+              },
+              {
+                "label": "姿态图像",
+                "localized_name": "姿态图像",
+                "name": "pose_images",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 2273
+              },
+              {
+                "label": "面部图像",
+                "localized_name": "面部图像",
+                "name": "face_images",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 2272
+              },
+              {
+                "label": "背景图像",
+                "localized_name": "背景图像",
+                "name": "bg_images",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 2269
+              },
+              {
+                "label": "遮罩",
+                "localized_name": "遮罩",
+                "name": "mask",
+                "shape": 7,
+                "type": "MASK",
+                "link": 2270
+              },
+              {
+                "label": "宽",
+                "localized_name": "宽",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 2199
+              },
+              {
+                "label": "高",
+                "localized_name": "高",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 2200
+              },
+              {
+                "label": "帧数",
+                "localized_name": "帧数",
+                "name": "num_frames",
+                "type": "INT",
+                "widget": {
+                  "name": "num_frames"
+                },
+                "link": 2201
+              },
+              {
+                "label": "强制卸载",
+                "localized_name": "强制卸载",
+                "name": "force_offload",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "force_offload"
+                }
+              },
+              {
+                "label": "帧窗口大小",
+                "localized_name": "帧窗口大小",
+                "name": "frame_window_size",
+                "type": "INT",
+                "widget": {
+                  "name": "frame_window_size"
+                }
+              },
+              {
+                "label": "颜色匹配",
+                "localized_name": "颜色匹配",
+                "name": "colormatch",
+                "type": "COMBO",
+                "widget": {
+                  "name": "colormatch"
+                }
+              },
+              {
+                "label": "姿态乘数",
+                "localized_name": "姿态乘数",
+                "name": "pose_strength",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "pose_strength"
+                }
+              },
+              {
+                "label": "面部乘数",
+                "localized_name": "面部乘数",
+                "name": "face_strength",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "face_strength"
+                }
+              },
+              {
+                "label": "分块VAE编码",
+                "localized_name": "分块VAE编码",
+                "name": "tiled_vae",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "tiled_vae"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "image_embeds",
+                "localized_name": "图像嵌入",
+                "name": "图像嵌入",
+                "type": "WANVIDIMAGE_EMBEDS",
+                "links": [
+                  2119
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "761b1d191e50d589465e31dc0d40ff7c59b1b7b0",
+              "Node name for S&R": "WanVideoAnimateEmbeds",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "width": true,
+                  "num_frames": true,
+                  "height": true
+                },
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {
+                "width": true,
+                "num_frames": true,
+                "height": true
+              }
+            },
+            "widgets_values": [
+              832,
+              480,
+              501,
+              false,
+              81,
+              "disabled",
+              1,
+              1,
+              false
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 1403,
+            "type": "GrowMask",
+            "pos": [
+              -938.0814032817086,
+              1222.1102603061086
+            ],
+            "size": [
+              270,
+              82
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 30,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "mask",
+                "localized_name": "遮罩",
+                "name": "mask",
+                "type": "MASK",
+                "link": 2209
+              },
+              {
+                "label": "expand",
+                "localized_name": "扩展",
+                "name": "expand",
+                "type": "INT",
+                "widget": {
+                  "name": "expand"
+                }
+              },
+              {
+                "label": "tapered_corners",
+                "localized_name": "倒角",
+                "name": "tapered_corners",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "tapered_corners"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "MASK",
+                "localized_name": "遮罩",
+                "name": "MASK",
+                "type": "MASK",
+                "links": [
+                  2168
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.59",
+              "Node name for S&R": "GrowMask",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "expand": true,
+                  "tapered_corners": true
+                },
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {
+                "expand": true
+              },
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              15,
+              true
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1365,
+            "type": "OnnxDetectionModelLoader",
+            "pos": [
+              -2035.0722145763937,
+              1212.5794003599349
+            ],
+            "size": [
+              292.8853454589844,
+              106
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "ViTPose模型",
+                "localized_name": "ViTPose模型",
+                "name": "vitpose_model",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vitpose_model"
+                }
+              },
+              {
+                "label": "YOLO模型",
+                "localized_name": "YOLO模型",
+                "name": "yolo_model",
+                "type": "COMBO",
+                "widget": {
+                  "name": "yolo_model"
+                }
+              },
+              {
+                "label": "ONNX设备",
+                "localized_name": "ONNX设备",
+                "name": "onnx_device",
+                "type": "COMBO",
+                "widget": {
+                  "name": "onnx_device"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "model",
+                "localized_name": "模型",
+                "name": "模型",
+                "type": "POSEMODEL",
+                "links": [
+                  2187
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanAnimatePreprocess",
+              "ver": "e45daff12a038bbe256763b358b7f6dab5026136",
+              "Node name for S&R": "OnnxDetectionModelLoader",
+              "aux_id": "kijai/ComfyUI-WanAnimatePreprocess",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              "vitpose-l-wholebody.onnx",
+              "yolov10m.onnx",
+              "CUDAExecutionProvider"
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1294,
+            "type": "WanVideoDecode",
+            "pos": [
+              556.7879626040315,
+              1771.3169367064731
+            ],
+            "size": [
+              280.3896179199219,
+              198
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 13,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "vae",
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "WANVAE",
+                "link": 2240
+              },
+              {
+                "label": "样本",
+                "localized_name": "样本",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 2123
+              },
+              {
+                "label": "启用VAE分块",
+                "localized_name": "启用VAE分块",
+                "name": "enable_vae_tiling",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "enable_vae_tiling"
+                }
+              },
+              {
+                "label": "分块宽度",
+                "localized_name": "分块宽度",
+                "name": "tile_x",
+                "type": "INT",
+                "widget": {
+                  "name": "tile_x"
+                }
+              },
+              {
+                "label": "分块高度",
+                "localized_name": "分块高度",
+                "name": "tile_y",
+                "type": "INT",
+                "widget": {
+                  "name": "tile_y"
+                }
+              },
+              {
+                "label": "分块步进X",
+                "localized_name": "分块步进X",
+                "name": "tile_stride_x",
+                "type": "INT",
+                "widget": {
+                  "name": "tile_stride_x"
+                }
+              },
+              {
+                "label": "分块步进Y",
+                "localized_name": "分块步进Y",
+                "name": "tile_stride_y",
+                "type": "INT",
+                "widget": {
+                  "name": "tile_stride_y"
+                }
+              },
+              {
+                "label": "归一化",
+                "localized_name": "归一化",
+                "name": "normalization",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "normalization"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "images",
+                "localized_name": "图像",
+                "name": "图像",
+                "type": "IMAGE",
+                "slot_index": 0,
+                "links": [
+                  2175
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+              "Node name for S&R": "WanVideoDecode",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              false,
+              272,
+              272,
+              144,
+              128,
+              "default"
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 1300,
+            "type": "ImageConcatMulti",
+            "pos": [
+              569.9875738623571,
+              2182.5360090745753
+            ],
+            "size": [
+              270,
+              150
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 15,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "图像_1",
+                "localized_name": "图像_1",
+                "name": "image_1",
+                "type": "IMAGE",
+                "link": 2251
+              },
+              {
+                "label": "图像_2",
+                "localized_name": "图像_2",
+                "name": "image_2",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 2266
+              },
+              {
+                "label": "输入数量",
+                "localized_name": "输入数量",
+                "name": "inputcount",
+                "type": "INT",
+                "widget": {
+                  "name": "inputcount"
+                }
+              },
+              {
+                "label": "方向",
+                "localized_name": "方向",
+                "name": "direction",
+                "type": "COMBO",
+                "widget": {
+                  "name": "direction"
+                }
+              },
+              {
+                "label": "匹配尺寸",
+                "localized_name": "匹配尺寸",
+                "name": "match_image_size",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "match_image_size"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "images",
+                "localized_name": "图像",
+                "name": "图像",
+                "type": "IMAGE",
+                "links": [
+                  2264
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-kjnodes",
+              "ver": "468fcc86f0b29e79a8510e8239eb15714d6747a6",
+              "Node name for S&R": "ImageConcatMulti",
+              "aux_id": "kijai/ComfyUI-KJNodes",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              2,
+              "right",
+              true,
+              null
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 1293,
+            "type": "WanVideoSampler",
+            "pos": [
+              204.96253922604595,
+              1754.5705140660461
+            ],
+            "size": [
+              329.90191650390625,
+              690
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 12,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "model",
+                "type": "WANVIDEOMODEL",
+                "link": 2274
+              },
+              {
+                "label": "图像嵌入",
+                "localized_name": "图像嵌入",
+                "name": "image_embeds",
+                "type": "WANVIDIMAGE_EMBEDS",
+                "link": 2119
+              },
+              {
+                "label": "文本嵌入",
+                "localized_name": "文本嵌入",
+                "name": "text_embeds",
+                "shape": 7,
+                "type": "WANVIDEOTEXTEMBEDS",
+                "link": 2120
+              },
+              {
+                "label": "样本",
+                "localized_name": "样本",
+                "name": "samples",
+                "shape": 7,
+                "type": "LATENT"
+              },
+              {
+                "label": "feta参数",
+                "localized_name": "feta参数",
+                "name": "feta_args",
+                "shape": 7,
+                "type": "FETAARGS"
+              },
+              {
+                "label": "上下文选项",
+                "localized_name": "上下文选项",
+                "name": "context_options",
+                "shape": 7,
+                "type": "WANVIDCONTEXT"
+              },
+              {
+                "label": "缓存参数",
+                "localized_name": "缓存参数",
+                "name": "cache_args",
+                "shape": 7,
+                "type": "CACHEARGS"
+              },
+              {
+                "label": "flowedit参数",
+                "localized_name": "flowedit参数",
+                "name": "flowedit_args",
+                "shape": 7,
+                "type": "FLOWEDITARGS"
+              },
+              {
+                "label": "slg参数",
+                "localized_name": "slg参数",
+                "name": "slg_args",
+                "shape": 7,
+                "type": "SLGARGS"
+              },
+              {
+                "label": "循环参数",
+                "localized_name": "循环参数",
+                "name": "loop_args",
+                "shape": 7,
+                "type": "LOOPARGS"
+              },
+              {
+                "label": "实验参数",
+                "localized_name": "实验参数",
+                "name": "experimental_args",
+                "shape": 7,
+                "type": "EXPERIMENTALARGS"
+              },
+              {
+                "label": "sigma值",
+                "localized_name": "sigma值",
+                "name": "sigmas",
+                "shape": 7,
+                "type": "SIGMAS"
+              },
+              {
+                "label": "unianimate姿势",
+                "localized_name": "unianimate姿势",
+                "name": "unianimate_poses",
+                "shape": 7,
+                "type": "UNIANIMATE_POSE"
+              },
+              {
+                "label": "fantasytalking嵌入",
+                "localized_name": "fantasytalking嵌入",
+                "name": "fantasytalking_embeds",
+                "shape": 7,
+                "type": "FANTASYTALKING_EMBEDS"
+              },
+              {
+                "label": "uni3c嵌入",
+                "localized_name": "uni3c嵌入",
+                "name": "uni3c_embeds",
+                "shape": 7,
+                "type": "UNI3C_EMBEDS"
+              },
+              {
+                "label": "multitalk嵌入",
+                "localized_name": "multitalk嵌入",
+                "name": "multitalk_embeds",
+                "shape": 7,
+                "type": "MULTITALK_EMBEDS"
+              },
+              {
+                "label": "freeinit参数",
+                "localized_name": "freeinit参数",
+                "name": "freeinit_args",
+                "shape": 7,
+                "type": "FREEINITARGS"
+              },
+              {
+                "label": "步数",
+                "localized_name": "步数",
+                "name": "steps",
+                "type": "INT",
+                "widget": {
+                  "name": "steps"
+                }
+              },
+              {
+                "label": "引导系数",
+                "localized_name": "引导系数",
+                "name": "cfg",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "cfg"
+                }
+              },
+              {
+                "label": "偏移",
+                "localized_name": "偏移",
+                "name": "shift",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "shift"
+                }
+              },
+              {
+                "label": "随机种子",
+                "localized_name": "随机种子",
+                "name": "seed",
+                "type": "INT",
+                "widget": {
+                  "name": "seed"
+                },
+                "link": null
+              },
+              {
+                "label": "强制卸载",
+                "localized_name": "强制卸载",
+                "name": "force_offload",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "force_offload"
+                }
+              },
+              {
+                "label": "调度器",
+                "localized_name": "调度器",
+                "name": "scheduler",
+                "type": "COMBO",
+                "widget": {
+                  "name": "scheduler"
+                }
+              },
+              {
+                "label": "riflex频率索引",
+                "localized_name": "riflex频率索引",
+                "name": "riflex_freq_index",
+                "type": "INT",
+                "widget": {
+                  "name": "riflex_freq_index"
+                }
+              },
+              {
+                "label": "降噪强度",
+                "localized_name": "降噪强度",
+                "name": "denoise_strength",
+                "shape": 7,
+                "type": "FLOAT",
+                "widget": {
+                  "name": "denoise_strength"
+                }
+              },
+              {
+                "label": "批次引导系数",
+                "localized_name": "批次引导系数",
+                "name": "batched_cfg",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "batched_cfg"
+                }
+              },
+              {
+                "label": "rope函数",
+                "localized_name": "rope函数",
+                "name": "rope_function",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "rope_function"
+                }
+              },
+              {
+                "label": "开始步",
+                "localized_name": "开始步",
+                "name": "start_step",
+                "shape": 7,
+                "type": "INT",
+                "widget": {
+                  "name": "start_step"
+                }
+              },
+              {
+                "label": "结束步",
+                "localized_name": "结束步",
+                "name": "end_step",
+                "shape": 7,
+                "type": "INT",
+                "widget": {
+                  "name": "end_step"
+                }
+              },
+              {
+                "label": "为样本添加噪声",
+                "localized_name": "为样本添加噪声",
+                "name": "add_noise_to_samples",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "add_noise_to_samples"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "samples",
+                "localized_name": "样本",
+                "name": "样本",
+                "type": "LATENT",
+                "slot_index": 0,
+                "links": [
+                  2123
+                ]
+              },
+              {
+                "label": "denoised_samples",
+                "localized_name": "降噪样本",
+                "name": "降噪样本",
+                "type": "LATENT"
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+              "Node name for S&R": "WanVideoSampler",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {
+                "seed": true
+              },
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              4,
+              1,
+              5,
+              459763940244583,
+              "randomize",
+              true,
+              "dpm++_sde",
+              0,
+              1,
+              "",
+              "comfy",
+              0,
+              -1,
+              false
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 1359,
+            "type": "ImageFromBatch",
+            "pos": [
+              -2057.5621886416498,
+              511.44147964340203
+            ],
+            "size": [
+              210,
+              82
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 17,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "image",
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 2247
+              },
+              {
+                "label": "batch_index",
+                "localized_name": "批次索引",
+                "name": "batch_index",
+                "type": "INT",
+                "widget": {
+                  "name": "batch_index"
+                }
+              },
+              {
+                "label": "length",
+                "localized_name": "长度",
+                "name": "length",
+                "type": "INT",
+                "widget": {
+                  "name": "length"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "IMAGE",
+                "localized_name": "图像",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  2158
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.59",
+              "Node name for S&R": "ImageFromBatch",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "length": true,
+                  "batch_index": true
+                },
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              0,
+              1
+            ],
+            "color": "#332922",
+            "bgcolor": "#593930"
+          },
+          {
+            "id": 1377,
+            "type": "GetImageSizeAndCount",
+            "pos": [
+              564.221200578977,
+              2034.3559862710047
+            ],
+            "size": [
+              277.20001220703125,
+              86
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 25,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 2175
+              }
+            ],
+            "outputs": [
+              {
+                "label": "image",
+                "localized_name": "图像",
+                "name": "图像",
+                "type": "IMAGE",
+                "slot_index": 0,
+                "links": [
+                  2265,
+                  2266
+                ]
+              },
+              {
+                "label": "576 width",
+                "localized_name": "宽度",
+                "name": "宽度",
+                "type": "INT"
+              },
+              {
+                "label": "1024 height",
+                "localized_name": "高度",
+                "name": "高度",
+                "type": "INT"
+              },
+              {
+                "label": "161 count",
+                "localized_name": "数量",
+                "name": "数量",
+                "type": "INT"
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-kjnodes",
+              "ver": "36f6fdd7d4c393675ac622bd300ef667ee65d8b8",
+              "Node name for S&R": "GetImageSizeAndCount",
+              "aux_id": "kijai/ComfyUI-KJNodes",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 1299,
+            "type": "ImageResizeKJv2",
+            "pos": [
+              -1217.9345078144233,
+              522.4420183844671
+            ],
+            "size": [
+              270,
+              336.0000305175781
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 14,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 2268
+              },
+              {
+                "label": "遮罩",
+                "localized_name": "遮罩",
+                "name": "mask",
+                "shape": 7,
+                "type": "MASK"
+              },
+              {
+                "label": "宽度",
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 2281
+              },
+              {
+                "label": "高度",
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 2282
+              },
+              {
+                "label": "缩放方法",
+                "localized_name": "缩放方法",
+                "name": "upscale_method",
+                "type": "COMBO",
+                "widget": {
+                  "name": "upscale_method"
+                }
+              },
+              {
+                "label": "固定宽高比",
+                "localized_name": "固定宽高比",
+                "name": "keep_proportion",
+                "type": "COMBO",
+                "widget": {
+                  "name": "keep_proportion"
+                }
+              },
+              {
+                "label": "填充颜色",
+                "localized_name": "填充颜色",
+                "name": "pad_color",
+                "type": "STRING",
+                "widget": {
+                  "name": "pad_color"
+                }
+              },
+              {
+                "label": "裁剪位置",
+                "localized_name": "裁剪位置",
+                "name": "crop_position",
+                "type": "COMBO",
+                "widget": {
+                  "name": "crop_position"
+                }
+              },
+              {
+                "label": "因数",
+                "localized_name": "因数",
+                "name": "divisible_by",
+                "type": "INT",
+                "widget": {
+                  "name": "divisible_by"
+                }
+              },
+              {
+                "label": "设备",
+                "localized_name": "设备",
+                "name": "device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "IMAGE",
+                "localized_name": "图像",
+                "name": "图像",
+                "type": "IMAGE",
+                "links": [
+                  2173,
+                  2233,
+                  2234
+                ]
+              },
+              {
+                "label": "width",
+                "localized_name": "宽度",
+                "name": "宽度",
+                "type": "INT",
+                "links": []
+              },
+              {
+                "label": "height",
+                "localized_name": "高度",
+                "name": "高度",
+                "type": "INT",
+                "links": []
+              },
+              {
+                "label": "mask",
+                "localized_name": "遮罩",
+                "name": "遮罩",
+                "type": "MASK"
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-kjnodes",
+              "ver": "468fcc86f0b29e79a8510e8239eb15714d6747a6",
+              "Node name for S&R": "ImageResizeKJv2",
+              "aux_id": "kijai/ComfyUI-KJNodes",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "width": true,
+                  "height": true
+                },
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {
+                "width": true,
+                "height": true
+              },
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              1024,
+              1024,
+              "lanczos",
+              "pad_edge_pixel",
+              "0, 0, 0",
+              "top",
+              16,
+              "cpu"
+            ],
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 1373,
+            "type": "PreviewImage",
+            "pos": [
+              -908.4083462626165,
+              525.4271674600692
+            ],
+            "size": [
+              210,
+              290.8037109375
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 23,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "images",
+                "localized_name": "图像",
+                "name": "images",
+                "type": "IMAGE",
+                "link": 2173
+              }
+            ],
+            "outputs": [],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.59",
+              "Node name for S&R": "PreviewImage",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [],
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 1384,
+            "type": "PoseAndFaceDetection",
+            "pos": [
+              -2037.648334298635,
+              1404.6247809768831
+            ],
+            "size": [
+              300,
+              186
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 28,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "model",
+                "type": "POSEMODEL",
+                "link": 2187
+              },
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "images",
+                "type": "IMAGE",
+                "link": 2261
+              },
+              {
+                "label": "重定向图像",
+                "localized_name": "重定向图像",
+                "name": "retarget_image",
+                "shape": 7,
+                "type": "IMAGE"
+              },
+              {
+                "label": "宽度",
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 2275
+              },
+              {
+                "label": "高度",
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 2277
+              },
+              {
+                "label": "reference_image",
+                "name": "reference_image",
+                "shape": 7,
+                "type": "IMAGE"
+              }
+            ],
+            "outputs": [
+              {
+                "label": "pose_data",
+                "localized_name": "姿态数据",
+                "name": "姿态数据",
+                "type": "POSEDATA",
+                "links": [
+                  2182
+                ]
+              },
+              {
+                "label": "face_images",
+                "localized_name": "面部图像",
+                "name": "面部图像",
+                "type": "IMAGE",
+                "links": [
+                  2272
+                ]
+              },
+              {
+                "label": "key_frame_body_points",
+                "localized_name": "关键帧身体点",
+                "name": "关键帧身体点",
+                "type": "STRING",
+                "links": [
+                  2267
+                ]
+              },
+              {
+                "label": "bboxes",
+                "localized_name": "边界框",
+                "name": "边界框",
+                "type": "BBOX"
+              },
+              {
+                "localized_name": "面部边界框",
+                "name": "面部边界框",
+                "type": "BBOX,",
+                "links": null
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanAnimatePreprocess",
+              "ver": "1a35b81a418bbba093356ad19b19bf2a76a24f4e",
+              "Node name for S&R": "PoseAndFaceDetection",
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              832,
+              480,
+              0
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1381,
+            "type": "DrawViTPose",
+            "pos": [
+              -1645.626392903544,
+              1218.366381409601
+            ],
+            "size": [
+              270,
+              178
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 27,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "姿态数据",
+                "localized_name": "姿态数据",
+                "name": "pose_data",
+                "type": "POSEDATA",
+                "link": 2182
+              },
+              {
+                "label": "宽度",
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 2276
+              },
+              {
+                "label": "高度",
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 2278
+              },
+              {
+                "label": "重定向填充",
+                "localized_name": "重定向填充",
+                "name": "retarget_padding",
+                "type": "INT",
+                "widget": {
+                  "name": "retarget_padding"
+                }
+              },
+              {
+                "label": "身体线条宽度",
+                "localized_name": "身体线条宽度",
+                "name": "body_stick_width",
+                "type": "INT",
+                "widget": {
+                  "name": "body_stick_width"
+                }
+              },
+              {
+                "label": "手部线条宽度",
+                "localized_name": "手部线条宽度",
+                "name": "hand_stick_width",
+                "type": "INT",
+                "widget": {
+                  "name": "hand_stick_width"
+                }
+              },
+              {
+                "label": "绘制头部",
+                "localized_name": "绘制头部",
+                "name": "draw_head",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "draw_head"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "pose_images",
+                "localized_name": "姿态图像",
+                "name": "姿态图像",
+                "type": "IMAGE",
+                "links": [
+                  2273
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanAnimatePreprocess",
+              "ver": "1a35b81a418bbba093356ad19b19bf2a76a24f4e",
+              "Node name for S&R": "DrawViTPose",
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              },
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              832,
+              480,
+              16,
+              -1,
+              -1,
+              "True"
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1367,
+            "type": "DownloadAndLoadSAM2Model",
+            "pos": [
+              -1292.8968191629579,
+              1223.2329258392458
+            ],
+            "size": [
+              270,
+              130
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "model",
+                "type": "COMBO",
+                "widget": {
+                  "name": "model"
+                }
+              },
+              {
+                "label": "分割框架",
+                "localized_name": "分割框架",
+                "name": "segmentor",
+                "type": "COMBO",
+                "widget": {
+                  "name": "segmentor"
+                }
+              },
+              {
+                "label": "设备",
+                "localized_name": "设备",
+                "name": "device",
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                }
+              },
+              {
+                "label": "精度",
+                "localized_name": "精度",
+                "name": "precision",
+                "type": "COMBO",
+                "widget": {
+                  "name": "precision"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "sam2_model",
+                "localized_name": "SAM2",
+                "name": "SAM2",
+                "type": "SAM2MODEL",
+                "links": [
+                  2165
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-segment-anything-2",
+              "ver": "c59676b008a76237002926f684d0ca3a9b29ac54",
+              "Node name for S&R": "DownloadAndLoadSAM2Model",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              "sam2_hiera_base_plus.safetensors",
+              "video",
+              "cuda",
+              "fp16"
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1368,
+            "type": "BlockifyMask",
+            "pos": [
+              -932.8134100782174,
+              1370.7629729932662
+            ],
+            "size": [
+              270,
+              82
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 21,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "masks",
+                "localized_name": "masks",
+                "name": "masks",
+                "type": "MASK",
+                "link": 2168
+              },
+              {
+                "label": "block_size",
+                "localized_name": "block_size",
+                "name": "block_size",
+                "type": "INT",
+                "widget": {
+                  "name": "block_size"
+                }
+              },
+              {
+                "label": "device",
+                "localized_name": "device",
+                "name": "device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "mask",
+                "localized_name": "mask",
+                "name": "mask",
+                "type": "MASK",
+                "links": [
+                  2162,
+                  2270
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-kjnodes",
+              "ver": "00da1910634fbf314d407608efb281ae6f7f1ba2",
+              "Node name for S&R": "BlockifyMask",
+              "aux_id": "kijai/ComfyUI-KJNodes",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              32,
+              "cpu"
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1364,
+            "type": "ResizeMask",
+            "pos": [
+              -627.4800094295775,
+              1201.1154025771607
+            ],
+            "size": [
+              315,
+              194
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 19,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "遮罩",
+                "localized_name": "遮罩",
+                "name": "mask",
+                "type": "MASK",
+                "link": 2162
+              },
+              {
+                "label": "宽度",
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 2279
+              },
+              {
+                "label": "高度",
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 2280
+              },
+              {
+                "label": "固定宽高比",
+                "localized_name": "固定宽高比",
+                "name": "keep_proportions",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "keep_proportions"
+                }
+              },
+              {
+                "label": "高级插值",
+                "localized_name": "高级插值",
+                "name": "upscale_method",
+                "type": "COMBO",
+                "widget": {
+                  "name": "upscale_method"
+                }
+              },
+              {
+                "label": "裁剪",
+                "localized_name": "裁剪",
+                "name": "crop",
+                "type": "COMBO",
+                "widget": {
+                  "name": "crop"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "mask",
+                "localized_name": "遮罩",
+                "name": "遮罩",
+                "type": "MASK",
+                "links": [
+                  2161
+                ]
+              },
+              {
+                "label": "width",
+                "localized_name": "宽度",
+                "name": "宽度",
+                "type": "INT"
+              },
+              {
+                "label": "height",
+                "localized_name": "高度",
+                "name": "高度",
+                "type": "INT"
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-kjnodes",
+              "ver": "eeb797736bf96fe440d8266ff155007fdeba5665",
+              "Node name for S&R": "ResizeMask",
+              "aux_id": "kijai/ComfyUI-KJNodes",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "keep_proportions": true,
+                  "width": true,
+                  "upscale_method": true,
+                  "crop": true,
+                  "height": true
+                },
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {
+                "width": true,
+                "height": true
+              },
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              512,
+              512,
+              false,
+              "nearest-exact",
+              "disabled"
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1375,
+            "type": "easy clearCacheAll",
+            "pos": [
+              -454.8494409122855,
+              1453.327863940966
+            ],
+            "size": [
+              140,
+              26
+            ],
+            "flags": {
+              "collapsed": false,
+              "pinned": true
+            },
+            "order": 24,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "输入任何",
+                "localized_name": "输入任何",
+                "name": "anything",
+                "type": "*",
+                "link": 2174
+              }
+            ],
+            "outputs": [
+              {
+                "label": "output",
+                "localized_name": "输出",
+                "name": "输出",
+                "type": "*",
+                "links": [
+                  2170
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-easy-use",
+              "ver": "34882bca101fdc6b0a4697cf60e27b18bf88dcb0",
+              "Node name for S&R": "easy clearCacheAll",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1363,
+            "type": "easy cleanGpuUsed",
+            "pos": [
+              -636.206314982117,
+              1452.5910329080766
+            ],
+            "size": [
+              157.38925170898438,
+              26
+            ],
+            "flags": {
+              "collapsed": false,
+              "pinned": true
+            },
+            "order": 18,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "输入任何",
+                "localized_name": "输入任何",
+                "name": "anything",
+                "type": "*",
+                "link": 2161
+              }
+            ],
+            "outputs": [
+              {
+                "label": "output",
+                "localized_name": "输出",
+                "name": "输出",
+                "type": "*",
+                "links": [
+                  2174
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-easy-use",
+              "ver": "34882bca101fdc6b0a4697cf60e27b18bf88dcb0",
+              "Node name for S&R": "easy cleanGpuUsed",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1370,
+            "type": "DrawMaskOnImage",
+            "pos": [
+              -622.7132400099266,
+              1528.9797961031347
+            ],
+            "size": [
+              306.5492152781162,
+              102
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 22,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "image",
+                "localized_name": "image",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 2250
+              },
+              {
+                "label": "mask",
+                "localized_name": "mask",
+                "name": "mask",
+                "type": "MASK",
+                "link": 2170
+              },
+              {
+                "label": "color",
+                "localized_name": "color",
+                "name": "color",
+                "type": "STRING",
+                "widget": {
+                  "name": "color"
+                }
+              },
+              {
+                "label": "device",
+                "localized_name": "device",
+                "name": "device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "images",
+                "localized_name": "images",
+                "name": "images",
+                "type": "IMAGE",
+                "links": [
+                  2269
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-kjnodes",
+              "ver": "623b5913dc7f240fd8b26422e99f8849a21c5473",
+              "Node name for S&R": "DrawMaskOnImage",
+              "aux_id": "kijai/ComfyUI-KJNodes",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              "0,0,0",
+              "cpu"
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1415,
+            "type": "WanVideoModelLoader",
+            "pos": [
+              -1590.232369924937,
+              1749.9013821629928
+            ],
+            "size": [
+              467.0990069803304,
+              318.81219239069674
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "编译参数",
+                "localized_name": "编译参数",
+                "name": "compile_args",
+                "shape": 7,
+                "type": "WANCOMPILEARGS"
+              },
+              {
+                "label": "块交换参数",
+                "localized_name": "块交换参数",
+                "name": "block_swap_args",
+                "shape": 7,
+                "type": "BLOCKSWAPARGS"
+              },
+              {
+                "label": "lora",
+                "localized_name": "lora",
+                "name": "lora",
+                "shape": 7,
+                "type": "WANVIDLORA"
+              },
+              {
+                "label": "显存管理参数",
+                "localized_name": "显存管理参数",
+                "name": "vram_management_args",
+                "shape": 7,
+                "type": "VRAM_MANAGEMENTARGS"
+              },
+              {
+                "label": "额外模型",
+                "localized_name": "额外模型",
+                "name": "extra_model",
+                "shape": 7,
+                "type": "VACEPATH"
+              },
+              {
+                "label": "FantasyTalking模型",
+                "localized_name": "FantasyTalking模型",
+                "name": "fantasytalking_model",
+                "shape": 7,
+                "type": "FANTASYTALKINGMODEL"
+              },
+              {
+                "label": "Multitalk模型",
+                "localized_name": "Multitalk模型",
+                "name": "multitalk_model",
+                "shape": 7,
+                "type": "MULTITALKMODEL"
+              },
+              {
+                "label": "FantasyPortrait模型",
+                "localized_name": "FantasyPortrait模型",
+                "name": "fantasyportrait_model",
+                "shape": 7,
+                "type": "FANTASYPORTRAITMODEL"
+              },
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "model",
+                "type": "COMBO",
+                "widget": {
+                  "name": "model"
+                }
+              },
+              {
+                "label": "基础精度",
+                "localized_name": "基础精度",
+                "name": "base_precision",
+                "type": "COMBO",
+                "widget": {
+                  "name": "base_precision"
+                }
+              },
+              {
+                "label": "量化",
+                "localized_name": "量化",
+                "name": "quantization",
+                "type": "COMBO",
+                "widget": {
+                  "name": "quantization"
+                }
+              },
+              {
+                "label": "加载设备",
+                "localized_name": "加载设备",
+                "name": "load_device",
+                "type": "COMBO",
+                "widget": {
+                  "name": "load_device"
+                }
+              },
+              {
+                "label": "注意力模式",
+                "localized_name": "注意力模式",
+                "name": "attention_mode",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "attention_mode"
+                }
+              },
+              {
+                "label": "RMS归一化函数",
+                "localized_name": "RMS归一化函数",
+                "name": "rms_norm_function",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "rms_norm_function"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "model",
+                "localized_name": "模型",
+                "name": "模型",
+                "type": "WANVIDEOMODEL",
+                "slot_index": 0,
+                "links": [
+                  2217
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+              "Node name for S&R": "WanVideoModelLoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {}
+            },
+            "widgets_values": [
+              "Wan2_2-Animate-14B_fp8_scaled_e4m3fn_KJ_v2.safetensors",
+              "fp16_fast",
+              "disabled",
+              "offload_device",
+              "sageattn",
+              "default"
+            ],
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 1416,
+            "type": "WanVideoLoraSelectMulti",
+            "pos": [
+              -1581.4642061769623,
+              2120.933258916054
+            ],
+            "size": [
+              459.8591161125271,
+              342
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "先前LoRA",
+                "localized_name": "先前LoRA",
+                "name": "prev_lora",
+                "shape": 7,
+                "type": "WANVIDLORA"
+              },
+              {
+                "label": "块",
+                "localized_name": "块",
+                "name": "blocks",
+                "shape": 7,
+                "type": "SELECTEDBLOCKS"
+              },
+              {
+                "label": "lora_0",
+                "localized_name": "lora_0",
+                "name": "lora_0",
+                "type": "COMBO",
+                "widget": {
+                  "name": "lora_0"
+                }
+              },
+              {
+                "label": "强度_0",
+                "localized_name": "强度_0",
+                "name": "strength_0",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength_0"
+                }
+              },
+              {
+                "label": "lora_1",
+                "localized_name": "lora_1",
+                "name": "lora_1",
+                "type": "COMBO",
+                "widget": {
+                  "name": "lora_1"
+                }
+              },
+              {
+                "label": "强度_1",
+                "localized_name": "强度_1",
+                "name": "strength_1",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength_1"
+                }
+              },
+              {
+                "label": "lora_2",
+                "localized_name": "lora_2",
+                "name": "lora_2",
+                "type": "COMBO",
+                "widget": {
+                  "name": "lora_2"
+                }
+              },
+              {
+                "label": "强度_2",
+                "localized_name": "强度_2",
+                "name": "strength_2",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength_2"
+                }
+              },
+              {
+                "label": "lora_3",
+                "localized_name": "lora_3",
+                "name": "lora_3",
+                "type": "COMBO",
+                "widget": {
+                  "name": "lora_3"
+                }
+              },
+              {
+                "label": "强度_3",
+                "localized_name": "强度_3",
+                "name": "strength_3",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength_3"
+                }
+              },
+              {
+                "label": "lora_4",
+                "localized_name": "lora_4",
+                "name": "lora_4",
+                "type": "COMBO",
+                "widget": {
+                  "name": "lora_4"
+                }
+              },
+              {
+                "label": "强度_4",
+                "localized_name": "强度_4",
+                "name": "strength_4",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength_4"
+                }
+              },
+              {
+                "label": "低内存加载",
+                "localized_name": "低内存加载",
+                "name": "low_mem_load",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "low_mem_load"
+                }
+              },
+              {
+                "label": "合并LoRAs",
+                "localized_name": "合并LoRAs",
+                "name": "merge_loras",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "merge_loras"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "lora",
+                "localized_name": "lora",
+                "name": "lora",
+                "type": "WANVIDLORA",
+                "links": [
+                  2218
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "b2c8cf969fcf60a38884ea2c29af177ae1f28b29",
+              "Node name for S&R": "WanVideoLoraSelectMulti",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {},
+                "version": "7.1"
+              },
+              "widget_ue_connectable": {
+                "strength_0": true,
+                "strength_1": true,
+                "strength_4": true,
+                "strength_2": true,
+                "strength_3": true,
+                "lora_1": true,
+                "lora_2": true,
+                "lora_3": true,
+                "lora_4": true,
+                "low_mem_load": true,
+                "merge_loras": true,
+                "lora_0": true
+              }
+            },
+            "widgets_values": [
+              "WanAnimate_relight_lora_fp16.safetensors",
+              1,
+              "Wan2.2-Lightning_I2V-A14B-4steps-lora_LOW_fp16.safetensors",
+              1,
+              "FastWan_T2V_14B_480p_lora_rank_128_bf16.safetensors",
+              0.5000000000000001,
+              "none",
+              0.5000000000000001,
+              "none",
+              0.5,
+              true,
+              false
+            ],
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 1297,
+            "type": "WanVideoSetBlockSwap",
+            "pos": [
+              -1049.6706818133102,
+              1865.5466900054391
+            ],
+            "size": [
+              208.0845703125,
+              46
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 11,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "model",
+                "type": "WANVIDEOMODEL",
+                "link": 2126
+              },
+              {
+                "label": "block_swap参数",
+                "localized_name": "block_swap参数",
+                "name": "block_swap_args",
+                "shape": 7,
+                "type": "BLOCKSWAPARGS",
+                "link": 2127
+              }
+            ],
+            "outputs": [
+              {
+                "label": "model",
+                "localized_name": "模型",
+                "name": "模型",
+                "type": "WANVIDEOMODEL",
+                "links": [
+                  2274
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+              "Node name for S&R": "WanVideoSetBlockSwap",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {}
+            },
+            "widgets_values": [],
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 1298,
+            "type": "WanVideoBlockSwap",
+            "pos": [
+              -2012.0163046155017,
+              2099.7016739615738
+            ],
+            "size": [
+              389.206067812215,
+              202
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 4,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "交换块数",
+                "localized_name": "交换块数",
+                "name": "blocks_to_swap",
+                "type": "INT",
+                "widget": {
+                  "name": "blocks_to_swap"
+                }
+              },
+              {
+                "label": "卸载图像嵌入",
+                "localized_name": "卸载图像嵌入",
+                "name": "offload_img_emb",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "offload_img_emb"
+                }
+              },
+              {
+                "label": "卸载文本嵌入",
+                "localized_name": "卸载文本嵌入",
+                "name": "offload_txt_emb",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "offload_txt_emb"
+                }
+              },
+              {
+                "label": "使用非阻塞内存传输卸载",
+                "localized_name": "使用非阻塞内存传输卸载",
+                "name": "use_non_blocking",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "use_non_blocking"
+                }
+              },
+              {
+                "label": "交换VACE块数",
+                "localized_name": "交换VACE块数",
+                "name": "vace_blocks_to_swap",
+                "shape": 7,
+                "type": "INT",
+                "widget": {
+                  "name": "vace_blocks_to_swap"
+                }
+              },
+              {
+                "label": "预取块数",
+                "localized_name": "预取块数",
+                "name": "prefetch_blocks",
+                "shape": 7,
+                "type": "INT",
+                "widget": {
+                  "name": "prefetch_blocks"
+                }
+              },
+              {
+                "label": "启用块交换调试日志",
+                "localized_name": "启用块交换调试日志",
+                "name": "block_swap_debug",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "block_swap_debug"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "block_swap_args",
+                "localized_name": "块交换参数",
+                "name": "块交换参数",
+                "type": "BLOCKSWAPARGS",
+                "links": [
+                  2127
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+              "Node name for S&R": "WanVideoBlockSwap",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {}
+            },
+            "widgets_values": [
+              25,
+              false,
+              false,
+              true,
+              0,
+              1,
+              false
+            ],
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 1295,
+            "type": "WanVideoTorchCompileSettings",
+            "pos": [
+              -2017.3399128911644,
+              1771.390274758667
+            ],
+            "size": [
+              390.5999755859375,
+              250
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 5,
+            "mode": 4,
+            "inputs": [
+              {
+                "label": "后端",
+                "localized_name": "后端",
+                "name": "backend",
+                "type": "COMBO",
+                "widget": {
+                  "name": "backend"
+                }
+              },
+              {
+                "label": "全图模式",
+                "localized_name": "全图模式",
+                "name": "fullgraph",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "fullgraph"
+                }
+              },
+              {
+                "label": "模式",
+                "localized_name": "模式",
+                "name": "mode",
+                "type": "COMBO",
+                "widget": {
+                  "name": "mode"
+                }
+              },
+              {
+                "label": "动态模式",
+                "localized_name": "动态模式",
+                "name": "dynamic",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "dynamic"
+                }
+              },
+              {
+                "label": "dynamo缓存大小限制",
+                "localized_name": "dynamo缓存大小限制",
+                "name": "dynamo_cache_size_limit",
+                "type": "INT",
+                "widget": {
+                  "name": "dynamo_cache_size_limit"
+                }
+              },
+              {
+                "label": "仅编译Transformer块",
+                "localized_name": "仅编译Transformer块",
+                "name": "compile_transformer_blocks_only",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "compile_transformer_blocks_only"
+                }
+              },
+              {
+                "label": "dynamo重新编译限制",
+                "localized_name": "dynamo重新编译限制",
+                "name": "dynamo_recompile_limit",
+                "shape": 7,
+                "type": "INT",
+                "widget": {
+                  "name": "dynamo_recompile_limit"
+                }
+              },
+              {
+                "label": "强制参数静态形状",
+                "localized_name": "强制参数静态形状",
+                "name": "force_parameter_static_shapes",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "force_parameter_static_shapes"
+                }
+              },
+              {
+                "label": "允许未合并的LoRA编译",
+                "localized_name": "允许未合并的LoRA编译",
+                "name": "allow_unmerged_lora_compile",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "allow_unmerged_lora_compile"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "torch_compile_args",
+                "localized_name": "Torch编译参数",
+                "name": "Torch编译参数",
+                "type": "WANCOMPILEARGS",
+                "slot_index": 0,
+                "links": []
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+              "Node name for S&R": "WanVideoTorchCompileSettings",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {}
+            },
+            "widgets_values": [
+              "inductor",
+              false,
+              "default",
+              false,
+              64,
+              true,
+              128,
+              true,
+              false
+            ],
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 1376,
+            "type": "WanVideoVAELoader",
+            "pos": [
+              -1052.0350864316088,
+              2184.5972860352203
+            ],
+            "size": [
+              453.5257521968665,
+              130
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 6,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "编译参数",
+                "localized_name": "编译参数",
+                "name": "compile_args",
+                "shape": 7,
+                "type": "WANCOMPILEARGS"
+              },
+              {
+                "label": "模型名称",
+                "localized_name": "模型名称",
+                "name": "model_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "model_name"
+                }
+              },
+              {
+                "label": "精度",
+                "localized_name": "精度",
+                "name": "precision",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "precision"
+                }
+              },
+              {
+                "label": "使用CPU缓存",
+                "localized_name": "使用CPU缓存",
+                "name": "use_cpu_cache",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "use_cpu_cache"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "vae",
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "WANVAE",
+                "slot_index": 0,
+                "links": [
+                  2239,
+                  2240
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+              "Node name for S&R": "WanVideoVAELoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {}
+            },
+            "widgets_values": [
+              "Wan2_1_VAE_bf16.safetensors",
+              "bf16",
+              false,
+              false
+            ],
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 1395,
+            "type": "CLIPVisionLoader",
+            "pos": [
+              -1050.3265600013508,
+              2365.6925888584665
+            ],
+            "size": [
+              452.347752800609,
+              58
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 7,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "clip_name",
+                "localized_name": "clip名称",
+                "name": "clip_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "clip_name"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "CLIP_VISION",
+                "localized_name": "CLIP视觉",
+                "name": "CLIP_VISION",
+                "type": "CLIP_VISION",
+                "links": [
+                  2236
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.59",
+              "Node name for S&R": "CLIPVisionLoader",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {}
+            },
+            "widgets_values": [
+              "clip_vision_h.safetensors"
+            ],
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 1358,
+            "type": "PreviewImage",
+            "pos": [
+              -1707.175572476597,
+              512.5544281126613
+            ],
+            "size": [
+              390,
+              550
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 16,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "images",
+                "localized_name": "图像",
+                "name": "images",
+                "type": "IMAGE",
+                "link": 2158
+              }
+            ],
+            "outputs": [],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.59",
+              "Node name for S&R": "PreviewImage",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [],
+            "color": "#332922",
+            "bgcolor": "#593930"
+          },
+          {
+            "id": 1420,
+            "type": "ImageResizeKJv2",
+            "pos": [
+              -2055.9004911574557,
+              715.8446918156706
+            ],
+            "size": [
+              270,
+              336.0000000000002
+            ],
+            "flags": {
+              "collapsed": false,
+              "pinned": true
+            },
+            "order": 32,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 2221
+              },
+              {
+                "label": "遮罩",
+                "localized_name": "遮罩",
+                "name": "mask",
+                "shape": 7,
+                "type": "MASK"
+              },
+              {
+                "label": "宽度",
+                "localized_name": "宽度",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": null
+              },
+              {
+                "label": "高度",
+                "localized_name": "高度",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": null
+              },
+              {
+                "label": "缩放方法",
+                "localized_name": "缩放方法",
+                "name": "upscale_method",
+                "type": "COMBO",
+                "widget": {
+                  "name": "upscale_method"
+                }
+              },
+              {
+                "label": "固定宽高比",
+                "localized_name": "固定宽高比",
+                "name": "keep_proportion",
+                "type": "COMBO",
+                "widget": {
+                  "name": "keep_proportion"
+                }
+              },
+              {
+                "label": "填充颜色",
+                "localized_name": "填充颜色",
+                "name": "pad_color",
+                "type": "STRING",
+                "widget": {
+                  "name": "pad_color"
+                }
+              },
+              {
+                "label": "裁剪位置",
+                "localized_name": "裁剪位置",
+                "name": "crop_position",
+                "type": "COMBO",
+                "widget": {
+                  "name": "crop_position"
+                }
+              },
+              {
+                "label": "因数",
+                "localized_name": "因数",
+                "name": "divisible_by",
+                "type": "INT",
+                "widget": {
+                  "name": "divisible_by"
+                }
+              },
+              {
+                "label": "设备",
+                "localized_name": "设备",
+                "name": "device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "IMAGE",
+                "localized_name": "图像",
+                "name": "图像",
+                "type": "IMAGE",
+                "links": [
+                  2247,
+                  2248,
+                  2250,
+                  2251,
+                  2254,
+                  2261
+                ]
+              },
+              {
+                "label": "width",
+                "localized_name": "宽度",
+                "name": "宽度",
+                "type": "INT",
+                "links": [
+                  2275,
+                  2276,
+                  2279,
+                  2281
+                ]
+              },
+              {
+                "label": "height",
+                "localized_name": "高度",
+                "name": "高度",
+                "type": "INT",
+                "links": [
+                  2277,
+                  2278,
+                  2280,
+                  2282
+                ]
+              },
+              {
+                "label": "mask",
+                "localized_name": "遮罩",
+                "name": "遮罩",
+                "type": "MASK"
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-kjnodes",
+              "ver": "204f6d5aae73b10c0fe2fb26e61405fd6337bb77",
+              "Node name for S&R": "ImageResizeKJv2",
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              },
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              1024,
+              1024,
+              "nearest-exact",
+              "resize",
+              "0, 0, 0",
+              "center",
+              16,
+              "cpu"
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 1296,
+            "type": "WanVideoSetLoRAs",
+            "pos": [
+              -1054.000926710812,
+              1763.9776920567704
+            ],
+            "size": [
+              211.34885146633565,
+              46
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 9,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "model",
+                "type": "WANVIDEOMODEL",
+                "link": 2217
+              },
+              {
+                "label": "lora",
+                "localized_name": "lora",
+                "name": "lora",
+                "shape": 7,
+                "type": "WANVIDLORA",
+                "link": 2218
+              }
+            ],
+            "outputs": [
+              {
+                "label": "model",
+                "localized_name": "模型",
+                "name": "模型",
+                "type": "WANVIDEOMODEL",
+                "links": [
+                  2126
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "e5ef9752a7e846b232fc05fd993327a2e870a788",
+              "Node name for S&R": "WanVideoSetLoRAs",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {}
+            },
+            "widgets_values": [],
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 1397,
+            "type": "LoadWanVideoT5TextEncoder",
+            "pos": [
+              -1050.2595950185028,
+              2003.3045724410194
+            ],
+            "size": [
+              454.7445096674337,
+              130
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 8,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "模型名称",
+                "localized_name": "模型名称",
+                "name": "model_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "model_name"
+                }
+              },
+              {
+                "label": "精度",
+                "localized_name": "精度",
+                "name": "precision",
+                "type": "COMBO",
+                "widget": {
+                  "name": "precision"
+                }
+              },
+              {
+                "label": "加载设备",
+                "localized_name": "加载设备",
+                "name": "load_device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "load_device"
+                }
+              },
+              {
+                "label": "量化",
+                "localized_name": "量化",
+                "name": "quantization",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "quantization"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "wan_t5_model",
+                "localized_name": "wan_t5模型",
+                "name": "wan_t5模型",
+                "type": "WANTEXTENCODER",
+                "links": [
+                  2271
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "f05865de63e7b74b1f877416a07dffdfb5529e1d",
+              "Node name for S&R": "LoadWanVideoT5TextEncoder",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "model_name": true,
+                  "precision": true,
+                  "load_device": true,
+                  "quantization": true
+                },
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {}
+            },
+            "widgets_values": [
+              "umt5-xxl-enc-bf16.safetensors",
+              "bf16",
+              "offload_device",
+              "disabled"
+            ],
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 1366,
+            "type": "Sam2Segmentation",
+            "pos": [
+              -1285.9294624159545,
+              1433.0269222504503
+            ],
+            "size": [
+              262.4863052104715,
+              182
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 20,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "SAM2",
+                "localized_name": "SAM2",
+                "name": "sam2_model",
+                "type": "SAM2MODEL",
+                "link": 2165
+              },
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 2248
+              },
+              {
+                "label": "正面坐标",
+                "localized_name": "正面坐标",
+                "name": "coordinates_positive",
+                "shape": 7,
+                "type": "STRING",
+                "link": 2267
+              },
+              {
+                "label": "负面坐标",
+                "localized_name": "负面坐标",
+                "name": "coordinates_negative",
+                "shape": 7,
+                "type": "STRING"
+              },
+              {
+                "label": "BBox",
+                "localized_name": "BBox",
+                "name": "bboxes",
+                "shape": 7,
+                "type": "BBOX"
+              },
+              {
+                "label": "遮罩",
+                "localized_name": "遮罩",
+                "name": "mask",
+                "shape": 7,
+                "type": "MASK"
+              },
+              {
+                "label": "保持模型加载",
+                "localized_name": "保持模型加载",
+                "name": "keep_model_loaded",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "keep_model_loaded"
+                }
+              },
+              {
+                "label": "孤岛物体",
+                "localized_name": "孤岛物体",
+                "name": "individual_objects",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "individual_objects"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "mask",
+                "localized_name": "遮罩",
+                "name": "遮罩",
+                "type": "MASK",
+                "links": [
+                  2209
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-segment-anything-2",
+              "ver": "c59676b008a76237002926f684d0ca3a9b29ac54",
+              "Node name for S&R": "Sam2Segmentation",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [
+              false,
+              false
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 1407,
+            "type": "WanVideoClipVisionEncode",
+            "pos": [
+              -508.6396038746634,
+              1763.2720413739398
+            ],
+            "size": [
+              311.17578125,
+              262
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 31,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "CLIP视觉",
+                "localized_name": "CLIP视觉",
+                "name": "clip_vision",
+                "type": "CLIP_VISION",
+                "link": 2236
+              },
+              {
+                "label": "图像_1",
+                "localized_name": "图像_1",
+                "name": "image_1",
+                "type": "IMAGE",
+                "link": 2233
+              },
+              {
+                "label": "图像_2",
+                "localized_name": "图像_2",
+                "name": "image_2",
+                "shape": 7,
+                "type": "IMAGE"
+              },
+              {
+                "label": "负面图像",
+                "localized_name": "负面图像",
+                "name": "negative_image",
+                "shape": 7,
+                "type": "IMAGE"
+              },
+              {
+                "label": "额外CLIP嵌入乘数",
+                "localized_name": "额外CLIP嵌入乘数",
+                "name": "strength_1",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength_1"
+                }
+              },
+              {
+                "label": "额外CLIP嵌入乘数",
+                "localized_name": "额外CLIP嵌入乘数",
+                "name": "strength_2",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength_2"
+                }
+              },
+              {
+                "label": "裁剪",
+                "localized_name": "裁剪",
+                "name": "crop",
+                "type": "COMBO",
+                "widget": {
+                  "name": "crop"
+                }
+              },
+              {
+                "label": "合并嵌入",
+                "localized_name": "合并嵌入",
+                "name": "combine_embeds",
+                "type": "COMBO",
+                "widget": {
+                  "name": "combine_embeds"
+                }
+              },
+              {
+                "label": "强制离线",
+                "localized_name": "强制离线",
+                "name": "force_offload",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "force_offload"
+                }
+              },
+              {
+                "label": "使用matteo的瓦片图像编码以提升精度",
+                "localized_name": "使用matteo的瓦片图像编码以提升精度",
+                "name": "tiles",
+                "shape": 7,
+                "type": "INT",
+                "widget": {
+                  "name": "tiles"
+                }
+              },
+              {
+                "label": "瓦片平均比例",
+                "localized_name": "瓦片平均比例",
+                "name": "ratio",
+                "shape": 7,
+                "type": "FLOAT",
+                "widget": {
+                  "name": "ratio"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "image_embeds",
+                "localized_name": "图像嵌入",
+                "name": "图像嵌入",
+                "type": "WANVIDIMAGE_CLIPEMBEDS",
+                "links": [
+                  2193
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "2bdd81a10b03c14443c79bdf3b783b1feb3d1fa3",
+              "Node name for S&R": "WanVideoClipVisionEncode",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {}
+            },
+            "widgets_values": [
+              1,
+              1,
+              "center",
+              "average",
+              true,
+              0,
+              0.5
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 1378,
+            "type": "GetImageSize",
+            "pos": [
+              -503.950070146615,
+              2088.2489747353447
+            ],
+            "size": [
+              310.97017332554924,
+              136
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 26,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "输入图像",
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 2254
+              }
+            ],
+            "outputs": [
+              {
+                "label": "width",
+                "localized_name": "宽度",
+                "name": "宽度",
+                "type": "INT",
+                "links": [
+                  2199
+                ]
+              },
+              {
+                "label": "height",
+                "localized_name": "高度",
+                "name": "高度",
+                "type": "INT",
+                "links": [
+                  2200
+                ]
+              },
+              {
+                "label": "batch_size",
+                "localized_name": "批处理大小",
+                "name": "batch_size",
+                "type": "INT",
+                "links": [
+                  2201
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.59",
+              "Node name for S&R": "GetImageSize",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {},
+              "ttNbgOverride": {
+                "bgcolor": "#000",
+                "groupcolor": "#444",
+                "color": "#222"
+              }
+            },
+            "widgets_values": [],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 1405,
+            "type": "WanVideoTextEncode",
+            "pos": [
+              -140.74334565931332,
+              2199.7087664257297
+            ],
+            "size": [
+              267.6105286091297,
+              273
+            ],
+            "flags": {
+              "pinned": true
+            },
+            "order": 10,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "t5",
+                "localized_name": "t5",
+                "name": "t5",
+                "shape": 7,
+                "type": "WANTEXTENCODER",
+                "link": 2271
+              },
+              {
+                "label": "模型卸载",
+                "localized_name": "模型卸载",
+                "name": "model_to_offload",
+                "shape": 7,
+                "type": "WANVIDEOMODEL"
+              },
+              {
+                "label": "正面提示",
+                "localized_name": "正面提示",
+                "name": "positive_prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "positive_prompt"
+                },
+                "link": null
+              },
+              {
+                "label": "负面提示",
+                "localized_name": "负面提示",
+                "name": "negative_prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "negative_prompt"
+                }
+              },
+              {
+                "label": "强制卸载",
+                "localized_name": "强制卸载",
+                "name": "force_offload",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "force_offload"
+                }
+              },
+              {
+                "label": "使用磁盘缓存",
+                "localized_name": "使用磁盘缓存",
+                "name": "use_disk_cache",
+                "shape": 7,
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "use_disk_cache"
+                }
+              },
+              {
+                "label": "设备",
+                "localized_name": "设备",
+                "name": "device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "label": "text_embeds",
+                "localized_name": "文本嵌入",
+                "name": "文本嵌入",
+                "type": "WANVIDEOTEXTEMBEDS",
+                "slot_index": 0,
+                "links": [
+                  2120
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "ComfyUI-WanVideoWrapper",
+              "ver": "f05865de63e7b74b1f877416a07dffdfb5529e1d",
+              "Node name for S&R": "WanVideoTextEncode",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "negative_prompt": true,
+                  "use_disk_cache": true,
+                  "positive_prompt": true,
+                  "force_offload": true,
+                  "device": true
+                },
+                "version": "7.0.1"
+              },
+              "widget_ue_connectable": {
+                "positive_prompt": true
+              }
+            },
+            "widgets_values": [
+              "",
+              "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+              true,
+              false,
+              "gpu"
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          }
+        ],
+        "groups": [
+          {
+            "id": 56,
+            "title": "Reference Image",
+            "bounding": [
+              -1238.9380916410864,
+              426.59270402679454,
+              587.2831253447255,
+              673.5544737181518
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 57,
+            "title": "Models",
+            "bounding": [
+              -2085.5530896316295,
+              1673.0047963529744,
+              1527.6665318420187,
+              819.6470479824
+            ],
+            "color": "#88A",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 58,
+            "title": "视频生成",
+            "bounding": [
+              -526.8377481884858,
+              1674.459034249129,
+              1415.6021286585083,
+              814.9432813537769
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 61,
+            "title": "获得第一帧",
+            "bounding": [
+              -2094.18715849425,
+              422.1998678810277,
+              835.9530252527413,
+              680.8443499015711
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 62,
+            "title": "扣除主体",
+            "bounding": [
+              -1334.0076204078812,
+              1125.931113422579,
+              358.0879828757322,
+              521.1681864933075
+            ],
+            "color": "#A88",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 63,
+            "title": "载入视频_input_frames",
+            "bounding": [
+              -955.5632200678691,
+              1128.2940131437365,
+              687.536047726197,
+              518.0752724788904
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          },
+          {
+            "id": 64,
+            "title": "Group",
+            "bounding": [
+              -2094.2943779059797,
+              1124.2883935317284,
+              741.1978338155716,
+              521.5658451870913
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+          }
+        ],
+        "links": [
+          {
+            "id": 2239,
+            "origin_id": 1376,
+            "origin_slot": 0,
+            "target_id": 1388,
+            "target_slot": 0,
+            "type": "WANVAE"
+          },
+          {
+            "id": 2193,
+            "origin_id": 1407,
+            "origin_slot": 0,
+            "target_id": 1388,
+            "target_slot": 1,
+            "type": "WANVIDIMAGE_CLIPEMBEDS"
+          },
+          {
+            "id": 2234,
+            "origin_id": 1299,
+            "origin_slot": 0,
+            "target_id": 1388,
+            "target_slot": 2,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2273,
+            "origin_id": 1381,
+            "origin_slot": 0,
+            "target_id": 1388,
+            "target_slot": 3,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2272,
+            "origin_id": 1384,
+            "origin_slot": 1,
+            "target_id": 1388,
+            "target_slot": 4,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2269,
+            "origin_id": 1370,
+            "origin_slot": 0,
+            "target_id": 1388,
+            "target_slot": 5,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2270,
+            "origin_id": 1368,
+            "origin_slot": 0,
+            "target_id": 1388,
+            "target_slot": 6,
+            "type": "MASK"
+          },
+          {
+            "id": 2199,
+            "origin_id": 1378,
+            "origin_slot": 0,
+            "target_id": 1388,
+            "target_slot": 7,
+            "type": "INT"
+          },
+          {
+            "id": 2200,
+            "origin_id": 1378,
+            "origin_slot": 1,
+            "target_id": 1388,
+            "target_slot": 8,
+            "type": "INT"
+          },
+          {
+            "id": 2201,
+            "origin_id": 1378,
+            "origin_slot": 2,
+            "target_id": 1388,
+            "target_slot": 9,
+            "type": "INT"
+          },
+          {
+            "id": 2209,
+            "origin_id": 1366,
+            "origin_slot": 0,
+            "target_id": 1403,
+            "target_slot": 0,
+            "type": "MASK"
+          },
+          {
+            "id": 2240,
+            "origin_id": 1376,
+            "origin_slot": 0,
+            "target_id": 1294,
+            "target_slot": 0,
+            "type": "WANVAE"
+          },
+          {
+            "id": 2123,
+            "origin_id": 1293,
+            "origin_slot": 0,
+            "target_id": 1294,
+            "target_slot": 1,
+            "type": "LATENT"
+          },
+          {
+            "id": 2251,
+            "origin_id": 1420,
+            "origin_slot": 0,
+            "target_id": 1300,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2266,
+            "origin_id": 1377,
+            "origin_slot": 0,
+            "target_id": 1300,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2274,
+            "origin_id": 1297,
+            "origin_slot": 0,
+            "target_id": 1293,
+            "target_slot": 0,
+            "type": "WANVIDEOMODEL"
+          },
+          {
+            "id": 2119,
+            "origin_id": 1388,
+            "origin_slot": 0,
+            "target_id": 1293,
+            "target_slot": 1,
+            "type": "WANVIDIMAGE_EMBEDS"
+          },
+          {
+            "id": 2120,
+            "origin_id": 1405,
+            "origin_slot": 0,
+            "target_id": 1293,
+            "target_slot": 2,
+            "type": "WANVIDEOTEXTEMBEDS"
+          },
+          {
+            "id": 2247,
+            "origin_id": 1420,
+            "origin_slot": 0,
+            "target_id": 1359,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2175,
+            "origin_id": 1294,
+            "origin_slot": 0,
+            "target_id": 1377,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2281,
+            "origin_id": 1420,
+            "origin_slot": 1,
+            "target_id": 1299,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 2282,
+            "origin_id": 1420,
+            "origin_slot": 2,
+            "target_id": 1299,
+            "target_slot": 3,
+            "type": "INT"
+          },
+          {
+            "id": 2173,
+            "origin_id": 1299,
+            "origin_slot": 0,
+            "target_id": 1373,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2187,
+            "origin_id": 1365,
+            "origin_slot": 0,
+            "target_id": 1384,
+            "target_slot": 0,
+            "type": "POSEMODEL"
+          },
+          {
+            "id": 2261,
+            "origin_id": 1420,
+            "origin_slot": 0,
+            "target_id": 1384,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2275,
+            "origin_id": 1420,
+            "origin_slot": 1,
+            "target_id": 1384,
+            "target_slot": 3,
+            "type": "INT"
+          },
+          {
+            "id": 2277,
+            "origin_id": 1420,
+            "origin_slot": 2,
+            "target_id": 1384,
+            "target_slot": 4,
+            "type": "INT"
+          },
+          {
+            "id": 2182,
+            "origin_id": 1384,
+            "origin_slot": 0,
+            "target_id": 1381,
+            "target_slot": 0,
+            "type": "POSEDATA"
+          },
+          {
+            "id": 2276,
+            "origin_id": 1420,
+            "origin_slot": 1,
+            "target_id": 1381,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 2278,
+            "origin_id": 1420,
+            "origin_slot": 2,
+            "target_id": 1381,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 2168,
+            "origin_id": 1403,
+            "origin_slot": 0,
+            "target_id": 1368,
+            "target_slot": 0,
+            "type": "MASK"
+          },
+          {
+            "id": 2162,
+            "origin_id": 1368,
+            "origin_slot": 0,
+            "target_id": 1364,
+            "target_slot": 0,
+            "type": "MASK"
+          },
+          {
+            "id": 2279,
+            "origin_id": 1420,
+            "origin_slot": 1,
+            "target_id": 1364,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 2280,
+            "origin_id": 1420,
+            "origin_slot": 2,
+            "target_id": 1364,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 2174,
+            "origin_id": 1363,
+            "origin_slot": 0,
+            "target_id": 1375,
+            "target_slot": 0,
+            "type": "*"
+          },
+          {
+            "id": 2161,
+            "origin_id": 1364,
+            "origin_slot": 0,
+            "target_id": 1363,
+            "target_slot": 0,
+            "type": "*"
+          },
+          {
+            "id": 2250,
+            "origin_id": 1420,
+            "origin_slot": 0,
+            "target_id": 1370,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2170,
+            "origin_id": 1375,
+            "origin_slot": 0,
+            "target_id": 1370,
+            "target_slot": 1,
+            "type": "MASK"
+          },
+          {
+            "id": 2126,
+            "origin_id": 1296,
+            "origin_slot": 0,
+            "target_id": 1297,
+            "target_slot": 0,
+            "type": "WANVIDEOMODEL"
+          },
+          {
+            "id": 2127,
+            "origin_id": 1298,
+            "origin_slot": 0,
+            "target_id": 1297,
+            "target_slot": 1,
+            "type": "BLOCKSWAPARGS"
+          },
+          {
+            "id": 2158,
+            "origin_id": 1359,
+            "origin_slot": 0,
+            "target_id": 1358,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2217,
+            "origin_id": 1415,
+            "origin_slot": 0,
+            "target_id": 1296,
+            "target_slot": 0,
+            "type": "WANVIDEOMODEL"
+          },
+          {
+            "id": 2218,
+            "origin_id": 1416,
+            "origin_slot": 0,
+            "target_id": 1296,
+            "target_slot": 1,
+            "type": "WANVIDLORA"
+          },
+          {
+            "id": 2165,
+            "origin_id": 1367,
+            "origin_slot": 0,
+            "target_id": 1366,
+            "target_slot": 0,
+            "type": "SAM2MODEL"
+          },
+          {
+            "id": 2248,
+            "origin_id": 1420,
+            "origin_slot": 0,
+            "target_id": 1366,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2267,
+            "origin_id": 1384,
+            "origin_slot": 2,
+            "target_id": 1366,
+            "target_slot": 2,
+            "type": "STRING"
+          },
+          {
+            "id": 2236,
+            "origin_id": 1395,
+            "origin_slot": 0,
+            "target_id": 1407,
+            "target_slot": 0,
+            "type": "CLIP_VISION"
+          },
+          {
+            "id": 2233,
+            "origin_id": 1299,
+            "origin_slot": 0,
+            "target_id": 1407,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2254,
+            "origin_id": 1420,
+            "origin_slot": 0,
+            "target_id": 1378,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2271,
+            "origin_id": 1397,
+            "origin_slot": 0,
+            "target_id": 1405,
+            "target_slot": 0,
+            "type": "WANTEXTENCODER"
+          },
+          {
+            "id": 2268,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 1299,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2221,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 1420,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2264,
+            "origin_id": 1300,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 2265,
+            "origin_id": 1377,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "IMAGE"
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG",
+          "ue_links": []
+        }
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.45,
+      "offset": [
+        6570.790457221127,
+        189.51668617745162
+      ]
+    },
+    "frontendVersion": "1.36.14",
+    "workflowRendererVersion": "LG",
+    "VHS_KeepIntermediate": true,
+    "links_added_by_ue": [],
+    "VHS_MetadataImage": true,
+    "ue_links": [],
+    "0246.VERSION": [
+      0,
+      0,
+      4
+    ],
+    "VHS_latentpreviewrate": 0,
+    "VHS_latentpreview": false
+  },
+  "version": 0.4
+}

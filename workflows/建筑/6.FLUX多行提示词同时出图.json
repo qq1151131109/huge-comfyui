@@ -1,0 +1,926 @@
+{
+  "id": "9696c2d8-1974-4a43-8572-8d40307bcab5",
+  "revision": 0,
+  "last_node_id": 90,
+  "last_link_id": 74,
+  "nodes": [
+    {
+      "id": 44,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        1002.2914428710938,
+        811.2457885742188
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 8,
+      "mode": 4,
+      "inputs": [
+        {
+          "label": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 37
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            39
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "None",
+        1
+      ]
+    },
+    {
+      "id": 46,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        1001.9807739257812,
+        952.0171508789062
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 10,
+      "mode": 4,
+      "inputs": [
+        {
+          "label": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 39
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            48
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "None",
+        1
+      ]
+    },
+    {
+      "id": 66,
+      "type": "VAEDecode",
+      "pos": [
+        2160.87451171875,
+        521.9359130859375
+      ],
+      "size": [
+        420.29632568359375,
+        49.89437484741211
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "samples",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 53
+        },
+        {
+          "label": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": 52
+        }
+      ],
+      "outputs": [
+        {
+          "label": "IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            54
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "VAEDecode",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 67,
+      "type": "VAELoader",
+      "pos": [
+        1838.614990234375,
+        643.6348266601562
+      ],
+      "size": [
+        232.24449157714844,
+        58
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            52
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "VAELoader",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "ae.sft"
+      ]
+    },
+    {
+      "id": 68,
+      "type": "SaveImage",
+      "pos": [
+        2159.903076171875,
+        622.216064453125
+      ],
+      "size": [
+        424.0425720214844,
+        418.2298583984375
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 54
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "SaveImage",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "ComfyUI"
+      ]
+    },
+    {
+      "id": 59,
+      "type": "CLIPTextEncodeFlux",
+      "pos": [
+        1421.6068115234375,
+        865.9735717773438
+      ],
+      "size": [
+        320.7494201660156,
+        194.64523315429688
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 44
+        },
+        {
+          "label": "clip_l",
+          "name": "clip_l",
+          "type": "STRING",
+          "widget": {
+            "name": "clip_l"
+          },
+          "link": 71
+        },
+        {
+          "label": "t5xxl",
+          "name": "t5xxl",
+          "type": "STRING",
+          "widget": {
+            "name": "t5xxl"
+          },
+          "link": 72
+        }
+      ],
+      "outputs": [
+        {
+          "label": "CONDITIONING",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            49
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "CLIPTextEncodeFlux",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {
+            "clip_l": true,
+            "t5xxl": true
+          },
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "",
+        "",
+        3.5
+      ]
+    },
+    {
+      "id": 88,
+      "type": "easy promptLine",
+      "pos": [
+        1509.222900390625,
+        -68.39381408691406
+      ],
+      "size": [
+        490.1177978515625,
+        400.3511962890625
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "STRING",
+          "name": "STRING",
+          "shape": 6,
+          "type": "STRING",
+          "links": [
+            69
+          ]
+        },
+        {
+          "label": "COMBO",
+          "name": "COMBO",
+          "shape": 6,
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "b6deb5f5155fd400b20cce7f8644a61efdcbe098",
+        "Node name for S&R": "easy promptLine",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Lao chen, Modern Dining Room with Minimalist Design, Featuring a Sleek Table and Chairs Surrounded by Wooden Shelves,New Chinese style restaurant,dining table,dining chairs,background wall,ceiling,\n\nLao chen,Contemporary Dining Room with a Modern Asian-Inspired Aesthetic, Featuring Dark Wood Paneling and Flooring,New Chinese style restaurant,dining table,dining chairs,background wall,ceiling,\n\nLao chen,With a slightly raised top-down angle,it highlights a modern-style round dining table,suitable for about 6 people. The table has smaller plates with a large empty space in the center. The overall decoration style is mainly warm colors,but the environmental description should be concise,with the table as the center,so that the environment becomes the background,not too many details,to ensure that the table is the focus of the picture. Please ensure that the image does not include chandeliers or any ceiling lighting devices,and that environmental elements should not distract attention from the table,\n\nLao chen,Contemporary Dining Room with Modern Lighting and Abstract Wall Art,New Chinese style restaurant,dining table,dining chairs,background wall,ceiling,",
+        0,
+        1000,
+        true
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 62,
+      "type": "FluxSamplerParams+",
+      "pos": [
+        1837.5977783203125,
+        752.1150512695312
+      ],
+      "size": [
+        238.02931213378906,
+        286
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 48
+        },
+        {
+          "label": "conditioning",
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 49
+        },
+        {
+          "label": "latent_image",
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 73
+        },
+        {
+          "label": "loras",
+          "name": "loras",
+          "shape": 7,
+          "type": "LORA_PARAMS",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "latent",
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            53
+          ]
+        },
+        {
+          "label": "params",
+          "name": "params",
+          "type": "SAMPLER_PARAMS",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_essentials",
+        "ver": "9d9f4bedfc9f0321c19faf71855e228c93bd0dc9",
+        "Node name for S&R": "FluxSamplerParams+",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "?",
+        "euler",
+        "simple",
+        "20",
+        "3.5",
+        "",
+        "",
+        "1.0"
+      ]
+    },
+    {
+      "id": 41,
+      "type": "UNETLoader",
+      "pos": [
+        1002.7549438476562,
+        520.5499267578125
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            36
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "UNETLoader",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "室内设计全屋订制家居_FLUX大模型_1.0.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 43,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        1002.6847534179688,
+        663.9530029296875
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 36
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            37
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "室内设计中式餐厅flux模型_v1.0.safetensors",
+        1
+      ]
+    },
+    {
+      "id": 47,
+      "type": "DualCLIPLoader",
+      "pos": [
+        1421.545654296875,
+        517.1217041015625
+      ],
+      "size": [
+        315,
+        130
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            44
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "DualCLIPLoader",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "t5xxl_fp8_e4m3fn.safetensors",
+        "clip_l.safetensors",
+        "flux",
+        "default"
+      ]
+    },
+    {
+      "id": 89,
+      "type": "CR Text Concatenate",
+      "pos": [
+        1424.106689453125,
+        688.4207153320312
+      ],
+      "size": [
+        315,
+        126
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "text1",
+          "name": "text1",
+          "shape": 7,
+          "type": "STRING",
+          "link": 74
+        },
+        {
+          "label": "text2",
+          "name": "text2",
+          "shape": 7,
+          "type": "STRING",
+          "link": 69
+        }
+      ],
+      "outputs": [
+        {
+          "label": "STRING",
+          "name": "STRING",
+          "type": "*",
+          "links": [
+            71,
+            72
+          ]
+        },
+        {
+          "label": "show_help",
+          "name": "show_help",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
+        "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+        "Node name for S&R": "CR Text Concatenate",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ]
+    },
+    {
+      "id": 63,
+      "type": "EmptyLatentImage",
+      "pos": [
+        1008.7000732421875,
+        257.38568115234375
+      ],
+      "size": [
+        400.4765930175781,
+        106
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "LATENT",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            73
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "EmptyLatentImage",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        1024,
+        768,
+        1
+      ]
+    },
+    {
+      "id": 90,
+      "type": "DeepTranslatorTextNode",
+      "pos": [
+        1008.95458984375,
+        -97.02703094482422
+      ],
+      "size": [
+        393.4029235839844,
+        340.00000000000006
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "text",
+          "name": "text",
+          "type": "STRING",
+          "links": [
+            74
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_custom_nodes_alekpet",
+        "ver": "f75fa7d544ee68eba0cf14a7ebb559a19fcf2f0d",
+        "Node name for S&R": "DeepTranslatorTextNode",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "from_translate": true,
+            "to_translate": true,
+            "add_proxies": true,
+            "proxies": true,
+            "auth_data": true,
+            "service": true,
+            "text": true
+          },
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "chinese (simplified)",
+        "english",
+        false,
+        "",
+        "",
+        "MyMemoryTranslator [free]",
+        "室内设计",
+        "proxy_show",
+        "authorization_show"
+      ]
+    }
+  ],
+  "links": [
+    [
+      36,
+      41,
+      0,
+      43,
+      0,
+      "MODEL"
+    ],
+    [
+      37,
+      43,
+      0,
+      44,
+      0,
+      "MODEL"
+    ],
+    [
+      39,
+      44,
+      0,
+      46,
+      0,
+      "MODEL"
+    ],
+    [
+      44,
+      47,
+      0,
+      59,
+      0,
+      "CLIP"
+    ],
+    [
+      48,
+      46,
+      0,
+      62,
+      0,
+      "MODEL"
+    ],
+    [
+      49,
+      59,
+      0,
+      62,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      52,
+      67,
+      0,
+      66,
+      1,
+      "VAE"
+    ],
+    [
+      53,
+      62,
+      0,
+      66,
+      0,
+      "LATENT"
+    ],
+    [
+      54,
+      66,
+      0,
+      68,
+      0,
+      "IMAGE"
+    ],
+    [
+      69,
+      88,
+      0,
+      89,
+      1,
+      "STRING"
+    ],
+    [
+      71,
+      89,
+      0,
+      59,
+      1,
+      "STRING"
+    ],
+    [
+      72,
+      89,
+      0,
+      59,
+      2,
+      "STRING"
+    ],
+    [
+      73,
+      63,
+      0,
+      62,
+      2,
+      "LATENT"
+    ],
+    [
+      74,
+      90,
+      0,
+      89,
+      0,
+      "STRING"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 4,
+      "title": "文本输入",
+      "bounding": [
+        968.8566284179688,
+        -151.2208709716797,
+        484.957763671875,
+        523.9556884765625
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 7,
+      "title": "FLUX文生图",
+      "bounding": [
+        969.6303100585938,
+        409.7897644042969,
+        1671.4490966796875,
+        678.812744140625
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 8,
+      "title": "多行提示词分别生图（每行一张图）",
+      "bounding": [
+        1481.029052734375,
+        -149.57923889160156,
+        554.5255126953125,
+        517.3883056640625
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.508660771866011,
+      "offset": [
+        45.65256933493741,
+        285.37757804434915
+      ]
+    },
+    "0246.VERSION": [
+      0,
+      0,
+      4
+    ],
+    "ue_links": [],
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true,
+    "links_added_by_ue": [],
+    "node_versions": {
+      "comfy-core": "0.3.44",
+      "ComfyUI_Comfyroll_CustomNodes": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+      "ComfyUI-MingNodes": "afaee2c3edb40bc0d585f0597ba234dcd1041657",
+      "comfyui-easy-use": "e7320ec0c463641f702add48b87363c7a9713a1c",
+      "comfyui_essentials": "33ff89fd354d8ec3ab6affb605a79a931b445d99"
+    },
+    "frontendVersion": "1.28.8"
+  },
+  "version": 0.4
+}

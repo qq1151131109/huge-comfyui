@@ -1,0 +1,2103 @@
+{
+  "id": "5fda089e-2665-4378-9bc7-cbaf5695c17a",
+  "revision": 0,
+  "last_node_id": 542,
+  "last_link_id": 782,
+  "nodes": [
+    {
+      "id": 61,
+      "type": "LoadImage",
+      "pos": [
+        8995.380399589734,
+        -6000.58404424395
+      ],
+      "size": [
+        630.6214599609375,
+        844.2818603515625
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "image",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          }
+        },
+        {
+          "label": "upload",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            774
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "MASK",
+          "type": "MASK"
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.50",
+        "Node name for S&R": "LoadImage",
+        "hasSecondTab": false,
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "image": true,
+            "upload": true
+          },
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        },
+        "secondTabText": "Send Back",
+        "enableTabs": false,
+        "secondTabOffset": 80,
+        "tabWidth": 65,
+        "secondTabWidth": 65,
+        "tabXOffset": 10
+      },
+      "widgets_values": [
+        "jimeng-2025-12-07-1902-街拍照片.png",
+        "image"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 479,
+      "type": "ImageSaveJPG",
+      "pos": [
+        10092.09528542118,
+        -6000.625093711718
+      ],
+      "size": [
+        527.1942037371712,
+        849.4796402921497
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt_text",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "jpg_path",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "MuAIGC/ComfyUI-Aiya-MMX",
+        "ver": "985e6d5844f4a173fb0f137336ad923923afd2a6",
+        "Node name for S&R": "ImageSaveJPG",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Aiya/%Aiya:yyyyMMdd%-Aiya/%Aiya:yyyyMMdd%_img-Aiya-",
+        95,
+        true,
+        false,
+        true
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 508,
+      "type": "MarkdownNote",
+      "pos": [
+        7999.164252465868,
+        -6114.264693731812
+      ],
+      "size": [
+        925.1844439332117,
+        972.368098428556
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "说明",
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "# 颜色选择器 · 使用说明\n\n---\n\n### 1 节点能做什么  \n- 60+ 预置纯色/渐变，一键输出「颜色名#HEX」或「颜色名（#HEX向#HEX渐变）」格式字符串  \n- 支持自定义任意 HEX/RGB 值，实时覆盖下拉选项  \n- 下游可接「CLIP Text Encode」「提示词拼接」「条件图染色」「SVG 填色」「渐变背景生成」等任何需要颜色的 STRING 入口\n\n---\n\n### 2 字符串格式速览  \n| 类型 | 示例输出 | 直接用途 |\n|---|---|---|\n| 纯色 | `纯白#FFFFFF` | SD 1.5「纯色背景」节点、SVG rect 填色 |\n| 渐变 | `渐变灰（#EBEBEB向#C8C8C8渐变）` | 自定义渐变背景节点、CSS linear-gradient |\n\n---\n\n### 3 预置色卡 & 适用场景  \n#### 证件 / 官方材料\n- 纯白`#FFFFFF` – 护照、签证、大多数国家移民  \n- 标准蓝`#3C7BFF` – 中国学籍/四六级/简历  \n- 鲜红`#FF0000` – 教师资格证、会计证  \n- 浅蓝`#94C4FF` – 社保卡、企业工牌  \n- 渐变蓝(`#0070C0→#6BB3FF`) – 港澳通行证、新版驾照  \n\n#### 商务形象照\n- 高级灰`#B8BCC8` – 商务头像、LinkedIn  \n- 雾银`#EBEFF2` – 科技风形象照  \n- 冰灰`#F2F5F7` – 极简白底替代，减少过曝  \n\n#### 创意写真 / 电商模特\n- 樱花`#FFB7C5` – 春日少女系列  \n- 蜜桃`#FFF0F5` – 柔美婚纱、彩妆  \n- 薰衣草`#E8E3FF` – 梦幻、童话主题  \n- 薄荷绿`#7CFFBF` – 夏日清新、运动饮料海报  \n- 渐变蜜桃(`#FFF0F5→#FFC5D9`) – 腮红氛围渐变  \n- 渐变薰衣草(`#E8E3FF→#C5B8FF`) – 梦幻肖像棚拍  \n\n#### AI 商品图 / 电商主图\n- 柠檬`#FFFACD` – 食品、饮料爆光背景  \n- 奶油`#FFFDD0` – 烘焙、奶粉、母婴  \n- 奶茶`#F8F0E5` – 家居、木质产品  \n- 抹茶`#E8F5E9` – 茶饮、健康低卡  \n- 渐变奶油(`#FFFDD0→#FFF8B8`) – 暖色高光主图  \n\n#### UI/UX & 网页切片\n- 天空`#E3F2FD` – 蓝系 Dashboard  \n- 湖水`#4FC3F7` – 按钮 hover 色  \n- 牛仔`#5B9BFF` – 链接主色  \n- 渐变天空(`#E3F2FD→#BBDEFB`) – 蓝白渐变 Banner  \n\n#### 视频虚拟棚拍 / 3D 渲染\n- 云朵`#FAFAFA` – 无缝天空盒底部  \n- 蛋壳`#FDF6E3` – 柔和补光地面  \n- 渐变雾银(`#EBEFF2→#DDE2E6`) – 金属反射背景  \n\n---\n\n### 4 自定义格式小技巧  \n1. 只需 HEX：直接输入 `#RRGGBB`（自动大写）  \n2. 需多色渐变：可连续调用两次节点，再用「JoinStrings_mmx」拼接成  \n   `天空蓝#87CEEB向深海蓝#003366渐变` 这类长尾词，喂给 SD 做风格提示\n"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 456,
+      "type": "MarkdownNote",
+      "pos": [
+        10074.026005602916,
+        -6530.44796206536
+      ],
+      "size": [
+        561.9808457330628,
+        315.7834034537576
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "说明",
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "# 欢迎使用MMX系列ComfyUI云镜像\n---\n如果本地算力不足，可以点击下面链接一键创建云实例\n## [>>MMX-ComfyUI<<](https://spacehpc.com/image/share/HtGVPODvXOuDVVFZ?inviteCode=46153274)\n\n---\nMMX镜像系列云镜像，工作流实时更新，一键查看\n## [>>最新工作流<<](https://ai.feishu.cn/wiki/Ec0ewH0XIirHYlk9tkmcLdO6nlf?from=from_copylink)"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 536,
+      "type": "SaveImage",
+      "pos": [
+        10718.360081328972,
+        -5978.959814127513
+      ],
+      "size": [
+        386.7720085224428,
+        408.31595596580064
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 782
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.8.0",
+        "Node name for S&R": "SaveImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": [
+        "ComfyUI"
+      ]
+    },
+    {
+      "id": 537,
+      "type": "34b82b8d-1f79-4e23-9a1d-bc1b1a34c6e5",
+      "pos": [
+        9738.625998492813,
+        -5993.289843134333
+      ],
+      "size": [
+        210,
+        130
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text2",
+          "type": "STRING",
+          "widget": {
+            "name": "text2"
+          },
+          "link": 773
+        },
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 774
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            782
+          ]
+        }
+      ],
+      "properties": {
+        "proxyWidgets": [
+          [
+            "-1",
+            "text2"
+          ]
+        ],
+        "cnr_id": "comfy-core",
+        "ver": "0.8.0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": [
+        ""
+      ]
+    },
+    {
+      "id": 471,
+      "type": "ColorPicker_mmx",
+      "pos": [
+        9714.851851238649,
+        -5998.081013495572
+      ],
+      "size": [
+        274.59921875,
+        82
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "color_text",
+          "type": "STRING",
+          "links": [
+            773
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "MuAIGC/ComfyUI-Aiya-MMX",
+        "ver": "985e6d5844f4a173fb0f137336ad923923afd2a6",
+        "Node name for S&R": "ColorPicker_mmx",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "渐变高级灰",
+        ""
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    }
+  ],
+  "links": [
+    [
+      773,
+      471,
+      0,
+      537,
+      0,
+      "STRING"
+    ],
+    [
+      774,
+      61,
+      0,
+      537,
+      1,
+      "IMAGE"
+    ],
+    [
+      782,
+      537,
+      0,
+      536,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 27,
+      "title": "加载 正面 参考图                             选择背景色             输出（2K高清修复）",
+      "bounding": [
+        8965.033772977069,
+        -6146.511128976154,
+        1733.783846394308,
+        1010.1948376504988
+      ],
+      "color": "#67fee5",
+      "font_size": 50,
+      "flags": {}
+    }
+  ],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "34b82b8d-1f79-4e23-9a1d-bc1b1a34c6e5",
+        "version": 1,
+        "state": {
+          "lastGroupId": 27,
+          "lastNodeId": 532,
+          "lastLinkId": 762,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "New Subgraph",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            9240.115393900749,
+            -4594.56353175562,
+            120,
+            80
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            9779.798723247837,
+            -4584.56353175562,
+            120,
+            60
+          ]
+        },
+        "inputs": [
+          {
+            "id": "d7f881fb-d55e-41f2-81b4-e4a130473cf5",
+            "name": "text2",
+            "type": "STRING",
+            "linkIds": [
+              756
+            ],
+            "localized_name": "text2",
+            "shape": 7,
+            "pos": [
+              55,
+              20
+            ]
+          },
+          {
+            "id": "72e80418-d21c-43d3-9c78-d0f3126badfe",
+            "name": "image",
+            "type": "IMAGE",
+            "linkIds": [
+              755,
+              754
+            ],
+            "localized_name": "图像",
+            "label": "图像",
+            "pos": [
+              55,
+              40
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "34c4dfc6-5ad5-4d4a-981c-db30c877f3a6",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "linkIds": [
+              761
+            ],
+            "localized_name": "图像",
+            "label": "图像",
+            "pos": [
+              20,
+              20
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 528,
+            "type": "JoinStrings_mmx",
+            "pos": [
+              9420.115393900749,
+              -4520.506004569198
+            ],
+            "size": [
+              563.4618685036424,
+              237
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 17,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "text2",
+                "name": "text2",
+                "shape": 7,
+                "type": "STRING",
+                "widget": {
+                  "name": "text2"
+                },
+                "link": 756
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "string",
+                "name": "string",
+                "type": "STRING",
+                "links": [
+                  753
+                ]
+              }
+            ],
+            "properties": {
+              "aux_id": "MuAIGC/ComfyUI-Aiya-MMX",
+              "ver": "985e6d5844f4a173fb0f137336ad923923afd2a6",
+              "Node name for S&R": "JoinStrings_mmx",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              " ",
+              "去除图片水印，参照图二的姿势创建一个半身图，背景颜色是“",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "”的半身照，一致的照明和风格，没有背景噪音，没有阴影"
+            ]
+          },
+          {
+            "id": 527,
+            "type": "easy promptReplace",
+            "pos": [
+              9598.67938953916,
+              -4529.392295958063
+            ],
+            "size": [
+              270,
+              141
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 16,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "提示词",
+                "localized_name": "提示词",
+                "name": "prompt",
+                "type": "STRING",
+                "link": 753
+              },
+              {
+                "label": "搜索_1",
+                "localized_name": "搜索_1",
+                "name": "find1",
+                "shape": 7,
+                "type": "STRING",
+                "widget": {
+                  "name": "find1"
+                },
+                "link": null
+              },
+              {
+                "label": "替换_1",
+                "localized_name": "替换_1",
+                "name": "replace1",
+                "shape": 7,
+                "type": "STRING",
+                "widget": {
+                  "name": "replace1"
+                },
+                "link": null
+              },
+              {
+                "label": "搜索_2",
+                "localized_name": "搜索_2",
+                "name": "find2",
+                "shape": 7,
+                "type": "STRING",
+                "widget": {
+                  "name": "find2"
+                },
+                "link": null
+              },
+              {
+                "label": "替换_2",
+                "localized_name": "替换_2",
+                "name": "replace2",
+                "shape": 7,
+                "type": "STRING",
+                "widget": {
+                  "name": "replace2"
+                },
+                "link": null
+              },
+              {
+                "label": "搜索_3",
+                "localized_name": "搜索_3",
+                "name": "find3",
+                "shape": 7,
+                "type": "STRING",
+                "widget": {
+                  "name": "find3"
+                },
+                "link": null
+              },
+              {
+                "label": "替换_3",
+                "localized_name": "替换_3",
+                "name": "replace3",
+                "shape": 7,
+                "type": "STRING",
+                "widget": {
+                  "name": "replace3"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "label": "提示词",
+                "localized_name": "提示词",
+                "name": "提示词",
+                "type": "STRING",
+                "links": [
+                  750
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui-easy-use",
+              "ver": "9f42ead9dba1a3ccaf74dfb78440f5b63318bdd9",
+              "Node name for S&R": "easy promptReplace",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              " ",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "color": "#233",
+            "bgcolor": "#355"
+          },
+          {
+            "id": 526,
+            "type": "MMXSimplePromptResolution",
+            "pos": [
+              9485.081248535473,
+              -4527.1148325124
+            ],
+            "size": [
+              400,
+              143
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 15,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "prompt",
+                "name": "prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "prompt"
+                },
+                "link": 750
+              },
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 751
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 752
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "prompt",
+                "name": "prompt",
+                "type": "STRING",
+                "links": [
+                  743
+                ]
+              },
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "links": []
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "links": []
+              },
+              {
+                "localized_name": "latent",
+                "name": "latent",
+                "type": "LATENT",
+                "links": [
+                  739
+                ]
+              }
+            ],
+            "properties": {
+              "aux_id": "MuAIGC/ComfyUI-Aiya-MMX",
+              "ver": "985e6d5844f4a173fb0f137336ad923923afd2a6",
+              "Node name for S&R": "MMXSimplePromptResolution",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "",
+              "Custom",
+              1024,
+              1024,
+              1
+            ]
+          },
+          {
+            "id": 525,
+            "type": "VAEDecode",
+            "pos": [
+              9516.203234178794,
+              -4546.453711327065
+            ],
+            "size": [
+              140,
+              46
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 14,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "Latent",
+                "localized_name": "Latent",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 748
+              },
+              {
+                "label": "VAE",
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 749
+              }
+            ],
+            "outputs": [
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "slot_index": 0,
+                "links": [
+                  761
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.48",
+              "Node name for S&R": "VAEDecode",
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "enableTabs": false,
+              "secondTabOffset": 80,
+              "tabWidth": 65,
+              "secondTabWidth": 65,
+              "tabXOffset": 10
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 524,
+            "type": "TextEncodeQwenImageEdit",
+            "pos": [
+              9489.488709572252,
+              -4532.1101343810205
+            ],
+            "size": [
+              400,
+              86
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 13,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "clip",
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 745
+              },
+              {
+                "label": "vae",
+                "localized_name": "vae",
+                "name": "vae",
+                "shape": 7,
+                "type": "VAE",
+                "link": 746
+              },
+              {
+                "label": "image",
+                "localized_name": "图像",
+                "name": "image",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 747
+              },
+              {
+                "label": "prompt",
+                "localized_name": "提示词",
+                "name": "prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "prompt"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "label": "CONDITIONING",
+                "localized_name": "条件",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "links": [
+                  738
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.50",
+              "Node name for S&R": "TextEncodeQwenImageEdit",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "prompt": true
+                },
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "enableTabs": false,
+              "secondTabOffset": 80,
+              "tabWidth": 65,
+              "secondTabWidth": 65,
+              "tabXOffset": 10
+            },
+            "widgets_values": [
+              ""
+            ],
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 523,
+            "type": "ImageScaleToTotalPixels",
+            "pos": [
+              9463.165797713653,
+              -4520.736574765432
+            ],
+            "size": [
+              253.07623524050723,
+              69
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 12,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 755
+              },
+              {
+                "label": "upscale_method",
+                "localized_name": "缩放算法",
+                "name": "upscale_method",
+                "type": "COMBO",
+                "widget": {
+                  "name": "upscale_method"
+                },
+                "link": null
+              },
+              {
+                "label": "megapixels",
+                "localized_name": "像素数量",
+                "name": "megapixels",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "megapixels"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  747
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.50",
+              "Node name for S&R": "ImageScaleToTotalPixels",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "megapixels": true,
+                  "upscale_method": true
+                },
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "enableTabs": false,
+              "secondTabOffset": 80,
+              "tabWidth": 65,
+              "secondTabWidth": 65,
+              "tabXOffset": 10
+            },
+            "widgets_values": [
+              "lanczos",
+              1,
+              1
+            ]
+          },
+          {
+            "id": 522,
+            "type": "GetImageSize+",
+            "pos": [
+              9507.104019353945,
+              -4533.895651382778
+            ],
+            "size": [
+              162.8169921875,
+              66
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 4,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 744
+              }
+            ],
+            "outputs": [
+              {
+                "label": "宽度",
+                "localized_name": "宽度",
+                "name": "宽度",
+                "type": "INT",
+                "links": [
+                  751
+                ]
+              },
+              {
+                "label": "高度",
+                "localized_name": "高度",
+                "name": "高度",
+                "type": "INT",
+                "links": [
+                  752
+                ]
+              },
+              {
+                "localized_name": "count",
+                "name": "count",
+                "type": "INT",
+                "links": []
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfyui_essentials",
+              "ver": "9d9f4bedfc9f0321c19faf71855e228c93bd0dc9",
+              "Node name for S&R": "GetImageSize+",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 521,
+            "type": "LoadImage",
+            "pos": [
+              9499.242621830379,
+              -4538.230174518413
+            ],
+            "size": [
+              214.080078125,
+              54
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "label": "图像",
+                "localized_name": "图像",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  742,
+                  744
+                ]
+              },
+              {
+                "label": "遮罩",
+                "localized_name": "遮罩",
+                "name": "MASK",
+                "type": "MASK",
+                "links": []
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.50",
+              "Node name for S&R": "LoadImage",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "image": true,
+                  "upload": true
+                },
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "enableTabs": false,
+              "secondTabOffset": 80,
+              "tabWidth": 65,
+              "secondTabWidth": 65,
+              "tabXOffset": 10
+            },
+            "widgets_values": [
+              "pose_证件照.jpg",
+              "image"
+            ],
+            "color": "#4a7b7b",
+            "bgcolor": "#335555"
+          },
+          {
+            "id": 520,
+            "type": "VAELoader",
+            "pos": [
+              9528.762864888493,
+              -4525.997876682711
+            ],
+            "size": [
+              252.9779510498047,
+              34
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "vae_name",
+                "localized_name": "vae名称",
+                "name": "vae_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vae_name"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "label": "VAE",
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "slot_index": 0,
+                "links": [
+                  741,
+                  746,
+                  749
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.48",
+              "Node name for S&R": "VAELoader",
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "models": [
+                {
+                  "name": "qwen_image_vae.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/vae/qwen_image_vae.safetensors",
+                  "directory": "vae"
+                }
+              ],
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "enableTabs": false,
+              "secondTabOffset": 80,
+              "tabWidth": 65,
+              "secondTabWidth": 65,
+              "tabXOffset": 10
+            },
+            "widgets_values": [
+              "qwen_image_vae.safetensors"
+            ]
+          },
+          {
+            "id": 519,
+            "type": "CLIPLoader",
+            "pos": [
+              9501.76374563593,
+              -4563.471995832286
+            ],
+            "size": [
+              270,
+              69
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "clip_name",
+                "localized_name": "CLIP名称",
+                "name": "clip_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "clip_name"
+                },
+                "link": null
+              },
+              {
+                "label": "type",
+                "localized_name": "类型",
+                "name": "type",
+                "type": "COMBO",
+                "widget": {
+                  "name": "type"
+                },
+                "link": null
+              },
+              {
+                "label": "device",
+                "localized_name": "设备",
+                "name": "device",
+                "shape": 7,
+                "type": "COMBO",
+                "widget": {
+                  "name": "device"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "label": "CLIP",
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  740,
+                  745
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.7.0",
+              "Node name for S&R": "CLIPLoader",
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+              "qwen_image",
+              "default"
+            ]
+          },
+          {
+            "id": 518,
+            "type": "TextEncodeQwenImageEditPlus",
+            "pos": [
+              9479.769426372837,
+              -4532.743145062714
+            ],
+            "size": [
+              255.83359375,
+              114
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 11,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "clip",
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 740
+              },
+              {
+                "label": "vae",
+                "localized_name": "vae",
+                "name": "vae",
+                "shape": 7,
+                "type": "VAE",
+                "link": 741
+              },
+              {
+                "label": "image1",
+                "localized_name": "图像1",
+                "name": "image1",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 754
+              },
+              {
+                "label": "image2",
+                "localized_name": "图像2",
+                "name": "image2",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 742
+              },
+              {
+                "label": "image3",
+                "localized_name": "图像3",
+                "name": "image3",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": null
+              },
+              {
+                "label": "prompt",
+                "localized_name": "提示词",
+                "name": "prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "prompt"
+                },
+                "link": 743
+              }
+            ],
+            "outputs": [
+              {
+                "label": "CONDITIONING",
+                "localized_name": "条件",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "links": [
+                  737
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.59",
+              "Node name for S&R": "TextEncodeQwenImageEditPlus",
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              ""
+            ],
+            "color": "#232",
+            "bgcolor": "#353"
+          },
+          {
+            "id": 517,
+            "type": "KSampler",
+            "pos": [
+              9546.438107049536,
+              -4515.655067678954
+            ],
+            "size": [
+              283.91375732421875,
+              165
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 10,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 736
+              },
+              {
+                "label": "正面条件",
+                "localized_name": "正面条件",
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 737
+              },
+              {
+                "label": "负面条件",
+                "localized_name": "负面条件",
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 738
+              },
+              {
+                "label": "Latent",
+                "localized_name": "Latent图像",
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 739
+              },
+              {
+                "label": "steps",
+                "localized_name": "步数",
+                "name": "steps",
+                "type": "INT",
+                "widget": {
+                  "name": "steps"
+                },
+                "link": null
+              },
+              {
+                "label": "cfg",
+                "localized_name": "cfg",
+                "name": "cfg",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "cfg"
+                },
+                "link": null
+              },
+              {
+                "label": "sampler_name",
+                "localized_name": "采样器名称",
+                "name": "sampler_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "sampler_name"
+                },
+                "link": null
+              },
+              {
+                "label": "scheduler",
+                "localized_name": "调度器",
+                "name": "scheduler",
+                "type": "COMBO",
+                "widget": {
+                  "name": "scheduler"
+                },
+                "link": null
+              },
+              {
+                "label": "denoise",
+                "localized_name": "降噪",
+                "name": "denoise",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "denoise"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "label": "Latent",
+                "localized_name": "Latent",
+                "name": "LATENT",
+                "type": "LATENT",
+                "slot_index": 0,
+                "links": [
+                  748
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.48",
+              "Node name for S&R": "KSampler",
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "enableTabs": false,
+              "secondTabOffset": 80,
+              "tabWidth": 65,
+              "secondTabWidth": 65,
+              "tabXOffset": 10
+            },
+            "widgets_values": [
+              973998216971189,
+              "randomize",
+              4,
+              1,
+              "euler",
+              "simple",
+              1
+            ]
+          },
+          {
+            "id": 515,
+            "type": "ModelSamplingAuraFlow",
+            "pos": [
+              9526.613396328765,
+              -4529.520195333623
+            ],
+            "size": [
+              290,
+              34
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 8,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 734
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "模型",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  735
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.48",
+              "Node name for S&R": "ModelSamplingAuraFlow",
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              3
+            ]
+          },
+          {
+            "id": 514,
+            "type": "LoraLoaderModelOnly",
+            "pos": [
+              9479.77109264872,
+              -4534.078297183009
+            ],
+            "size": [
+              420.4943329103153,
+              100.17023968454305
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 7,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 733
+              }
+            ],
+            "outputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  734
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.50",
+              "Node name for S&R": "LoraLoaderModelOnly",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "lora_name": true,
+                  "strength_model": true
+                },
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "models": [
+                {
+                  "name": "Qwen-Image-Lightning-4steps-V1.0.safetensors",
+                  "url": "https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Lightning-4steps-V1.0.safetensors",
+                  "directory": "loras"
+                }
+              ],
+              "hasSecondTab": false,
+              "secondTabOffset": 80,
+              "tabWidth": 65,
+              "secondTabWidth": 65,
+              "secondTabText": "Send Back",
+              "enableTabs": false,
+              "ttNbgOverride": {
+                "bgcolor": "#533",
+                "groupcolor": "#A88",
+                "color": "#322"
+              },
+              "tabXOffset": 10
+            },
+            "widgets_values": [
+              "consistence_edit_v2.safetensors",
+              0.10000000000000002
+            ],
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 513,
+            "type": "LoraLoaderModelOnly",
+            "pos": [
+              9512.276444765837,
+              -4526.503513117584
+            ],
+            "size": [
+              359.8355835097191,
+              45
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 6,
+            "mode": 0,
+            "inputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 732
+              }
+            ],
+            "outputs": [
+              {
+                "label": "模型",
+                "localized_name": "模型",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  733
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.7.0",
+              "Node name for S&R": "LoraLoaderModelOnly",
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "Qwen-Edit-2509-Multiple-angles.safetensors",
+              1.0000000000000002
+            ]
+          },
+          {
+            "id": 512,
+            "type": "LoraLoaderModelOnly",
+            "pos": [
+              9513.850394662759,
+              -4533.207943077895
+            ],
+            "size": [
+              310,
+              45
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 5,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 731
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "模型",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  732
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.50",
+              "Node name for S&R": "LoraLoaderModelOnly",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "lora_name": true,
+                  "strength_model": true
+                },
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "models": [
+                {
+                  "name": "Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors",
+                  "url": "https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Edit-2509/Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors",
+                  "directory": "loras"
+                }
+              ],
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors",
+              1
+            ]
+          },
+          {
+            "id": 511,
+            "type": "UNETLoader",
+            "pos": [
+              9516.390061359085,
+              -4528.012741632233
+            ],
+            "size": [
+              330,
+              45
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 3,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "模型",
+                "name": "MODEL",
+                "type": "MODEL",
+                "slot_index": 0,
+                "links": [
+                  731
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.48",
+              "Node name for S&R": "UNETLoader",
+              "ue_properties": {
+                "version": "7.5.2",
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {}
+              },
+              "models": [
+                {
+                  "name": "qwen_image_edit_2509_fp8_e4m3fn.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_edit_2509_fp8_e4m3fn.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ],
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              "qwen_image_edit_2509_fp8_e4m3fn.safetensors",
+              "default"
+            ]
+          },
+          {
+            "id": 516,
+            "type": "CFGNorm",
+            "pos": [
+              9533.530983076495,
+              -4517.385199583705
+            ],
+            "size": [
+              290,
+              34
+            ],
+            "flags": {
+              "collapsed": true,
+              "pinned": true
+            },
+            "order": 9,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "模型",
+                "name": "model",
+                "type": "MODEL",
+                "link": 735
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "模型",
+                "name": "patched_model",
+                "type": "MODEL",
+                "links": [
+                  736
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.3.50",
+              "Node name for S&R": "CFGNorm",
+              "ue_properties": {
+                "widget_ue_connectable": {
+                  "strength": true
+                },
+                "version": "7.5.2",
+                "input_ue_unconnectable": {}
+              },
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65
+            },
+            "widgets_values": [
+              1
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 753,
+            "origin_id": 528,
+            "origin_slot": 0,
+            "target_id": 527,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 750,
+            "origin_id": 527,
+            "origin_slot": 0,
+            "target_id": 526,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 751,
+            "origin_id": 522,
+            "origin_slot": 0,
+            "target_id": 526,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 752,
+            "origin_id": 522,
+            "origin_slot": 1,
+            "target_id": 526,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 748,
+            "origin_id": 517,
+            "origin_slot": 0,
+            "target_id": 525,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 749,
+            "origin_id": 520,
+            "origin_slot": 0,
+            "target_id": 525,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 745,
+            "origin_id": 519,
+            "origin_slot": 0,
+            "target_id": 524,
+            "target_slot": 0,
+            "type": "CLIP"
+          },
+          {
+            "id": 746,
+            "origin_id": 520,
+            "origin_slot": 0,
+            "target_id": 524,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 747,
+            "origin_id": 523,
+            "origin_slot": 0,
+            "target_id": 524,
+            "target_slot": 2,
+            "type": "IMAGE"
+          },
+          {
+            "id": 744,
+            "origin_id": 521,
+            "origin_slot": 0,
+            "target_id": 522,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 740,
+            "origin_id": 519,
+            "origin_slot": 0,
+            "target_id": 518,
+            "target_slot": 0,
+            "type": "CLIP"
+          },
+          {
+            "id": 741,
+            "origin_id": 520,
+            "origin_slot": 0,
+            "target_id": 518,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 742,
+            "origin_id": 521,
+            "origin_slot": 0,
+            "target_id": 518,
+            "target_slot": 3,
+            "type": "IMAGE"
+          },
+          {
+            "id": 743,
+            "origin_id": 526,
+            "origin_slot": 0,
+            "target_id": 518,
+            "target_slot": 5,
+            "type": "STRING"
+          },
+          {
+            "id": 736,
+            "origin_id": 516,
+            "origin_slot": 0,
+            "target_id": 517,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 737,
+            "origin_id": 518,
+            "origin_slot": 0,
+            "target_id": 517,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 738,
+            "origin_id": 524,
+            "origin_slot": 0,
+            "target_id": 517,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 739,
+            "origin_id": 526,
+            "origin_slot": 3,
+            "target_id": 517,
+            "target_slot": 3,
+            "type": "LATENT"
+          },
+          {
+            "id": 734,
+            "origin_id": 514,
+            "origin_slot": 0,
+            "target_id": 515,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 733,
+            "origin_id": 513,
+            "origin_slot": 0,
+            "target_id": 514,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 732,
+            "origin_id": 512,
+            "origin_slot": 0,
+            "target_id": 513,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 731,
+            "origin_id": 511,
+            "origin_slot": 0,
+            "target_id": 512,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 735,
+            "origin_id": 515,
+            "origin_slot": 0,
+            "target_id": 516,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 756,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 528,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 755,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 523,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 754,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 518,
+            "target_slot": 2,
+            "type": "IMAGE"
+          },
+          {
+            "id": 761,
+            "origin_id": 525,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG"
+        }
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.45,
+      "offset": [
+        -7038.740002280318,
+        6810.21469405113
+      ]
+    },
+    "frontendVersion": "1.36.14",
+    "workflowRendererVersion": "LG",
+    "links_added_by_ue": [],
+    "VHS_KeepIntermediate": true,
+    "ue_links": [],
+    "VHS_MetadataImage": true,
+    "0246.VERSION": [
+      0,
+      0,
+      4
+    ],
+    "VHS_latentpreviewrate": 0,
+    "VHS_latentpreview": false
+  },
+  "version": 0.4
+}
