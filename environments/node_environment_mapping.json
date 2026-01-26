@@ -75,7 +75,6 @@
     "comfy-mtb",
     "EasyComfy",
     "wan22_prompt_selector",
-    "ComfyUI_ASR",
     "ComfyMath",
     "ComfyUI_KimNodes",
     "comfyui-videohelpersuite",
@@ -183,7 +182,6 @@
     "ComfyUI-MelBandRoFormer",
     "comfyui-prompt-composer",
     "comfyui_face_parsing",
-    "ComfyUI_PuLID_Flux_ll",
     "comfyui-propost",
     "AuraSR-ComfyUI",
     "ComfyUI-TeaCacheHunyuanVideo",
@@ -263,7 +261,6 @@
     "ComfyUI-PainterLTXV2",
     "wlsh_nodes",
     "ComfyUI-TagClassifier",
-    "ComfyUI_FoleyCrafter",
     "ControlFlowUtils",
     "ComfyUI-Image-Selector",
     "comfyui-basic-math",
@@ -307,7 +304,7 @@
     "ModelCheckeBackend",
     "ComfyUI-HunyuanVideo-Nyan-24-Dec-24"
   ],
-  "numpy1": [
+  "numpy2": [
     "ComfyUI_OmniGen_Wrapper",
     "Comfyui-SecNodes",
     "comfyui_controlnet_aux",
@@ -327,9 +324,12 @@
     "Lora-Training-in-Comfy"
   ],
   "moviepy1": [
-    "ComfyUI_Fill-Nodes"
+    "ComfyUI_Fill-Nodes",
+    "ComfyUI_FoleyCrafter",
+    "ComfyUI_ASR"
   ],
   "special_versions": [
+    "ComfyUI_PuLID_Flux_ll",
     "ComfyUI-MMAudio",
     "comfyui-KJNodes",
     "comfyui_openvino",

@@ -1,6 +1,0 @@
-ray==2.48.0; sys_platform == "linux"
-xfuser>=0.4.4; sys_platform == "linux"
-wobs
-opentelemetry-sdk
-nvidia-ml-py
-sageattention
