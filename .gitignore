@@ -25,5 +25,12 @@ openapi.yaml
 filtered-openapi.yaml
 uv.lock
 
+# Claude Code local settings (may contain tokens)
+.claude/
+
+# Pip cache and temp
+.pip-cache/
+.tmp/
+
 # Node management logs (keep scripts and docs)
 /node_management/logs/

@@ -1,0 +1,1758 @@
+{
+  "id": "726ff498-ae06-4dea-9af6-3915c6f3db6a",
+  "revision": 0,
+  "last_node_id": 28,
+  "last_link_id": 41,
+  "nodes": [
+    {
+      "id": 10,
+      "type": "SUPIR_Upscale",
+      "pos": [
+        197.08070373535156,
+        -74.53304290771484
+      ],
+      "size": [
+        393.0082092285156,
+        881.7218627929688
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 2,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 14
+        },
+        {
+          "label": "captions",
+          "name": "captions",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "label": "SUPIR模型",
+          "name": "supir_model",
+          "type": "COMBO",
+          "widget": {
+            "name": "supir_model"
+          },
+          "link": null
+        },
+        {
+          "label": "SDXL模型",
+          "name": "sdxl_model",
+          "type": "COMBO",
+          "widget": {
+            "name": "sdxl_model"
+          },
+          "link": null
+        },
+        {
+          "label": "随机种",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "label": "缩放方法",
+          "name": "resize_method",
+          "type": "COMBO",
+          "widget": {
+            "name": "resize_method"
+          },
+          "link": null
+        },
+        {
+          "label": "缩放系数",
+          "name": "scale_by",
+          "type": "FLOAT",
+          "widget": {
+            "name": "scale_by"
+          },
+          "link": null
+        },
+        {
+          "label": "步数",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "label": "恢复缩放",
+          "name": "restoration_scale",
+          "type": "FLOAT",
+          "widget": {
+            "name": "restoration_scale"
+          },
+          "link": null
+        },
+        {
+          "label": "CFG缩放",
+          "name": "cfg_scale",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg_scale"
+          },
+          "link": null
+        },
+        {
+          "label": "正面提示词",
+          "name": "a_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "a_prompt"
+          },
+          "link": null
+        },
+        {
+          "label": "负面提示词",
+          "name": "n_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "n_prompt"
+          },
+          "link": null
+        },
+        {
+          "label": "s_churn",
+          "name": "s_churn",
+          "type": "INT",
+          "widget": {
+            "name": "s_churn"
+          },
+          "link": null
+        },
+        {
+          "label": "噪波量",
+          "name": "s_noise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "s_noise"
+          },
+          "link": null
+        },
+        {
+          "label": "控制缩放",
+          "name": "control_scale",
+          "type": "FLOAT",
+          "widget": {
+            "name": "control_scale"
+          },
+          "link": null
+        },
+        {
+          "label": "颜色修复类型",
+          "name": "color_fix_type",
+          "type": "COMBO",
+          "widget": {
+            "name": "color_fix_type"
+          },
+          "link": null
+        },
+        {
+          "label": "保持模型加载",
+          "name": "keep_model_loaded",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "keep_model_loaded"
+          },
+          "link": null
+        },
+        {
+          "label": "分块VAE",
+          "name": "use_tiled_vae",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "use_tiled_vae"
+          },
+          "link": null
+        },
+        {
+          "label": "解码分块尺寸Latent",
+          "name": "decoder_tile_size_latent",
+          "type": "INT",
+          "widget": {
+            "name": "decoder_tile_size_latent"
+          },
+          "link": null
+        },
+        {
+          "label": "剪枝类型",
+          "name": "diffusion_dtype",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "diffusion_dtype"
+          },
+          "link": null
+        },
+        {
+          "label": "编码剪枝",
+          "name": "encoder_dtype",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "encoder_dtype"
+          },
+          "link": null
+        },
+        {
+          "label": "批次大小",
+          "name": "batch_size",
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "batch_size"
+          },
+          "link": null
+        },
+        {
+          "label": "使用分块采样",
+          "name": "use_tiled_sampling",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "use_tiled_sampling"
+          },
+          "link": null
+        },
+        {
+          "label": "采样器分块尺寸",
+          "name": "sampler_tile_size",
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "sampler_tile_size"
+          },
+          "link": null
+        },
+        {
+          "label": "采样器分块步长",
+          "name": "sampler_tile_stride",
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "sampler_tile_stride"
+          },
+          "link": null
+        },
+        {
+          "label": "fp8_unet",
+          "name": "fp8_unet",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "fp8_unet"
+          },
+          "link": null
+        },
+        {
+          "label": "fp8_vae",
+          "name": "fp8_vae",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "fp8_vae"
+          },
+          "link": null
+        },
+        {
+          "label": "采样器",
+          "name": "sampler",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "upscaled_image",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            10
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-supir",
+        "ver": "c5cb1ce099c56c2bdea57e19beb5105bdaa7c429",
+        "Node name for S&R": "SUPIR_Upscale",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "SUPIR-v0F_fp16.safetensors",
+        "真境写真XL Apex | 商业电商摄影真实写实大师_真境写真XL_v4",
+        299682023802884,
+        "randomize",
+        "lanczos",
+        2,
+        45,
+        5,
+        4,
+        "high quality, detailed",
+        "bad quality, blurry, messy",
+        5,
+        1.003,
+        1,
+        4,
+        0,
+        "Wavelet",
+        true,
+        true,
+        512,
+        "",
+        "bf16",
+        "bf16",
+        1,
+        false,
+        1024,
+        512,
+        false,
+        false,
+        "RestoreEDMSampler"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "PreviewImage",
+      "pos": [
+        631.0806884765625,
+        -63.53303527832031
+      ],
+      "size": [
+        234.8365478515625,
+        308.9131774902344
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 2,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 10
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "PreviewImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 15,
+      "type": "SUPIR_sample",
+      "pos": [
+        462.9203186035156,
+        -890.778564453125
+      ],
+      "size": [
+        315,
+        454
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "SUPIR模型",
+          "name": "SUPIR_model",
+          "type": "SUPIRMODEL",
+          "link": 17
+        },
+        {
+          "label": "Latent",
+          "name": "latents",
+          "type": "LATENT",
+          "link": 23
+        },
+        {
+          "label": "正面条件",
+          "name": "positive",
+          "type": "SUPIR_cond_pos",
+          "link": 18
+        },
+        {
+          "label": "负面条件",
+          "name": "negative",
+          "type": "SUPIR_cond_neg",
+          "link": 19
+        },
+        {
+          "label": "随机种",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "label": "步数",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "label": "起始CFG缩放",
+          "name": "cfg_scale_start",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg_scale_start"
+          },
+          "link": null
+        },
+        {
+          "label": "结束CFG缩放",
+          "name": "cfg_scale_end",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg_scale_end"
+          },
+          "link": null
+        },
+        {
+          "label": "EDM_s_churn",
+          "name": "EDM_s_churn",
+          "type": "INT",
+          "widget": {
+            "name": "EDM_s_churn"
+          },
+          "link": null
+        },
+        {
+          "label": "噪波量",
+          "name": "s_noise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "s_noise"
+          },
+          "link": null
+        },
+        {
+          "label": "DPMPP_eta",
+          "name": "DPMPP_eta",
+          "type": "FLOAT",
+          "widget": {
+            "name": "DPMPP_eta"
+          },
+          "link": null
+        },
+        {
+          "label": "起始控制缩放",
+          "name": "control_scale_start",
+          "type": "FLOAT",
+          "widget": {
+            "name": "control_scale_start"
+          },
+          "link": null
+        },
+        {
+          "label": "结束控制缩放",
+          "name": "control_scale_end",
+          "type": "FLOAT",
+          "widget": {
+            "name": "control_scale_end"
+          },
+          "link": null
+        },
+        {
+          "label": "恢复CFG",
+          "name": "restore_cfg",
+          "type": "FLOAT",
+          "widget": {
+            "name": "restore_cfg"
+          },
+          "link": null
+        },
+        {
+          "label": "保持模型加载",
+          "name": "keep_model_loaded",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "keep_model_loaded"
+          },
+          "link": null
+        },
+        {
+          "label": "采样器",
+          "name": "sampler",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler"
+          },
+          "link": null
+        },
+        {
+          "label": "采样器分块尺寸",
+          "name": "sampler_tile_size",
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "sampler_tile_size"
+          },
+          "link": null
+        },
+        {
+          "label": "采样器分块步长",
+          "name": "sampler_tile_stride",
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "sampler_tile_stride"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Latent",
+          "name": "latent",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            15
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-supir",
+        "ver": "c5cb1ce099c56c2bdea57e19beb5105bdaa7c429",
+        "Node name for S&R": "SUPIR_sample",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        960959766494291,
+        "randomize",
+        45,
+        4,
+        4,
+        5,
+        1.0030000000000001,
+        1,
+        1,
+        1,
+        5,
+        false,
+        "RestoreEDMSampler",
+        1024,
+        512
+      ]
+    },
+    {
+      "id": 19,
+      "type": "SUPIR_conditioner",
+      "pos": [
+        122,
+        -682
+      ],
+      "size": [
+        306.2409973144531,
+        255.43145751953125
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "SUPIR_model",
+          "type": "SUPIRMODEL",
+          "link": 27
+        },
+        {
+          "label": "Latent",
+          "name": "latents",
+          "type": "LATENT",
+          "link": 26
+        },
+        {
+          "label": "captions",
+          "name": "captions",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "label": "正面提示词",
+          "name": "positive_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "positive_prompt"
+          },
+          "link": null
+        },
+        {
+          "label": "负面提示词",
+          "name": "negative_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "negative_prompt"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "正面条件",
+          "name": "positive",
+          "type": "SUPIR_cond_pos",
+          "links": [
+            18
+          ]
+        },
+        {
+          "label": "负面条件",
+          "name": "negative",
+          "type": "SUPIR_cond_neg",
+          "links": [
+            19
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-supir",
+        "ver": "c5cb1ce099c56c2bdea57e19beb5105bdaa7c429",
+        "Node name for S&R": "SUPIR_conditioner",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "high quality, detailed",
+        "bad quality, blurry, messy"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 27,
+      "type": "Image Comparer (rgthree)",
+      "pos": [
+        1174,
+        -897
+      ],
+      "size": [
+        451.8001403808594,
+        557.7227172851562
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "label": "图像_A",
+          "name": "image_a",
+          "type": "IMAGE",
+          "link": 39
+        },
+        {
+          "dir": 3,
+          "label": "图像_B",
+          "name": "image_b",
+          "type": "IMAGE",
+          "link": 40
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "8ff50e4521881eca1fe26aec9615fc9362474931",
+        "comparer_mode": "Slide",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        [
+          {
+            "name": "A",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_gvuvr_00001_.png&type=temp&subfolder=&rand=0.3227387427587257"
+          },
+          {
+            "name": "B",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_gvuvr_00002_.png&type=temp&subfolder=&rand=0.3804350881902049"
+          }
+        ]
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 18,
+      "type": "SUPIR_model_loader_v2",
+      "pos": [
+        122.17261505126953,
+        -898.65478515625
+      ],
+      "size": [
+        315,
+        170
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 20
+        },
+        {
+          "label": "CLIP",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 21
+        },
+        {
+          "label": "VAE",
+          "name": "vae",
+          "type": "VAE",
+          "link": 22
+        },
+        {
+          "label": "SUPIR模型",
+          "name": "supir_model",
+          "type": "COMBO",
+          "widget": {
+            "name": "supir_model"
+          },
+          "link": null
+        },
+        {
+          "label": "fp8_unet",
+          "name": "fp8_unet",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "fp8_unet"
+          },
+          "link": null
+        },
+        {
+          "label": "剪枝类型",
+          "name": "diffusion_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "diffusion_dtype"
+          },
+          "link": null
+        },
+        {
+          "label": "高显存",
+          "name": "high_vram",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "high_vram"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "SUPIR模型",
+          "name": "SUPIR_model",
+          "type": "SUPIRMODEL",
+          "links": [
+            17,
+            27
+          ]
+        },
+        {
+          "label": "SUPIR_VAE",
+          "name": "SUPIR_VAE",
+          "type": "SUPIRVAE",
+          "slot_index": 1,
+          "links": [
+            28,
+            29
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-supir",
+        "ver": "c5cb1ce099c56c2bdea57e19beb5105bdaa7c429",
+        "Node name for S&R": "SUPIR_model_loader_v2",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "SUPIR-v0F_fp16.safetensors",
+        false,
+        "fp16",
+        false
+      ]
+    },
+    {
+      "id": 12,
+      "type": "LoadImage",
+      "pos": [
+        -325.91925048828125,
+        -61.53303527832031
+      ],
+      "size": [
+        503.6949462890625,
+        802.094970703125
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            13
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "LoadImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "1728390788337.png",
+        "image"
+      ]
+    },
+    {
+      "id": 14,
+      "type": "ImageResize+",
+      "pos": [
+        -572.9193115234375,
+        86.46698760986328
+      ],
+      "size": [
+        210,
+        343.9461669921875
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 3,
+      "mode": 2,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 13
+        },
+        {
+          "label": "宽度",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "label": "高度",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "label": "插值",
+          "name": "interpolation",
+          "type": "COMBO",
+          "widget": {
+            "name": "interpolation"
+          },
+          "link": null
+        },
+        {
+          "label": "方法",
+          "name": "method",
+          "type": "COMBO",
+          "widget": {
+            "name": "method"
+          },
+          "link": null
+        },
+        {
+          "label": "条件",
+          "name": "condition",
+          "type": "COMBO",
+          "widget": {
+            "name": "condition"
+          },
+          "link": null
+        },
+        {
+          "label": "乘数",
+          "name": "multiple_of",
+          "type": "INT",
+          "widget": {
+            "name": "multiple_of"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            14
+          ]
+        },
+        {
+          "label": "宽度",
+          "name": "width",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "label": "高度",
+          "name": "height",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_essentials",
+        "ver": "9d9f4bedfc9f0321c19faf71855e228c93bd0dc9",
+        "Node name for S&R": "ImageResize+",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        1024,
+        1024,
+        "nearest",
+        "keep proportion",
+        "always",
+        0
+      ]
+    },
+    {
+      "id": 22,
+      "type": "SUPIR_first_stage",
+      "pos": [
+        -214,
+        -746
+      ],
+      "size": [
+        298.6155090332031,
+        170.16128540039062
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "SUPIR_VAE",
+          "name": "SUPIR_VAE",
+          "type": "SUPIRVAE",
+          "link": 29
+        },
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 35
+        },
+        {
+          "label": "分块VAE",
+          "name": "use_tiled_vae",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "use_tiled_vae"
+          },
+          "link": null
+        },
+        {
+          "label": "编码分块尺寸",
+          "name": "encoder_tile_size",
+          "type": "INT",
+          "widget": {
+            "name": "encoder_tile_size"
+          },
+          "link": null
+        },
+        {
+          "label": "解码分块尺寸",
+          "name": "decoder_tile_size",
+          "type": "INT",
+          "widget": {
+            "name": "decoder_tile_size"
+          },
+          "link": null
+        },
+        {
+          "label": "编码剪枝",
+          "name": "encoder_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "encoder_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "SUPIR_VAE",
+          "name": "SUPIR_VAE",
+          "type": "SUPIRVAE",
+          "links": [
+            24
+          ]
+        },
+        {
+          "label": "图像",
+          "name": "denoised_image",
+          "type": "IMAGE",
+          "slot_index": 1,
+          "links": [
+            25
+          ]
+        },
+        {
+          "label": "Latent",
+          "name": "denoised_latents",
+          "type": "LATENT",
+          "slot_index": 2,
+          "links": [
+            26
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-supir",
+        "ver": "c5cb1ce099c56c2bdea57e19beb5105bdaa7c429",
+        "Node name for S&R": "SUPIR_first_stage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        true,
+        512,
+        512,
+        "bf16"
+      ]
+    },
+    {
+      "id": 21,
+      "type": "SUPIR_encode",
+      "pos": [
+        -32,
+        -746
+      ],
+      "size": [
+        315,
+        126
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "SUPIR_VAE",
+          "name": "SUPIR_VAE",
+          "type": "SUPIRVAE",
+          "link": 24
+        },
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 25
+        },
+        {
+          "label": "分块VAE",
+          "name": "use_tiled_vae",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "use_tiled_vae"
+          },
+          "link": null
+        },
+        {
+          "label": "编码分块尺寸",
+          "name": "encoder_tile_size",
+          "type": "INT",
+          "widget": {
+            "name": "encoder_tile_size"
+          },
+          "link": null
+        },
+        {
+          "label": "编码剪枝",
+          "name": "encoder_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "encoder_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Latent",
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            23
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-supir",
+        "ver": "c5cb1ce099c56c2bdea57e19beb5105bdaa7c429",
+        "Node name for S&R": "SUPIR_encode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        true,
+        512,
+        "bf16"
+      ]
+    },
+    {
+      "id": 25,
+      "type": "ImageResize+",
+      "pos": [
+        -225,
+        -670
+      ],
+      "size": [
+        325.4756164550781,
+        222.41375732421875
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 34
+        },
+        {
+          "label": "宽度",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "label": "高度",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "label": "插值",
+          "name": "interpolation",
+          "type": "COMBO",
+          "widget": {
+            "name": "interpolation"
+          },
+          "link": null
+        },
+        {
+          "label": "方法",
+          "name": "method",
+          "type": "COMBO",
+          "widget": {
+            "name": "method"
+          },
+          "link": null
+        },
+        {
+          "label": "条件",
+          "name": "condition",
+          "type": "COMBO",
+          "widget": {
+            "name": "condition"
+          },
+          "link": null
+        },
+        {
+          "label": "乘数",
+          "name": "multiple_of",
+          "type": "INT",
+          "widget": {
+            "name": "multiple_of"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            35
+          ]
+        },
+        {
+          "label": "宽度",
+          "name": "width",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "label": "高度",
+          "name": "height",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_essentials",
+        "ver": "9d9f4bedfc9f0321c19faf71855e228c93bd0dc9",
+        "Node name for S&R": "ImageResize+",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        2056,
+        2056,
+        "nearest",
+        "keep proportion",
+        "always",
+        0
+      ]
+    },
+    {
+      "id": 16,
+      "type": "SUPIR_decode",
+      "pos": [
+        811.5736083984375,
+        -892.2626342773438
+      ],
+      "size": [
+        315,
+        102
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "SUPIR_VAE",
+          "name": "SUPIR_VAE",
+          "type": "SUPIRVAE",
+          "link": 28
+        },
+        {
+          "label": "Latent",
+          "name": "latents",
+          "type": "LATENT",
+          "link": 15
+        },
+        {
+          "label": "分块VAE",
+          "name": "use_tiled_vae",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "use_tiled_vae"
+          },
+          "link": null
+        },
+        {
+          "label": "解码分块尺寸",
+          "name": "decoder_tile_size",
+          "type": "INT",
+          "widget": {
+            "name": "decoder_tile_size"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            39,
+            41
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-supir",
+        "ver": "c5cb1ce099c56c2bdea57e19beb5105bdaa7c429",
+        "Node name for S&R": "SUPIR_decode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        true,
+        512
+      ]
+    },
+    {
+      "id": 28,
+      "type": "SaveImage",
+      "pos": [
+        814,
+        -716
+      ],
+      "size": [
+        327.0755615234375,
+        375.6872253417969
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 41
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "SaveImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "ComfyUI"
+      ]
+    },
+    {
+      "id": 23,
+      "type": "LoadImage",
+      "pos": [
+        -606,
+        -907
+      ],
+      "size": [
+        347.8714599609375,
+        574.5123291015625
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            34,
+            40
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "LoadImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "ˆ𓂂ɞ̴̶̷ . ɞ̴̶̷𓂂 ྀིྀིྀིྀི_3_我不_来自小红书网页版.jpg",
+        "image"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 20,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        -221,
+        -898
+      ],
+      "size": [
+        315,
+        98
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            20
+          ]
+        },
+        {
+          "label": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 1,
+          "links": [
+            21
+          ]
+        },
+        {
+          "label": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 2,
+          "links": [
+            22
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "CheckpointLoaderSimple",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "写实大模型sdxlYamersRealistic5_v5Rundiffusion.safetensors"
+      ]
+    }
+  ],
+  "links": [
+    [
+      10,
+      10,
+      0,
+      11,
+      0,
+      "IMAGE"
+    ],
+    [
+      13,
+      12,
+      0,
+      14,
+      0,
+      "IMAGE"
+    ],
+    [
+      14,
+      14,
+      0,
+      10,
+      0,
+      "IMAGE"
+    ],
+    [
+      15,
+      15,
+      0,
+      16,
+      1,
+      "LATENT"
+    ],
+    [
+      17,
+      18,
+      0,
+      15,
+      0,
+      "SUPIRMODEL"
+    ],
+    [
+      18,
+      19,
+      0,
+      15,
+      2,
+      "SUPIR_cond_pos"
+    ],
+    [
+      19,
+      19,
+      1,
+      15,
+      3,
+      "SUPIR_cond_neg"
+    ],
+    [
+      20,
+      20,
+      0,
+      18,
+      0,
+      "MODEL"
+    ],
+    [
+      21,
+      20,
+      1,
+      18,
+      1,
+      "CLIP"
+    ],
+    [
+      22,
+      20,
+      2,
+      18,
+      2,
+      "VAE"
+    ],
+    [
+      23,
+      21,
+      0,
+      15,
+      1,
+      "LATENT"
+    ],
+    [
+      24,
+      22,
+      0,
+      21,
+      0,
+      "SUPIRVAE"
+    ],
+    [
+      25,
+      22,
+      1,
+      21,
+      1,
+      "IMAGE"
+    ],
+    [
+      26,
+      22,
+      2,
+      19,
+      1,
+      "LATENT"
+    ],
+    [
+      27,
+      18,
+      0,
+      19,
+      0,
+      "SUPIRMODEL"
+    ],
+    [
+      28,
+      18,
+      1,
+      16,
+      0,
+      "SUPIRVAE"
+    ],
+    [
+      29,
+      18,
+      1,
+      22,
+      0,
+      "SUPIRVAE"
+    ],
+    [
+      34,
+      23,
+      0,
+      25,
+      0,
+      "IMAGE"
+    ],
+    [
+      35,
+      25,
+      0,
+      22,
+      1,
+      "IMAGE"
+    ],
+    [
+      39,
+      16,
+      0,
+      27,
+      0,
+      "IMAGE"
+    ],
+    [
+      40,
+      23,
+      0,
+      27,
+      1,
+      "IMAGE"
+    ],
+    [
+      41,
+      16,
+      0,
+      28,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "方式一（右键此处禁用组）",
+      "bounding": [
+        -621,
+        -1037,
+        2459,
+        750
+      ],
+      "color": "#3f789e",
+      "font_size": 50,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "方式二（右键此处启用组）",
+      "bounding": [
+        -616.9193115234375,
+        -214.53302001953125,
+        2469.107666015625,
+        1119.4566650390625
+      ],
+      "color": "#3f789e",
+      "font_size": 50,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.45,
+      "offset": [
+        1226.0038859049478,
+        1350.5261789957676
+      ]
+    },
+    "0246.VERSION": [
+      0,
+      0,
+      4
+    ],
+    "workflowRendererVersion": "LG",
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "frontendVersion": "1.39.0",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

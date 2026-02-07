@@ -1,0 +1,1000 @@
+{
+  "id": "cff3c9b6-230e-4a46-a631-034aab0083f8",
+  "revision": 0,
+  "last_node_id": 65,
+  "last_link_id": 60,
+  "nodes": [
+    {
+      "id": 7,
+      "type": "EmptyLatentImage",
+      "pos": [
+        -1640,
+        -120
+      ],
+      "size": [
+        340,
+        110
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "宽度",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 59
+        },
+        {
+          "label": "高度",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 60
+        },
+        {
+          "label": "批次大小",
+          "name": "batch_size",
+          "type": "INT",
+          "widget": {
+            "name": "batch_size"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "EmptyLatentImage",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        720,
+        1280,
+        1
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 60,
+      "type": "CR Prompt List",
+      "pos": [
+        -2010,
+        -320
+      ],
+      "size": [
+        360,
+        1470
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "multiline_text",
+          "type": "STRING",
+          "widget": {
+            "name": "multiline_text"
+          },
+          "link": 57
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "shape": 6,
+          "type": "STRING",
+          "links": [
+            55,
+            56
+          ]
+        },
+        {
+          "name": "body_text",
+          "shape": 6,
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "label": "显示帮助",
+          "name": "show_help",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
+        "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+        "Node name for S&R": "CR Prompt List",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "",
+        "一张超写实的特写肖像，描绘了一位面对风暴的年迈渔夫。雨滴划过他饱经风霜的脸庞，积聚在诉说着海洋故事的深深皱纹里。他穿着一件质感鲜明的亮黄色雨衣，与背景中动荡海洋的深沉忧郁的蓝色和灰色形成对比。他的眼神锐利如钢，反射出一生的坚韧。光线充满戏剧性，一道闪电照亮了他的侧脸，突出了皮肤的粗糙质感和胡须上的水珠。电影级8k分辨率。\n一幅新海诚风格的高质量动漫插画。一位充满活力的粉发高中女生站在黄金时段的火车站台上。她撑着一把透明雨伞，捕捉着夕阳温暖的橙色和紫色色调。樱花花瓣在空中飘落，与镜头光斑效果混合。背景是细节丰富、连绵不断的城市景观，电线和远处的摩天大楼在充满活力的天空下形成剪影。氛围怀旧而感性，拥有极其细腻的光影和云层渲染。\n一个坚毅的赛博朋克场景，描绘了一位半机械修理工在霓虹灯照耀的小巷里修理未来的悬浮摩托。修理工有一只带有外露线路和液压装置的机械手臂，手里拿着一把发光的等离子扳手。小巷潮湿且反光，映照着上方悬挂的日语汉字粉色和蓝色霓虹灯招牌。蒸汽从地面的通风口升起。悬浮摩托虽然时尚但已有磨损，划痕和污垢增添了真实感。整体风格具有电影感、黑暗且细节丰富，强调高科技机械与城市衰败之间的对比。\n黑暗奇幻概念艺术。一位身穿破旧银甲的孤独骑士站在破碎的悬崖边缘，俯瞰着巨大的、充满迷雾的深渊。从迷雾中浮现出一只由阴影和黑曜石组成的巨大的远古巨龙，它的眼睛闪烁着威胁的猩红光芒。骑士手持一把发出微弱神圣蓝光的剑，这是场景中唯一的希望之源。环境哥特式且荒凉，有扭曲的枯树和锯齿状的岩石。情绪是不祥且史诗般的，用厚重的阴影和戏剧性的比例描绘。\n一幅异想天开的3D渲染图，风格类似于高预算动画电影（如皮克斯或迪士尼）。一只毛茸茸的圆润仓鼠戴着微小的厨师帽，在一个建在挖空南瓜里的微型厨房里搅拌一锅汤。厨房温暖舒适，由烛光照亮。汤锅是用橡子壳做的。豌豆和胡萝卜片等蔬菜在仓鼠旁边显得过大。质感柔软且触感极佳，仓鼠的皮毛和南瓜果肉上有次表面散射效果。光线温暖、诱人且神奇。\n一个超现实的梦幻景观，以水晶和紫水晶构成的浮空岛屿为特色。瀑布从岛屿倾泻而下，落入下方的云海中，但水流在落下时变成了成群的蓝色蝴蝶。天空是柔和的粉色、淡紫色和柔和的青色的渐变，可以看到两个月亮——一个巨大且有陨石坑，另一个小而光滑。在前景中，一个透明的玻璃楼梯盘旋上升，通向最大的岛屿。风格空灵、流畅且富有想象力，唤起一种惊奇和宁静的感觉。\n一张复古的1980年代合成波美学照片。一辆德罗宁跑车沿着网格线的公路驶向一个巨大的落日，落日带有复古的渐变条纹。棕榈树排列在路边，但它们是由霓虹紫色线框构成的。天空是深邃的星空虚空。图像具有轻微的VHS颗粒效果和色差，以增强复古感。颜色以电光蓝、热粉色和夕阳橙为主。\n一张在黑暗、长满苔藓的森林中发光的生物发光蘑菇簇的微距摄影照片。蘑菇从菌盖下发出柔和、空灵的蓝光。一只带有金色壳的微小精致蜗牛正慢慢爬上最大蘑菇的茎。周围苔藓上的露珠反射着蓝光，在背景中营造出闪闪发光的散景效果。景深非常浅，使蜗牛和蘑菇保持清晰，同时将黑暗的森林背景模糊成神秘的形状。\n一幅色彩丰富、质感强烈的油画，描绘了黄昏时分繁忙的维多利亚时代街道场景。煤气灯在鹅卵石街道上投下温暖的黄色光芒，倒映在水坑中。马车和戴着高顶礼帽、穿着长裙的人们在雾中穿梭。笔触清晰且富有表现力，让人联想到印象派，捕捉运动和氛围而非完美的照片写实主义。调色板使用深棕色、雾灰色和温暖的赭石色。\n一张宁静的现代禅宗客厅建筑摄影照片。房间设有落地玻璃墙，可望见雨中的竹园。室内设计极简主义，配有低矮的米色家具、天然木条墙和抛光混凝土地板。一套陶瓷茶具放在再生木咖啡桌上，茶杯冒着热气。光线柔和漫射，来自外面的阴天，营造出一种平静、冥想的氛围。",
+        "",
+        0,
+        1000
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 61,
+      "type": "easy showAnything",
+      "pos": [
+        -1640,
+        30
+      ],
+      "size": [
+        340,
+        1120
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "输入任何",
+          "name": "anything",
+          "shape": 7,
+          "type": "*",
+          "link": 55
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "b6bb4a3055adc718ec98befee233f8b05c778465",
+        "Node name for S&R": "easy showAnything",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "玄色暗纹长袍男子立于山巅松林前，束发金冠嵌墨玉，左额细小竖疤清晰可见，狭长丹凤眼凝视前方，右手中握黑檀剑鞘朱砂穗剑，玄色布靴稳踏地面；身旁素白衣裙女子半挽青丝插羊脂玉簪，柳叶眉轻扬，双手持淡青剑穗墨玉剑格双刃交叉而立，背景水墨泼洒山水如画，竹叶散落风中，云雾缭绕山腰，整体以张大千泼墨笔触勾廓、傅抱石写意衣袂，黑白灰主调唯朱砂红剑穗与墨玉点缀，构图稳定庄重，情绪静待爆发。"
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 8,
+      "type": "VAEDecode",
+      "pos": [
+        300,
+        280
+      ],
+      "size": [
+        290,
+        50
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "Latent",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 7
+        },
+        {
+          "label": "VAE",
+          "name": "vae",
+          "type": "VAE",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            21
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "VAEDecode",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 6,
+      "type": "ConditioningZeroOut",
+      "pos": [
+        300,
+        210
+      ],
+      "size": [
+        290,
+        30
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "条件",
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "label": "条件",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "ConditioningZeroOut",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 5,
+      "type": "CLIPTextEncode",
+      "pos": [
+        300,
+        50
+      ],
+      "size": [
+        290,
+        120
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "CLIP",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 2
+        },
+        {
+          "label": "文本",
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 56
+        }
+      ],
+      "outputs": [
+        {
+          "label": "条件",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            3,
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "CLIPTextEncode",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {
+            "text": true
+          },
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 2,
+      "type": "CLIPLoader",
+      "pos": [
+        300,
+        -200
+      ],
+      "size": [
+        290,
+        110
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "CLIP名称",
+          "name": "clip_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name"
+          },
+          "link": null
+        },
+        {
+          "label": "类型",
+          "name": "type",
+          "type": "COMBO",
+          "widget": {
+            "name": "type"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "CLIPLoader",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "qwen_3_4b.safetensors",
+        "qwen_image",
+        "default"
+      ]
+    },
+    {
+      "id": 1,
+      "type": "UNETLoader",
+      "pos": [
+        300,
+        -320
+      ],
+      "size": [
+        290,
+        82
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "UNET名称",
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "label": "剪枝类型",
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "weight_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "UNETLoader",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "z_image_turbo_bf16.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 20,
+      "type": "SaveImage",
+      "pos": [
+        -1290,
+        -320
+      ],
+      "size": [
+        1580,
+        1470
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 21
+        },
+        {
+          "label": "文件名前缀",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "SaveImage",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "ComfyUI"
+      ],
+      "color": "#2384ae",
+      "bgcolor": "#124459"
+    },
+    {
+      "id": 62,
+      "type": "ImpactInt",
+      "pos": [
+        -1640,
+        -320
+      ],
+      "size": [
+        340,
+        60
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "值",
+          "name": "value",
+          "type": "INT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "整数",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            59
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "705698faf242851881abd7d1e1774baa3cf47136",
+        "Node name for S&R": "ImpactInt",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        1280
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 63,
+      "type": "ImpactInt",
+      "pos": [
+        -1640,
+        -220
+      ],
+      "size": [
+        340,
+        60
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "值",
+          "name": "value",
+          "type": "INT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "整数",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            60
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "705698faf242851881abd7d1e1774baa3cf47136",
+        "Node name for S&R": "ImpactInt",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        720
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 55,
+      "type": "String Literal",
+      "pos": [
+        -2380,
+        -320
+      ],
+      "size": [
+        360,
+        1470
+      ],
+      "flags": {
+        "pinned": false
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "字符串",
+          "name": "string",
+          "type": "STRING",
+          "widget": {
+            "name": "string"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "字符串输出",
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            57
+          ]
+        }
+      ],
+      "title": "提示词 一行一个",
+      "properties": {
+        "cnr_id": "image-saver",
+        "ver": "65e6903eff274a50f8b5cd768f0f96baf37baea1",
+        "Node name for S&R": "String Literal",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "玄色暗纹长袍男子立于山巅松林前，束发金冠嵌墨玉，左额细小竖疤清晰可见，狭长丹凤眼凝视前方，右手中握黑檀剑鞘朱砂穗剑，玄色布靴稳踏地面；身旁素白衣裙女子半挽青丝插羊脂玉簪，柳叶眉轻扬，双手持淡青剑穗墨玉剑格双刃交叉而立，背景水墨泼洒山水如画，竹叶散落风中，云雾缭绕山腰，整体以张大千泼墨笔触勾廓、傅抱石写意衣袂，黑白灰主调唯朱砂红剑穗与墨玉点缀，构图稳定庄重，情绪静待爆发。"
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 3,
+      "type": "VAELoader",
+      "pos": [
+        300,
+        -50
+      ],
+      "size": [
+        290,
+        60
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "vae名称",
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "VAELoader",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "ae.safetensors"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "KSampler",
+      "pos": [
+        309.6874999999998,
+        370.71180555555577
+      ],
+      "size": [
+        290,
+        780
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        },
+        {
+          "label": "正面条件",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 3
+        },
+        {
+          "label": "负面条件",
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 5
+        },
+        {
+          "label": "Latent",
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 6
+        },
+        {
+          "label": "随机种",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "label": "步数",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "label": "CFG",
+          "name": "cfg",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "label": "采样器",
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        },
+        {
+          "label": "调度器",
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "label": "降噪",
+          "name": "denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            7
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "KSampler",
+        "ue_properties": {
+          "version": "7.5.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        581493387965875,
+        "fixed",
+        9,
+        1,
+        "dpmpp_sde",
+        "simple",
+        1
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      4,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      2,
+      0,
+      5,
+      0,
+      "CLIP"
+    ],
+    [
+      3,
+      5,
+      0,
+      4,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      4,
+      5,
+      0,
+      6,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      5,
+      6,
+      0,
+      4,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      6,
+      7,
+      0,
+      4,
+      3,
+      "LATENT"
+    ],
+    [
+      7,
+      4,
+      0,
+      8,
+      0,
+      "LATENT"
+    ],
+    [
+      8,
+      3,
+      0,
+      8,
+      1,
+      "VAE"
+    ],
+    [
+      21,
+      8,
+      0,
+      20,
+      0,
+      "IMAGE"
+    ],
+    [
+      55,
+      60,
+      0,
+      61,
+      0,
+      "*"
+    ],
+    [
+      56,
+      60,
+      0,
+      5,
+      1,
+      "STRING"
+    ],
+    [
+      57,
+      55,
+      0,
+      60,
+      0,
+      "STRING"
+    ],
+    [
+      59,
+      62,
+      0,
+      7,
+      0,
+      "INT"
+    ],
+    [
+      60,
+      63,
+      0,
+      7,
+      1,
+      "INT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 9,
+      "title": "回车换行转列表+智能优化列表提示词Z-Image-Turbo-LHSTW30M批量文生图-NF",
+      "bounding": [
+        -2400,
+        -400,
+        3010,
+        1570
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.45,
+      "offset": [
+        2097.0486111111118,
+        866.0590277777779
+      ]
+    },
+    "frontendVersion": "1.39.0",
+    "workflowRendererVersion": "LG",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true,
+    "ue_links": [],
+    "links_added_by_ue": []
+  },
+  "version": 0.4
+}

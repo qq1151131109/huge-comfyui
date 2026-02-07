@@ -1,0 +1,2046 @@
+{
+  "id": "657514a5-33b4-4b5e-9d47-1be28ec631f4",
+  "revision": 0,
+  "last_node_id": 371,
+  "last_link_id": 830,
+  "nodes": [
+    {
+      "id": 364,
+      "type": "ControlNetLoader",
+      "pos": [
+        -6680,
+        4190
+      ],
+      "size": [
+        315,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "ControlNet",
+          "name": "CONTROL_NET",
+          "type": "CONTROL_NET",
+          "slot_index": 0,
+          "links": [
+            816
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "ControlNetLoader",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "controlnet++SDXL_promax.safetensors"
+      ]
+    },
+    {
+      "id": 225,
+      "type": "BlendInpaint",
+      "pos": [
+        -6021,
+        4947
+      ],
+      "size": [
+        315,
+        142
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "局部重绘结果",
+          "name": "inpaint",
+          "type": "IMAGE",
+          "link": 830
+        },
+        {
+          "label": "原始图像",
+          "name": "original",
+          "type": "IMAGE",
+          "link": 520
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK",
+          "link": 521
+        },
+        {
+          "label": "原始位置信息",
+          "name": "origin",
+          "shape": 7,
+          "type": "VECTOR",
+          "link": 522
+        },
+        {
+          "label": "模糊范围",
+          "name": "kernel",
+          "type": "INT",
+          "widget": {
+            "name": "kernel"
+          },
+          "link": null
+        },
+        {
+          "label": "模糊强度",
+          "name": "sigma",
+          "type": "FLOAT",
+          "widget": {
+            "name": "sigma"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            509,
+            516
+          ]
+        },
+        {
+          "label": "MASK",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-brushnet",
+        "ver": "505d8ef917ddf3896afd1926770ecc9b099704e2",
+        "Node name for S&R": "BlendInpaint",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        30,
+        30
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 366,
+      "type": "AIO_Preprocessor",
+      "pos": [
+        -6670,
+        4290
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 4,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 815
+        },
+        {
+          "label": "预处理器",
+          "name": "preprocessor",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "preprocessor"
+          },
+          "link": null
+        },
+        {
+          "label": "分辨率",
+          "name": "resolution",
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "resolution"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            812,
+            814
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_controlnet_aux",
+        "ver": "cc6b232f4a47f0cdf70f4e1bfa24b74bd0d75bf1",
+        "Node name for S&R": "AIO_Preprocessor",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Zoe-DepthMapPreprocessor",
+        512
+      ]
+    },
+    {
+      "id": 357,
+      "type": "ControlNetApply",
+      "pos": [
+        -6680,
+        4420
+      ],
+      "size": [
+        317.4000244140625,
+        98
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 4,
+      "inputs": [
+        {
+          "label": "条件",
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 808
+        },
+        {
+          "label": "ControlNet",
+          "name": "control_net",
+          "type": "CONTROL_NET",
+          "link": 816
+        },
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 814
+        }
+      ],
+      "outputs": [
+        {
+          "label": "条件",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            809
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "ControlNetApply",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        0.8
+      ]
+    },
+    {
+      "id": 347,
+      "type": "PreviewImage",
+      "pos": [
+        -6303.1044921875,
+        4861.6005859375
+      ],
+      "size": [
+        210,
+        246
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 791
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "PreviewImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 345,
+      "type": "Mask Fill Holes",
+      "pos": [
+        -7218.39013671875,
+        4850.51904296875
+      ],
+      "size": [
+        210,
+        26
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "遮罩",
+          "name": "masks",
+          "type": "MASK",
+          "link": 823
+        }
+      ],
+      "outputs": [
+        {
+          "label": "遮罩",
+          "name": "MASKS",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            789,
+            790
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "was-node-suite-comfyui",
+        "ver": "ea935d1044ae5a26efa54ebeb18fe9020af49a45",
+        "Node name for S&R": "Mask Fill Holes",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 223,
+      "type": "CheckpointLoader|pysssss",
+      "pos": [
+        -7221.23388671875,
+        4926.0341796875
+      ],
+      "size": [
+        363.999755859375,
+        142
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "Checkpoint名称",
+          "name": "ckpt_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "ckpt_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            806
+          ]
+        },
+        {
+          "label": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 1,
+          "links": [
+            465,
+            466
+          ]
+        },
+        {
+          "label": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 2,
+          "links": [
+            488,
+            498
+          ]
+        },
+        {
+          "name": "example",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "CheckpointLoader|pysssss",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "juggernautXL_juggXIByRundiffusion.safetensors",
+        "[none]",
+        "[none]"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 219,
+      "type": "GrowMask",
+      "pos": [
+        -7209.83984375,
+        5120.89599609375
+      ],
+      "size": [
+        315,
+        82
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK",
+          "link": 789
+        }
+      ],
+      "outputs": [
+        {
+          "label": "遮罩",
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            518
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "GrowMask",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        20,
+        true
+      ]
+    },
+    {
+      "id": 224,
+      "type": "CutForInpaint",
+      "pos": [
+        -7207.595703125,
+        5262.0869140625
+      ],
+      "size": [
+        264.6874694824219,
+        122
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 517
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK",
+          "link": 518
+        },
+        {
+          "label": "宽度",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "label": "高度",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            505
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK",
+          "slot_index": 1,
+          "links": [
+            500,
+            506,
+            521
+          ]
+        },
+        {
+          "label": "原始位置信息",
+          "name": "origin",
+          "type": "VECTOR",
+          "slot_index": 2,
+          "links": [
+            522
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-brushnet",
+        "ver": "505d8ef917ddf3896afd1926770ecc9b099704e2",
+        "Node name for S&R": "CutForInpaint",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        1358,
+        1579
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 196,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -6829.70703125,
+        4935.51904296875
+      ],
+      "size": [
+        489.29974365234375,
+        181.13221740722656
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "CLIP",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 465
+        }
+      ],
+      "outputs": [
+        {
+          "label": "条件",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            808
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "CLIPTextEncode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 346,
+      "type": "MaskToImage",
+      "pos": [
+        -6973.443359375,
+        4838.14208984375
+      ],
+      "size": [
+        210,
+        26
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK",
+          "link": 790
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            791
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "MaskToImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 197,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -6831.43310546875,
+        5161.90966796875
+      ],
+      "size": [
+        250.97999572753906,
+        88
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "CLIP",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 466
+        }
+      ],
+      "outputs": [
+        {
+          "label": "条件",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            497
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "CLIPTextEncode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 211,
+      "type": "INPAINT_VAEEncodeInpaintConditioning",
+      "pos": [
+        -6820.63818359375,
+        5301.0322265625
+      ],
+      "size": [
+        292.20001220703125,
+        106
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "正面条件",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 809
+        },
+        {
+          "label": "负面条件",
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 497
+        },
+        {
+          "label": "VAE",
+          "name": "vae",
+          "type": "VAE",
+          "link": 498
+        },
+        {
+          "label": "图像",
+          "name": "pixels",
+          "type": "IMAGE",
+          "link": 820
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK",
+          "link": 500
+        }
+      ],
+      "outputs": [
+        {
+          "label": "正面条件",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            493
+          ]
+        },
+        {
+          "label": "负面条件",
+          "name": "negative",
+          "type": "CONDITIONING",
+          "slot_index": 1,
+          "links": [
+            494
+          ]
+        },
+        {
+          "label": "局部重绘Latent",
+          "name": "latent_inpaint",
+          "type": "LATENT",
+          "slot_index": 2,
+          "links": [
+            491
+          ]
+        },
+        {
+          "label": "采样Latent",
+          "name": "latent_samples",
+          "type": "LATENT",
+          "slot_index": 3,
+          "links": [
+            829
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-inpaint-nodes",
+        "ver": "726e16ff2742be285b3da78b73333ba6227ad234",
+        "Node name for S&R": "INPAINT_VAEEncodeInpaintConditioning",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [],
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 343,
+      "type": "Note",
+      "pos": [
+        -7218.71337890625,
+        5431.45654296875
+      ],
+      "size": [
+        320.8707275390625,
+        105.20692443847656
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "text": "",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "当图片过大时，会裁切大图，只留1024X1024进行计算，节省显存。\n这样可以不通过PS进行裁切。\n但是有两种情况需要注意：1、如果遮罩分辨率单边大于1024，会报错，调整该参数即可。2、如果原图大，裁剪1024后，由于参考的图小，移除不理想，可以适当调整此参数。"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 214,
+      "type": "INPAINT_LoadInpaintModel",
+      "pos": [
+        -6835.791015625,
+        5460.87353515625
+      ],
+      "size": [
+        344.04315185546875,
+        58
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "模型名称",
+          "name": "model_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "model_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "局部重绘模型",
+          "name": "INPAINT_MODEL",
+          "type": "INPAINT_MODEL",
+          "slot_index": 0,
+          "links": [
+            504
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-inpaint-nodes",
+        "ver": "726e16ff2742be285b3da78b73333ba6227ad234",
+        "Node name for S&R": "INPAINT_LoadInpaintModel",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "MAT_Places512_G_fp16.safetensors"
+      ]
+    },
+    {
+      "id": 213,
+      "type": "INPAINT_InpaintWithModel",
+      "pos": [
+        -6829.1513671875,
+        5571.31396484375
+      ],
+      "size": [
+        311.1282043457031,
+        142
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "局部重绘模型",
+          "name": "inpaint_model",
+          "type": "INPAINT_MODEL",
+          "link": 504
+        },
+        {
+          "label": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 505
+        },
+        {
+          "label": "遮罩",
+          "name": "mask",
+          "type": "MASK",
+          "link": 506
+        },
+        {
+          "label": "放大模型(可选)",
+          "name": "optional_upscale_model",
+          "shape": 7,
+          "type": "UPSCALE_MODEL",
+          "link": null
+        },
+        {
+          "label": "随机种",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            507,
+            815,
+            817,
+            820
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-inpaint-nodes",
+        "ver": "726e16ff2742be285b3da78b73333ba6227ad234",
+        "Node name for S&R": "INPAINT_InpaintWithModel",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        942380601871650,
+        "fixed"
+      ]
+    },
+    {
+      "id": 207,
+      "type": "VAEDecode",
+      "pos": [
+        -5977.4501953125,
+        5169.3154296875
+      ],
+      "size": [
+        158.8418731689453,
+        46
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "Latent",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 487
+        },
+        {
+          "label": "VAE",
+          "name": "vae",
+          "type": "VAE",
+          "link": 488
+        }
+      ],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            830
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "VAEDecode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 209,
+      "type": "INPAINT_ApplyFooocusInpaint",
+      "pos": [
+        -6522.4130859375,
+        5171.62890625
+      ],
+      "size": [
+        191.45639038085938,
+        66
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 807
+        },
+        {
+          "label": "局部重绘组件",
+          "name": "patch",
+          "type": "INPAINT_PATCH",
+          "link": 490
+        },
+        {
+          "label": "Latent",
+          "name": "latent",
+          "type": "LATENT",
+          "link": 491
+        }
+      ],
+      "outputs": [
+        {
+          "label": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            492
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-inpaint-nodes",
+        "ver": "726e16ff2742be285b3da78b73333ba6227ad234",
+        "Node name for S&R": "INPAINT_ApplyFooocusInpaint",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [],
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 208,
+      "type": "INPAINT_LoadFooocusInpaint",
+      "pos": [
+        -6308.11865234375,
+        5143.13037109375
+      ],
+      "size": [
+        276.6825256347656,
+        82
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "head",
+          "name": "head",
+          "type": "COMBO",
+          "widget": {
+            "name": "head"
+          },
+          "link": null
+        },
+        {
+          "label": "patch",
+          "name": "patch",
+          "type": "COMBO",
+          "widget": {
+            "name": "patch"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "局部重绘组件",
+          "name": "INPAINT_PATCH",
+          "type": "INPAINT_PATCH",
+          "slot_index": 0,
+          "links": [
+            490
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-inpaint-nodes",
+        "ver": "726e16ff2742be285b3da78b73333ba6227ad234",
+        "Node name for S&R": "INPAINT_LoadFooocusInpaint",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "fooocus_inpaint_head.pth",
+        "inpaint_v26.fooocus.patch"
+      ],
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 210,
+      "type": "KSampler",
+      "pos": [
+        -6290.36767578125,
+        5277.7138671875
+      ],
+      "size": [
+        315,
+        474.00006103515625
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 492
+        },
+        {
+          "label": "正面条件",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 493
+        },
+        {
+          "label": "负面条件",
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 494
+        },
+        {
+          "label": "Latent",
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 829
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            487
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "KSampler",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        704041861668498,
+        "randomize",
+        30,
+        5,
+        "dpmpp_2m_sde_gpu",
+        "karras",
+        0.75
+      ]
+    },
+    {
+      "id": 217,
+      "type": "SaveImage",
+      "pos": [
+        -5572.7919921875,
+        4925.017578125
+      ],
+      "size": [
+        319.6339111328125,
+        349.5755920410156
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 509
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "SaveImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "ComfyUI"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 215,
+      "type": "PreviewImage",
+      "pos": [
+        -5942.46142578125,
+        5275.3935546875
+      ],
+      "size": [
+        316.3252868652344,
+        368.0032653808594
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 507
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "PreviewImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 359,
+      "type": "PreviewImage",
+      "pos": [
+        -6330,
+        4200
+      ],
+      "size": [
+        310,
+        250
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 4,
+      "inputs": [
+        {
+          "label": "图像",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 812
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "PreviewImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 351,
+      "type": "IPAdapterUnifiedLoader",
+      "pos": [
+        -5957.7666015625,
+        4203.35009765625
+      ],
+      "size": [
+        320,
+        80
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 4,
+      "inputs": [
+        {
+          "label": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 806
+        },
+        {
+          "label": "IPAdapter",
+          "name": "ipadapter",
+          "shape": 7,
+          "type": "IPADAPTER",
+          "link": null
+        },
+        {
+          "label": "预设",
+          "name": "preset",
+          "type": "COMBO",
+          "widget": {
+            "name": "preset"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            795
+          ]
+        },
+        {
+          "label": "IPAdapter",
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "links": [
+            796
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_ipadapter_plus",
+        "ver": "a0f451a5113cf9becb0847b92884cb10cbdec0ef",
+        "Node name for S&R": "IPAdapterUnifiedLoader",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "STANDARD (medium strength)"
+      ]
+    },
+    {
+      "id": 350,
+      "type": "IPAdapterAdvanced",
+      "pos": [
+        -5607.7666015625,
+        4203.35009765625
+      ],
+      "size": [
+        320,
+        280
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 4,
+      "inputs": [
+        {
+          "label": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 795
+        },
+        {
+          "label": "IPAdapter",
+          "name": "ipadapter",
+          "type": "IPADAPTER",
+          "link": 796
+        },
+        {
+          "label": "正面图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 817
+        },
+        {
+          "label": "负面图像",
+          "name": "image_negative",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "关注层遮罩",
+          "name": "attn_mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "label": "CLIP视觉",
+          "name": "clip_vision",
+          "shape": 7,
+          "type": "CLIP_VISION",
+          "link": null
+        },
+        {
+          "label": "权重",
+          "name": "weight",
+          "type": "FLOAT",
+          "widget": {
+            "name": "weight"
+          },
+          "link": null
+        },
+        {
+          "label": "权重类型",
+          "name": "weight_type",
+          "type": "COMBO",
+          "widget": {
+            "name": "weight_type"
+          },
+          "link": null
+        },
+        {
+          "label": "融合嵌入",
+          "name": "combine_embeds",
+          "type": "COMBO",
+          "widget": {
+            "name": "combine_embeds"
+          },
+          "link": null
+        },
+        {
+          "label": "开始应用位置",
+          "name": "start_at",
+          "type": "FLOAT",
+          "widget": {
+            "name": "start_at"
+          },
+          "link": null
+        },
+        {
+          "label": "结束应用位置",
+          "name": "end_at",
+          "type": "FLOAT",
+          "widget": {
+            "name": "end_at"
+          },
+          "link": null
+        },
+        {
+          "label": "嵌入光影",
+          "name": "embeds_scaling",
+          "type": "COMBO",
+          "widget": {
+            "name": "embeds_scaling"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            807
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_ipadapter_plus",
+        "ver": "a0f451a5113cf9becb0847b92884cb10cbdec0ef",
+        "Node name for S&R": "IPAdapterAdvanced",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        0.8,
+        "strong style transfer",
+        "concat",
+        0,
+        1,
+        "V only"
+      ]
+    },
+    {
+      "id": 222,
+      "type": "Image Comparer (rgthree)",
+      "pos": [
+        -5127.68212890625,
+        4787.47119140625
+      ],
+      "size": [
+        989.6444702148438,
+        1015.6214599609375
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "label": "图像_A",
+          "name": "image_a",
+          "type": "IMAGE",
+          "link": 515
+        },
+        {
+          "dir": 3,
+          "label": "图像_B",
+          "name": "image_b",
+          "type": "IMAGE",
+          "link": 516
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "0fb1e239a903e93ef626a8c20589b38f46e39dff",
+        "comparer_mode": "Slide",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        [
+          {
+            "name": "A",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_mcgep_00001_.png&type=temp&subfolder=&rand=0.5966503411147607"
+          },
+          {
+            "name": "B",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_mcgep_00002_.png&type=temp&subfolder=&rand=0.8381606696776148"
+          }
+        ]
+      ]
+    },
+    {
+      "id": 199,
+      "type": "LoadImage",
+      "pos": [
+        -7274.7021484375,
+        4124.466796875
+      ],
+      "size": [
+        540.2374267578125,
+        602.2228393554688
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "图像",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            515,
+            517,
+            520
+          ]
+        },
+        {
+          "label": "遮罩",
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 1,
+          "links": [
+            823
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.11.0",
+        "Node name for S&R": "LoadImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "IMG_6706 2.JPG",
+        "image"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    }
+  ],
+  "links": [
+    [
+      465,
+      223,
+      1,
+      196,
+      0,
+      "CLIP"
+    ],
+    [
+      466,
+      223,
+      1,
+      197,
+      0,
+      "CLIP"
+    ],
+    [
+      487,
+      210,
+      0,
+      207,
+      0,
+      "LATENT"
+    ],
+    [
+      488,
+      223,
+      2,
+      207,
+      1,
+      "VAE"
+    ],
+    [
+      490,
+      208,
+      0,
+      209,
+      1,
+      "INPAINT_PATCH"
+    ],
+    [
+      491,
+      211,
+      2,
+      209,
+      2,
+      "LATENT"
+    ],
+    [
+      492,
+      209,
+      0,
+      210,
+      0,
+      "MODEL"
+    ],
+    [
+      493,
+      211,
+      0,
+      210,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      494,
+      211,
+      1,
+      210,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      497,
+      197,
+      0,
+      211,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      498,
+      223,
+      2,
+      211,
+      2,
+      "VAE"
+    ],
+    [
+      500,
+      224,
+      1,
+      211,
+      4,
+      "MASK"
+    ],
+    [
+      504,
+      214,
+      0,
+      213,
+      0,
+      "INPAINT_MODEL"
+    ],
+    [
+      505,
+      224,
+      0,
+      213,
+      1,
+      "IMAGE"
+    ],
+    [
+      506,
+      224,
+      1,
+      213,
+      2,
+      "MASK"
+    ],
+    [
+      507,
+      213,
+      0,
+      215,
+      0,
+      "IMAGE"
+    ],
+    [
+      509,
+      225,
+      0,
+      217,
+      0,
+      "IMAGE"
+    ],
+    [
+      515,
+      199,
+      0,
+      222,
+      0,
+      "IMAGE"
+    ],
+    [
+      516,
+      225,
+      0,
+      222,
+      1,
+      "IMAGE"
+    ],
+    [
+      517,
+      199,
+      0,
+      224,
+      0,
+      "IMAGE"
+    ],
+    [
+      518,
+      219,
+      0,
+      224,
+      1,
+      "MASK"
+    ],
+    [
+      520,
+      199,
+      0,
+      225,
+      1,
+      "IMAGE"
+    ],
+    [
+      521,
+      224,
+      1,
+      225,
+      2,
+      "MASK"
+    ],
+    [
+      522,
+      224,
+      2,
+      225,
+      3,
+      "VECTOR"
+    ],
+    [
+      789,
+      345,
+      0,
+      219,
+      0,
+      "MASK"
+    ],
+    [
+      790,
+      345,
+      0,
+      346,
+      0,
+      "MASK"
+    ],
+    [
+      791,
+      346,
+      0,
+      347,
+      0,
+      "IMAGE"
+    ],
+    [
+      795,
+      351,
+      0,
+      350,
+      0,
+      "MODEL"
+    ],
+    [
+      796,
+      351,
+      1,
+      350,
+      1,
+      "IPADAPTER"
+    ],
+    [
+      806,
+      223,
+      0,
+      351,
+      0,
+      "MODEL"
+    ],
+    [
+      807,
+      350,
+      0,
+      209,
+      0,
+      "MODEL"
+    ],
+    [
+      808,
+      196,
+      0,
+      357,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      809,
+      357,
+      0,
+      211,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      812,
+      366,
+      0,
+      359,
+      0,
+      "IMAGE"
+    ],
+    [
+      814,
+      366,
+      0,
+      357,
+      2,
+      "IMAGE"
+    ],
+    [
+      815,
+      213,
+      0,
+      366,
+      0,
+      "IMAGE"
+    ],
+    [
+      816,
+      364,
+      0,
+      357,
+      1,
+      "CONTROL_NET"
+    ],
+    [
+      817,
+      213,
+      0,
+      350,
+      2,
+      "IMAGE"
+    ],
+    [
+      820,
+      213,
+      0,
+      211,
+      3,
+      "IMAGE"
+    ],
+    [
+      823,
+      199,
+      1,
+      345,
+      0,
+      "MASK"
+    ],
+    [
+      829,
+      211,
+      3,
+      210,
+      3,
+      "LATENT"
+    ],
+    [
+      830,
+      207,
+      0,
+      225,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Group",
+      "bounding": [
+        -7278,
+        4753,
+        2121.82373046875,
+        1047.7843017578125
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "ipa",
+      "bounding": [
+        -5978.8125,
+        4100.25244140625,
+        821.7327270507812,
+        626.5838623046875
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "cn",
+      "bounding": [
+        -6710,
+        4100,
+        715.4841918945312,
+        624.0247192382812
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.45,
+      "offset": [
+        7867.222323947482,
+        -3855.6737026638466
+      ]
+    },
+    "workflowRendererVersion": "LG",
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "frontendVersion": "1.37.11",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
