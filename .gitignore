@@ -24,3 +24,6 @@ web_custom_versions/
 openapi.yaml
 filtered-openapi.yaml
 uv.lock
+
+# Node management logs (keep scripts and docs)
+/node_management/logs/
